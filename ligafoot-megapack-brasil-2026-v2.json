@@ -1,0 +1,2802 @@
+{
+  "format": "ligafoot-mod",
+  "version": 1,
+  "name": "Megapack Brasil Realista 2026",
+  "author": "guilhermeLuzDev",
+  "description": "Megapack completo do futebol brasileiro 2026 (Séries A-D): 160 uniformes 2D, estádios, CTs, TVs, 335 ídolos, 20 veículos de imprensa, 88 patrocinadores, naming rights, 25 árbitros da CBF/FIFA, regras reais da CBF e 6 torneios históricos.",
+  "modVersion": "2.0.0",
+  "countryExtras": {
+    "brasil": {
+      "currency": "Real",
+      "currencySymbol": "R$",
+      "language": "pt-BR",
+      "federation": "Confederação Brasileira de Futebol (CBF)"
+    }
+  },
+  "rules": {
+    "leagues": {
+      "brasil": {
+        "divisions": [
+          {
+            "size": 20,
+            "relegated": 4,
+            "turns": 2
+          },
+          {
+            "size": 20,
+            "relegated": 4,
+            "turns": 2
+          },
+          {
+            "size": 20,
+            "relegated": 2,
+            "up": 4,
+            "plan": [
+              {
+                "season": 3,
+                "relegated": 6
+              }
+            ]
+          },
+          {
+            "size": 20,
+            "relegated": 4,
+            "up": 4,
+            "turns": 2
+          }
+        ],
+        "pts": [
+          3,
+          1
+        ],
+        "tb": "wins",
+        "cupLegs": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "cupTb": "pen",
+        "prize": {
+          "1": [
+            8000000,
+            7600000,
+            7200000,
+            6800000,
+            6400000,
+            6000000,
+            5600000,
+            5200000,
+            4800000,
+            4500000,
+            4200000,
+            3900000,
+            3600000,
+            3300000,
+            3000000,
+            2700000
+          ],
+          "2": [
+            600000,
+            450000,
+            350000,
+            280000,
+            200000,
+            160000,
+            130000,
+            100000
+          ],
+          "3": [
+            250000,
+            180000,
+            130000,
+            100000,
+            70000,
+            50000,
+            40000,
+            30000
+          ],
+          "4": [
+            120000,
+            90000,
+            65000,
+            50000,
+            35000,
+            25000,
+            20000,
+            15000
+          ]
+        }
+      }
+    }
+  },
+  "histComps": [
+    {
+      "id": "hist:rio-sp",
+      "name": "Torneio Rio-São Paulo",
+      "kind": "liga",
+      "country": "brasil"
+    },
+    {
+      "id": "hist:taca-brasil",
+      "name": "Taça Brasil",
+      "kind": "copa",
+      "country": "brasil"
+    },
+    {
+      "id": "hist:robertao",
+      "name": "Torneio Roberto Gomes Pedrosa",
+      "kind": "liga",
+      "country": "brasil"
+    },
+    {
+      "id": "hist:copa-sul-minas",
+      "name": "Copa Sul-Minas",
+      "kind": "copa",
+      "country": "brasil"
+    },
+    {
+      "id": "hist:copa-campeoes",
+      "name": "Copa dos Campeões",
+      "kind": "copa",
+      "country": "brasil"
+    },
+    {
+      "id": "hist:copa-centro-oeste",
+      "name": "Copa Centro-Oeste",
+      "kind": "copa",
+      "country": "brasil"
+    }
+  ],
+  "outlets": [
+    {
+      "id": "mod:br-o1",
+      "name": "ge.globo",
+      "kind": "web",
+      "countries": [
+        "BR"
+      ],
+      "style": "webGreen"
+    },
+    {
+      "id": "mod:br-o2",
+      "name": "ESPN Brasil",
+      "kind": "tv",
+      "countries": [
+        "BR"
+      ],
+      "style": "tabRed"
+    },
+    {
+      "id": "mod:br-o3",
+      "name": "TNT Sports Brasil",
+      "kind": "tv",
+      "countries": [
+        "BR"
+      ],
+      "style": "navy"
+    },
+    {
+      "id": "mod:br-o4",
+      "name": "CazéTV",
+      "kind": "tv",
+      "countries": [
+        "BR"
+      ],
+      "style": "tv"
+    },
+    {
+      "id": "mod:br-o5",
+      "name": "SporTV",
+      "kind": "tv",
+      "countries": [
+        "BR"
+      ],
+      "style": "blue"
+    },
+    {
+      "id": "mod:br-o6",
+      "name": "UOL Esporte",
+      "kind": "web",
+      "countries": [
+        "BR"
+      ],
+      "style": "orange"
+    },
+    {
+      "id": "mod:br-o7",
+      "name": "Lance!",
+      "kind": "web",
+      "countries": [
+        "BR"
+      ],
+      "style": "tabBox"
+    },
+    {
+      "id": "mod:br-o8",
+      "name": "Rádio Itatiaia",
+      "kind": "radio",
+      "countries": [
+        "BR"
+      ],
+      "style": "tabRed"
+    },
+    {
+      "id": "mod:br-o9",
+      "name": "Rádio Gaúcha",
+      "kind": "radio",
+      "countries": [
+        "BR"
+      ],
+      "style": "blue"
+    },
+    {
+      "id": "mod:br-o10",
+      "name": "Rádio Bandeirantes",
+      "kind": "radio",
+      "countries": [
+        "BR"
+      ],
+      "style": "classic"
+    },
+    {
+      "id": "mod:br-o11",
+      "name": "Trivela",
+      "kind": "web",
+      "countries": [
+        "BR"
+      ],
+      "style": "webGreen"
+    },
+    {
+      "id": "mod:br-o12",
+      "name": "Placar",
+      "kind": "paper",
+      "countries": [
+        "BR"
+      ],
+      "style": "magazine"
+    },
+    {
+      "id": "mod:br-o13",
+      "name": "Estadão Esportes",
+      "kind": "paper",
+      "countries": [
+        "BR"
+      ],
+      "style": "classic"
+    },
+    {
+      "id": "mod:br-o14",
+      "name": "Folha Esporte",
+      "kind": "paper",
+      "countries": [
+        "BR"
+      ],
+      "style": "tabBox"
+    },
+    {
+      "id": "mod:br-o15",
+      "name": "Diário do Nordeste",
+      "kind": "paper",
+      "countries": [
+        "BR"
+      ],
+      "style": "blue"
+    },
+    {
+      "id": "mod:br-o16",
+      "name": "NE45",
+      "kind": "web",
+      "countries": [
+        "BR"
+      ],
+      "style": "orange"
+    },
+    {
+      "id": "mod:br-o17",
+      "name": "Zero Hora",
+      "kind": "paper",
+      "countries": [
+        "BR"
+      ],
+      "style": "classic"
+    },
+    {
+      "id": "mod:br-o18",
+      "name": "O Tempo Sports",
+      "kind": "web",
+      "countries": [
+        "BR"
+      ],
+      "style": "navy"
+    },
+    {
+      "id": "mod:br-o19",
+      "name": "Banda B",
+      "kind": "radio",
+      "countries": [
+        "BR"
+      ],
+      "style": "tabRed"
+    },
+    {
+      "id": "mod:br-o20",
+      "name": "Rádio Jornal PE",
+      "kind": "radio",
+      "countries": [
+        "BR"
+      ],
+      "style": "orange"
+    }
+  ],
+  "sponsors": [
+    {
+      "id": "sp-br-1",
+      "name": "Nike",
+      "kind": "kit",
+      "tier": 3
+    },
+    {
+      "id": "sp-br-2",
+      "name": "Adidas",
+      "kind": "kit",
+      "tier": 3
+    },
+    {
+      "id": "sp-br-3",
+      "name": "Puma",
+      "kind": "kit",
+      "tier": 3
+    },
+    {
+      "id": "sp-br-4",
+      "name": "New Balance",
+      "kind": "kit",
+      "tier": 3
+    },
+    {
+      "id": "sp-br-5",
+      "name": "Umbro",
+      "kind": "kit",
+      "tier": 2
+    },
+    {
+      "id": "sp-br-6",
+      "name": "Reebok",
+      "kind": "kit",
+      "tier": 2
+    },
+    {
+      "id": "sp-br-7",
+      "name": "Kappa",
+      "kind": "kit",
+      "tier": 2
+    },
+    {
+      "id": "sp-br-8",
+      "name": "Mizuno",
+      "kind": "kit",
+      "tier": 2
+    },
+    {
+      "id": "sp-br-9",
+      "name": "Diadora",
+      "kind": "kit",
+      "tier": 2
+    },
+    {
+      "id": "sp-br-10",
+      "name": "Athleta",
+      "kind": "kit",
+      "tier": 1
+    },
+    {
+      "id": "sp-br-11",
+      "name": "Joma",
+      "kind": "kit",
+      "tier": 2
+    },
+    {
+      "id": "sp-br-12",
+      "name": "Macron",
+      "kind": "kit",
+      "tier": 2
+    },
+    {
+      "id": "sp-br-13",
+      "name": "Lotto",
+      "kind": "kit",
+      "tier": 1
+    },
+    {
+      "id": "sp-br-14",
+      "name": "Volt Sport",
+      "kind": "kit",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-15",
+      "name": "Penalty",
+      "kind": "kit",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-16",
+      "name": "Super Bolla",
+      "kind": "kit",
+      "tier": 1,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-17",
+      "name": "Topper",
+      "kind": "kit",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-18",
+      "name": "Bomache",
+      "kind": "kit",
+      "tier": 1,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-19",
+      "name": "Icone Sports",
+      "kind": "kit",
+      "tier": 1,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-20",
+      "name": "Betano",
+      "kind": "company",
+      "tier": 3
+    },
+    {
+      "id": "sp-br-21",
+      "name": "Sportingbet",
+      "kind": "company",
+      "tier": 3
+    },
+    {
+      "id": "sp-br-22",
+      "name": "Mercado Livre",
+      "kind": "company",
+      "tier": 3
+    },
+    {
+      "id": "sp-br-23",
+      "name": "Shopee",
+      "kind": "company",
+      "tier": 3
+    },
+    {
+      "id": "sp-br-24",
+      "name": "Red Bull",
+      "kind": "company",
+      "tier": 3
+    },
+    {
+      "id": "sp-br-25",
+      "name": "Allianz",
+      "kind": "company",
+      "tier": 3
+    },
+    {
+      "id": "sp-br-26",
+      "name": "Mondelez",
+      "kind": "company",
+      "tier": 3
+    },
+    {
+      "id": "sp-br-27",
+      "name": "BYD",
+      "kind": "company",
+      "tier": 3
+    },
+    {
+      "id": "sp-br-28",
+      "name": "Jeep",
+      "kind": "company",
+      "tier": 3
+    },
+    {
+      "id": "sp-br-29",
+      "name": "Hyundai",
+      "kind": "company",
+      "tier": 3
+    },
+    {
+      "id": "sp-br-30",
+      "name": "Nissan",
+      "kind": "company",
+      "tier": 3
+    },
+    {
+      "id": "sp-br-31",
+      "name": "Samsung",
+      "kind": "company",
+      "tier": 3
+    },
+    {
+      "id": "sp-br-32",
+      "name": "Mastercard",
+      "kind": "company",
+      "tier": 3
+    },
+    {
+      "id": "sp-br-33",
+      "name": "Assist Card",
+      "kind": "company",
+      "tier": 2
+    },
+    {
+      "id": "sp-br-34",
+      "name": "Superbet",
+      "kind": "company",
+      "tier": 3,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-35",
+      "name": "Esportes da Sorte",
+      "kind": "company",
+      "tier": 3,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-36",
+      "name": "Betnacional",
+      "kind": "company",
+      "tier": 3,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-37",
+      "name": "Pixbet",
+      "kind": "company",
+      "tier": 3,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-38",
+      "name": "KTO",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-39",
+      "name": "EstrelaBet",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-40",
+      "name": "H2bet",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-41",
+      "name": "Vbet",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-42",
+      "name": "Viva Sorte Bet",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-43",
+      "name": "Viva Sorte",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-44",
+      "name": "VaideBet",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-45",
+      "name": "ZeroUm",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-46",
+      "name": "Esportiva Bet",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-47",
+      "name": "Pitaco",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-48",
+      "name": "7k",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-49",
+      "name": "Casa de Apostas",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-50",
+      "name": "Nubank",
+      "kind": "company",
+      "tier": 3,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-51",
+      "name": "Itaú",
+      "kind": "company",
+      "tier": 3,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-52",
+      "name": "Bradesco",
+      "kind": "company",
+      "tier": 3,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-53",
+      "name": "Caixa",
+      "kind": "company",
+      "tier": 3,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-54",
+      "name": "Banco Inter",
+      "kind": "company",
+      "tier": 3,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-55",
+      "name": "Banco BMG",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-56",
+      "name": "Banrisul",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-57",
+      "name": "Sicredi",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-58",
+      "name": "Crefisa",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-59",
+      "name": "Ademicon",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-60",
+      "name": "Banco BRB",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-61",
+      "name": "Agibank",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-62",
+      "name": "CloudWalk",
+      "kind": "company",
+      "tier": 3,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-63",
+      "name": "Sicoob",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-64",
+      "name": "Banpará",
+      "kind": "company",
+      "tier": 1,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-65",
+      "name": "Paraná Banco",
+      "kind": "company",
+      "tier": 1,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-66",
+      "name": "Asaas",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-67",
+      "name": "Ambev",
+      "kind": "company",
+      "tier": 3,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-68",
+      "name": "Guaraná Antarctica",
+      "kind": "company",
+      "tier": 3,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-69",
+      "name": "Zé Delivery",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-70",
+      "name": "Petrobras",
+      "kind": "company",
+      "tier": 3,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-71",
+      "name": "ALE Combustíveis",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-72",
+      "name": "Havan",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-73",
+      "name": "Casas Bahia",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-74",
+      "name": "Magazine Luiza",
+      "kind": "company",
+      "tier": 3,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-75",
+      "name": "Supermercados BH",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-76",
+      "name": "MRV",
+      "kind": "company",
+      "tier": 3,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-77",
+      "name": "Unimed",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-78",
+      "name": "Hypera Pharma",
+      "kind": "company",
+      "tier": 3,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-79",
+      "name": "Cimed",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-80",
+      "name": "Seara",
+      "kind": "company",
+      "tier": 3,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-81",
+      "name": "Aurora Coop",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-82",
+      "name": "Bebidas Poty",
+      "kind": "company",
+      "tier": 1,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-83",
+      "name": "Ligga Telecom",
+      "kind": "company",
+      "tier": 2,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-84",
+      "name": "Nicnet",
+      "kind": "company",
+      "tier": 1,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-85",
+      "name": "TIM Brasil",
+      "kind": "company",
+      "tier": 3,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-86",
+      "name": "Localiza",
+      "kind": "company",
+      "tier": 3,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-87",
+      "name": "Gerdau",
+      "kind": "company",
+      "tier": 3,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "id": "sp-br-88",
+      "name": "Plano Brasil Saúde",
+      "kind": "company",
+      "tier": 1,
+      "scope": "nation",
+      "countries": [
+        "BR"
+      ]
+    }
+  ],
+  "referees": {
+    "BR.1": {
+      "name": "Wilton Pereira Sampaio",
+      "style": "strict",
+      "age": 44
+    },
+    "BR.2": {
+      "name": "Raphael Claus",
+      "style": "normal",
+      "age": 47
+    },
+    "BR.3": {
+      "name": "Anderson Daronco",
+      "style": "strict",
+      "age": 45
+    },
+    "BR.4": {
+      "name": "Ramon Abatti Abel",
+      "style": "normal",
+      "age": 37
+    },
+    "BR.5": {
+      "name": "Rodrigo José Pereira de Lima",
+      "style": "strict",
+      "age": 39
+    },
+    "BR.6": {
+      "name": "Flávio Rodrigues de Souza",
+      "style": "normal",
+      "age": 46
+    },
+    "BR.7": {
+      "name": "Bráulio da Silva Machado",
+      "style": "lenient",
+      "age": 47
+    },
+    "BR.8": {
+      "name": "Bruno Arleu de Araújo",
+      "style": "normal",
+      "age": 43
+    },
+    "BR.9": {
+      "name": "Rafael Rodrigo Klein",
+      "style": "strict",
+      "age": 36
+    },
+    "BR.10": {
+      "name": "Paulo Cesar Zanovelli",
+      "style": "home",
+      "age": 36
+    },
+    "BR.11": {
+      "name": "Matheus Delgado Candançan",
+      "style": "normal",
+      "age": 28
+    },
+    "BR.12": {
+      "name": "Edina Alves Batista",
+      "style": "strict",
+      "age": 46
+    },
+    "BR.13": {
+      "name": "Marcelo de Lima Henrique",
+      "style": "lenient",
+      "age": 55
+    },
+    "BR.14": {
+      "name": "Wagner do Nascimento Magalhães",
+      "style": "normal",
+      "age": 47
+    },
+    "BR.15": {
+      "name": "Sávio Pereira Sampaio",
+      "style": "home",
+      "age": 41
+    },
+    "BR.16": {
+      "name": "Felipe Fernandes de Lima",
+      "style": "normal",
+      "age": 39
+    },
+    "BR.17": {
+      "name": "Alex Gomes Stefano",
+      "style": "lenient",
+      "age": 38
+    },
+    "BR.18": {
+      "name": "Lucas Paulo Torezin",
+      "style": "normal",
+      "age": 43
+    },
+    "BR.19": {
+      "name": "Davi de Oliveira Lacerda",
+      "style": "lenient",
+      "age": 31
+    },
+    "BR.20": {
+      "name": "Gustavo Ervino Bauermann",
+      "style": "normal",
+      "age": 31
+    },
+    "BR.21": {
+      "name": "Yuri Elino Ferreira da Cruz",
+      "style": "home",
+      "age": 34
+    },
+    "BR.22": {
+      "name": "Caio Max Augusto Vieira",
+      "style": "strict",
+      "age": 44
+    },
+    "BR.23": {
+      "name": "Jonathan Benkenstein Pinheiro",
+      "style": "lenient",
+      "age": 40
+    },
+    "BR.24": {
+      "name": "Kleber Ariel Gonçalves Silva",
+      "style": "normal",
+      "age": 31
+    },
+    "BR.25": {
+      "name": "Maguielson Lima Barbosa",
+      "style": "home",
+      "age": 35
+    }
+  },
+  "teams": {
+    "cruzeiro": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/cruzeiro-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/cruzeiro-2.webp",
+      "stadiumName": "Mineirão",
+      "stadiumCity": "Belo Horizonte",
+      "ctName": "Toca da Raposa II",
+      "tv": "Globo / Record / CazéTV / Premiere",
+      "startIdols": [
+        "Tostão",
+        "Dirceu Lopes",
+        "Piazza",
+        "Raul Plassmann",
+        "Joãozinho",
+        "Alex",
+        "Fábio",
+        "Sorín",
+        "Everton Ribeiro",
+        "Arrascaeta"
+      ],
+      "startSponsors": [
+        {
+          "slot": "master",
+          "company": "Betnacional",
+          "monthly": 750000,
+          "months": 24,
+          "luvas": 1000000,
+          "bonus": 120000
+        },
+        {
+          "slot": "secundario",
+          "company": "Supermercados BH",
+          "monthly": 220000,
+          "months": 24,
+          "bonus": 30000
+        },
+        {
+          "slot": "material",
+          "company": "Adidas",
+          "monthly": 400000,
+          "months": 36,
+          "bonus": 60000
+        }
+      ]
+    },
+    "palmeiras": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/palmeiras-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/palmeiras-2.webp",
+      "stadiumName": "Allianz Parque",
+      "stadiumCity": "São Paulo",
+      "ctName": "Academia de Futebol",
+      "tv": "Globo / SporTV / Premiere",
+      "startIdols": [
+        "Ademir da Guia",
+        "Marcos",
+        "Dudu",
+        "Evair",
+        "César Maluco",
+        "Leivinha",
+        "Luís Pereira",
+        "Djalma Santos",
+        "Oberdan Cattani",
+        "Gustavo Gómez"
+      ],
+      "startNaming": {
+        "name": "Nubank Parque",
+        "company": "Nubank",
+        "yearly": 8000000,
+        "years": 5
+      },
+      "startSponsors": [
+        {
+          "slot": "master",
+          "company": "CloudWalk",
+          "monthly": 1350000,
+          "months": 36,
+          "luvas": 2500000,
+          "bonus": 250000
+        },
+        {
+          "slot": "secundario",
+          "company": "Cimed",
+          "monthly": 250000,
+          "months": 24,
+          "bonus": 40000
+        },
+        {
+          "slot": "material",
+          "company": "Puma",
+          "monthly": 650000,
+          "months": 36,
+          "luvas": 1000000,
+          "bonus": 100000
+        }
+      ]
+    },
+    "flamengo": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/flamengo-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/flamengo-2.webp",
+      "stadiumName": "Maracanã",
+      "stadiumCity": "Rio de Janeiro",
+      "ctName": "Ninho do Urubu",
+      "tv": "Globo / SporTV / Premiere",
+      "startIdols": [
+        "Zico",
+        "Júnior",
+        "Leandro",
+        "Gabigol",
+        "Nunes",
+        "Andrade",
+        "Adílio",
+        "Bruno Henrique",
+        "Arrascaeta",
+        "Petković"
+      ],
+      "startSponsors": [
+        {
+          "slot": "master",
+          "company": "Betano",
+          "monthly": 1500000,
+          "months": 36,
+          "luvas": 3000000,
+          "bonus": 300000
+        },
+        {
+          "slot": "secundario",
+          "company": "Banco BRB",
+          "monthly": 350000,
+          "months": 24,
+          "bonus": 50000
+        },
+        {
+          "slot": "material",
+          "company": "Adidas",
+          "monthly": 900000,
+          "months": 48,
+          "luvas": 2000000,
+          "bonus": 150000
+        }
+      ]
+    },
+    "fluminense": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/fluminense-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/fluminense-2.webp",
+      "stadiumName": "Maracanã",
+      "stadiumCity": "Rio de Janeiro",
+      "ctName": "CT Carlos Castilho",
+      "tv": "Globo / Record / CazéTV / Premiere",
+      "startIdols": [
+        "Castilho",
+        "Telê Santana",
+        "Rivellino",
+        "Assis",
+        "Washington",
+        "Fred",
+        "Thiago Silva",
+        "Conca",
+        "Gum",
+        "Germán Cano"
+      ],
+      "startSponsors": [
+        {
+          "slot": "master",
+          "company": "Superbet",
+          "monthly": 700000,
+          "months": 36,
+          "luvas": 1000000,
+          "bonus": 120000
+        },
+        {
+          "slot": "secundario",
+          "company": "Zé Delivery",
+          "monthly": 150000,
+          "months": 24,
+          "bonus": 20000
+        },
+        {
+          "slot": "material",
+          "company": "Puma",
+          "monthly": 400000,
+          "months": 36,
+          "luvas": 800000,
+          "bonus": 70000
+        }
+      ]
+    },
+    "vasco-da-gama": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/vasco-da-gama-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/vasco-da-gama-2.webp",
+      "stadiumName": "São Januário",
+      "stadiumCity": "Rio de Janeiro",
+      "ctName": "CT Moacyr Barbosa",
+      "tv": "Globo / Record / CazéTV / Premiere",
+      "startIdols": [
+        "Roberto Dinamite",
+        "Romário",
+        "Edmundo",
+        "Juninho Pernambucano",
+        "Barbosa",
+        "Bellini",
+        "Ademir Menezes",
+        "Felipe",
+        "Pedrinho",
+        "Mauro Galvão"
+      ],
+      "startSponsors": [
+        {
+          "slot": "master",
+          "company": "Sportingbet",
+          "monthly": 700000,
+          "months": 24,
+          "luvas": 800000,
+          "bonus": 100000
+        },
+        {
+          "slot": "secundario",
+          "company": "Banco Inter",
+          "monthly": 160000,
+          "months": 24,
+          "bonus": 25000
+        },
+        {
+          "slot": "material",
+          "company": "Nike",
+          "monthly": 400000,
+          "months": 36,
+          "luvas": 700000,
+          "bonus": 60000
+        }
+      ]
+    },
+    "bahia": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/bahia-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/bahia-2.webp",
+      "stadiumName": "Arena Fonte Nova",
+      "stadiumCity": "Salvador",
+      "ctName": "CT Evaristo de Macedo",
+      "tv": "Globo / SporTV / Premiere",
+      "startIdols": [
+        "Bobô",
+        "Beijoca",
+        "Douglas",
+        "Charles",
+        "Marcelo Ramos",
+        "Nonato",
+        "Nadinho",
+        "Biriba",
+        "Baiaco",
+        "Preto Casagrande"
+      ],
+      "startNaming": {
+        "name": "Casa de Apostas Arena Fonte Nova",
+        "company": "Casa de Apostas",
+        "yearly": 2000000,
+        "years": 3
+      },
+      "startSponsors": [
+        {
+          "slot": "master",
+          "company": "Esportiva Bet",
+          "monthly": 550000,
+          "months": 12,
+          "bonus": 80000
+        },
+        {
+          "slot": "secundario",
+          "company": "Unimed",
+          "monthly": 140000,
+          "months": 24,
+          "bonus": 20000
+        },
+        {
+          "slot": "material",
+          "company": "Puma",
+          "monthly": 350000,
+          "months": 36,
+          "bonus": 50000
+        }
+      ]
+    },
+    "atletico-mg": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/atletico-mg-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/atletico-mg-2.webp",
+      "stadiumName": "Arena MRV",
+      "stadiumCity": "Belo Horizonte",
+      "ctName": "Cidade do Galo",
+      "tv": "Globo / SporTV / Premiere",
+      "startIdols": [
+        "Reinaldo",
+        "Dadá Maravilha",
+        "Éder Aleixo",
+        "Ronaldinho Gaúcho",
+        "Hulk",
+        "Victor",
+        "Marques",
+        "João Leite",
+        "Toninho Cerezo",
+        "Diego Tardelli"
+      ],
+      "startNaming": {
+        "name": "Arena MRV",
+        "company": "MRV",
+        "yearly": 1800000,
+        "years": 5
+      },
+      "startSponsors": [
+        {
+          "slot": "master",
+          "company": "H2bet",
+          "monthly": 800000,
+          "months": 36,
+          "luvas": 1200000,
+          "bonus": 150000
+        },
+        {
+          "slot": "secundario",
+          "company": "ALE Combustíveis",
+          "monthly": 180000,
+          "months": 24,
+          "bonus": 25000
+        },
+        {
+          "slot": "material",
+          "company": "Nike",
+          "monthly": 450000,
+          "months": 48,
+          "luvas": 1000000,
+          "bonus": 80000
+        }
+      ]
+    },
+    "santos": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/santos-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/santos-2.webp",
+      "stadiumName": "Vila Belmiro",
+      "stadiumCity": "Santos",
+      "ctName": "CT Rei Pelé",
+      "tv": "Globo / SporTV / Premiere",
+      "startIdols": [
+        "Pelé",
+        "Pepe",
+        "Coutinho",
+        "Zito",
+        "Clodoaldo",
+        "Mengálvio",
+        "Giovanni",
+        "Diego",
+        "Robinho",
+        "Neymar"
+      ],
+      "startNaming": {
+        "name": "Vila Viva Sorte",
+        "company": "Viva Sorte",
+        "yearly": 2400000,
+        "years": 5
+      },
+      "startSponsors": [
+        {
+          "slot": "master",
+          "company": "Agibank",
+          "monthly": 600000,
+          "months": 24,
+          "luvas": 500000,
+          "bonus": 90000
+        },
+        {
+          "slot": "secundario",
+          "company": "Viva Sorte",
+          "monthly": 180000,
+          "months": 24,
+          "bonus": 25000
+        },
+        {
+          "slot": "material",
+          "company": "Umbro",
+          "monthly": 300000,
+          "months": 24,
+          "bonus": 45000
+        }
+      ]
+    },
+    "botafogo": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/botafogo-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/botafogo-2.webp",
+      "stadiumName": "Estádio Nilton Santos",
+      "stadiumCity": "Rio de Janeiro",
+      "ctName": "CT Lonier",
+      "tv": "Globo / Record / CazéTV / Premiere",
+      "startIdols": [
+        "Garrincha",
+        "Nilton Santos",
+        "Jairzinho",
+        "Túlio Maravilha",
+        "Didi",
+        "Quarentinha",
+        "Heleno de Freitas",
+        "Jefferson",
+        "Manga",
+        "Gérson"
+      ],
+      "startSponsors": [
+        {
+          "slot": "master",
+          "company": "Vbet",
+          "monthly": 750000,
+          "months": 36,
+          "luvas": 1000000,
+          "bonus": 120000
+        },
+        {
+          "slot": "secundario",
+          "company": "TIM Brasil",
+          "monthly": 180000,
+          "months": 24,
+          "bonus": 25000
+        },
+        {
+          "slot": "material",
+          "company": "Reebok",
+          "monthly": 350000,
+          "months": 36,
+          "bonus": 50000
+        }
+      ]
+    },
+    "sao-paulo": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/sao-paulo-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/sao-paulo-2.webp",
+      "stadiumName": "Morumbi",
+      "stadiumCity": "São Paulo",
+      "ctName": "CT da Barra Funda",
+      "tv": "Globo / SporTV / Premiere",
+      "startIdols": [
+        "Rogério Ceni",
+        "Raí",
+        "Telê Santana",
+        "Muricy Ramalho",
+        "Müller",
+        "Careca",
+        "Zetti",
+        "Lugano",
+        "Kaká",
+        "Leônidas da Silva"
+      ],
+      "startNaming": {
+        "name": "MorumBIS",
+        "company": "Mondelez",
+        "yearly": 4000000,
+        "years": 1
+      },
+      "startSponsors": [
+        {
+          "slot": "master",
+          "company": "Superbet",
+          "monthly": 950000,
+          "months": 36,
+          "luvas": 1500000,
+          "bonus": 150000
+        },
+        {
+          "slot": "secundario",
+          "company": "Ademicon",
+          "monthly": 200000,
+          "months": 24,
+          "bonus": 30000
+        },
+        {
+          "slot": "material",
+          "company": "New Balance",
+          "monthly": 450000,
+          "months": 36,
+          "luvas": 800000,
+          "bonus": 80000
+        }
+      ]
+    },
+    "rb-bragantino": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/rb-bragantino-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/rb-bragantino-2.webp",
+      "stadiumName": "Estádio Nabi Abi Chedid",
+      "stadiumCity": "Bragança Paulista",
+      "ctName": "CPD Red Bull Bragantino",
+      "tv": "Globo / SporTV / Premiere",
+      "startIdols": [
+        "Mauro Silva",
+        "Tiba",
+        "Gil Baiano",
+        "Marcelo Veiga",
+        "Claudinho",
+        "Ytalo",
+        "Silvio",
+        "Artur",
+        "Cleiton",
+        "Lincom"
+      ],
+      "startSponsors": [
+        {
+          "slot": "master",
+          "company": "Red Bull",
+          "monthly": 600000,
+          "months": 48,
+          "bonus": 100000
+        },
+        {
+          "slot": "secundario",
+          "company": "Asaas",
+          "monthly": 130000,
+          "months": 36,
+          "bonus": 20000
+        },
+        {
+          "slot": "material",
+          "company": "Puma",
+          "monthly": 280000,
+          "months": 36,
+          "bonus": 40000
+        }
+      ]
+    },
+    "athletico-pr": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/athletico-pr-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/athletico-pr-2.webp",
+      "stadiumName": "Arena da Baixada",
+      "stadiumCity": "Curitiba",
+      "ctName": "CAT do Caju",
+      "tv": "Globo / Record / CazéTV / Premiere",
+      "startIdols": [
+        "Sicupira",
+        "Alex Mineiro",
+        "Kléber Pereira",
+        "Paulo Baier",
+        "Alfredo Gottardi",
+        "Thiago Heleno",
+        "Fernandinho",
+        "Washington",
+        "Nikão",
+        "Weverton"
+      ],
+      "startNaming": {
+        "name": "Ligga Arena",
+        "company": "Ligga Telecom",
+        "yearly": 2200000,
+        "years": 5
+      },
+      "startSponsors": [
+        {
+          "slot": "master",
+          "company": "Viva Sorte Bet",
+          "monthly": 450000,
+          "months": 12,
+          "bonus": 60000
+        },
+        {
+          "slot": "secundario",
+          "company": "Havan",
+          "monthly": 140000,
+          "months": 24,
+          "bonus": 20000
+        },
+        {
+          "slot": "material",
+          "company": "Umbro",
+          "monthly": 250000,
+          "months": 36,
+          "bonus": 40000
+        }
+      ]
+    },
+    "corinthians": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/corinthians-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/corinthians-2.webp",
+      "stadiumName": "Neo Química Arena",
+      "stadiumCity": "São Paulo",
+      "ctName": "CT Joaquim Grava",
+      "tv": "Globo / Record / CazéTV / Premiere",
+      "startIdols": [
+        "Sócrates",
+        "Rivelino",
+        "Marcelinho Carioca",
+        "Cássio",
+        "Neto",
+        "Ronaldo",
+        "Baltazar",
+        "Luizinho",
+        "Basílio",
+        "Danilo"
+      ],
+      "startNaming": {
+        "name": "Neo Química Arena",
+        "company": "Hypera Pharma",
+        "yearly": 2500000,
+        "years": 5
+      },
+      "startSponsors": [
+        {
+          "slot": "master",
+          "company": "Esportes da Sorte",
+          "monthly": 1200000,
+          "months": 36,
+          "luvas": 2000000,
+          "bonus": 200000
+        },
+        {
+          "slot": "secundario",
+          "company": "Banco BMG",
+          "monthly": 220000,
+          "months": 24,
+          "bonus": 30000
+        },
+        {
+          "slot": "material",
+          "company": "Nike",
+          "monthly": 600000,
+          "months": 48,
+          "luvas": 1500000,
+          "bonus": 100000
+        }
+      ]
+    },
+    "internacional": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/internacional-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/internacional-2.webp",
+      "stadiumName": "Estádio Beira-Rio",
+      "stadiumCity": "Porto Alegre",
+      "ctName": "CT Parque Gigante",
+      "tv": "Globo / Record / CazéTV / Premiere",
+      "startIdols": [
+        "Falcão",
+        "Fernandão",
+        "Figueroa",
+        "Carpegiani",
+        "Valdomiro",
+        "Claudiomiro",
+        "D'Alessandro",
+        "Rafael Sóbis",
+        "Taffarel",
+        "Larry"
+      ],
+      "startSponsors": [
+        {
+          "slot": "master",
+          "company": "Shopee",
+          "monthly": 500000,
+          "months": 12,
+          "bonus": 80000
+        },
+        {
+          "slot": "secundario",
+          "company": "Banrisul",
+          "monthly": 200000,
+          "months": 24,
+          "bonus": 30000
+        },
+        {
+          "slot": "material",
+          "company": "Adidas",
+          "monthly": 400000,
+          "months": 36,
+          "bonus": 60000
+        }
+      ]
+    },
+    "coritiba": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/coritiba-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/coritiba-2.webp",
+      "stadiumName": "Estádio Couto Pereira",
+      "stadiumCity": "Curitiba",
+      "ctName": "CT da Graciosa",
+      "tv": "Globo / Record / CazéTV / Premiere",
+      "startIdols": [
+        "Dirceu Krüger",
+        "Alex",
+        "Jairo",
+        "Fedato",
+        "Hidalgo",
+        "Reginaldo Nascimento",
+        "Pachequinho",
+        "Kleber Gladiador",
+        "Rafinha",
+        "Wilson"
+      ],
+      "startSponsors": [
+        {
+          "slot": "master",
+          "company": "Ademicon",
+          "monthly": 250000,
+          "months": 36,
+          "bonus": 35000
+        },
+        {
+          "slot": "secundario",
+          "company": "Paraná Banco",
+          "monthly": 90000,
+          "months": 24,
+          "bonus": 15000
+        },
+        {
+          "slot": "material",
+          "company": "Diadora",
+          "monthly": 160000,
+          "months": 24,
+          "bonus": 25000
+        }
+      ]
+    },
+    "gremio": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/gremio-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/gremio-2.webp",
+      "stadiumName": "Arena do Grêmio",
+      "stadiumCity": "Porto Alegre",
+      "ctName": "CT Luiz Carvalho",
+      "tv": "Globo / SporTV / Premiere",
+      "startIdols": [
+        "Renato Portaluppi",
+        "Danrlei",
+        "Hugo de León",
+        "Tarciso",
+        "Lara",
+        "Paulo Nunes",
+        "Jardel",
+        "Geromel",
+        "Kannemann",
+        "Everaldo"
+      ],
+      "startSponsors": [
+        {
+          "slot": "master",
+          "company": "Pitaco",
+          "monthly": 520000,
+          "months": 36,
+          "luvas": 500000,
+          "bonus": 80000
+        },
+        {
+          "slot": "secundario",
+          "company": "Banrisul",
+          "monthly": 200000,
+          "months": 24,
+          "bonus": 30000
+        },
+        {
+          "slot": "material",
+          "company": "New Balance",
+          "monthly": 350000,
+          "months": 36,
+          "bonus": 50000
+        }
+      ]
+    },
+    "chapecoense": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/chapecoense-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/chapecoense-2.webp",
+      "stadiumName": "Arena Condá",
+      "stadiumCity": "Chapecó",
+      "ctName": "CT da Água Amarela",
+      "tv": "Globo / Record / CazéTV / Premiere",
+      "startIdols": [
+        "Bruno Rangel",
+        "Neném",
+        "Danilo",
+        "Cleber Santana",
+        "Kempes",
+        "Índio",
+        "Alan Ruschel",
+        "Neto",
+        "Jandir",
+        "Jakson Follmann"
+      ],
+      "startSponsors": [
+        {
+          "slot": "master",
+          "company": "ZeroUm",
+          "monthly": 180000,
+          "months": 24,
+          "bonus": 25000
+        },
+        {
+          "slot": "secundario",
+          "company": "Aurora Coop",
+          "monthly": 100000,
+          "months": 36,
+          "bonus": 15000
+        },
+        {
+          "slot": "material",
+          "company": "Kappa",
+          "monthly": 110000,
+          "months": 24,
+          "bonus": 15000
+        }
+      ]
+    },
+    "mirassol": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/mirassol-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/mirassol-2.webp",
+      "stadiumName": "Estádio José Maria de Campos Maia",
+      "stadiumCity": "Mirassol",
+      "ctName": "CT do Mirassol",
+      "tv": "Globo / Record / CazéTV / Premiere",
+      "startIdols": [
+        "Xuxa",
+        "Camilo",
+        "Reniê",
+        "Alex Muralha",
+        "Neto Moura"
+      ],
+      "startSponsors": [
+        {
+          "slot": "master",
+          "company": "Bebidas Poty",
+          "monthly": 150000,
+          "months": 36,
+          "bonus": 20000
+        },
+        {
+          "slot": "secundario",
+          "company": "Seara",
+          "monthly": 100000,
+          "months": 24,
+          "bonus": 15000
+        },
+        {
+          "slot": "material",
+          "company": "Athleta",
+          "monthly": 85000,
+          "months": 24,
+          "bonus": 10000
+        }
+      ]
+    },
+    "vitoria": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/vitoria-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/vitoria-2.webp",
+      "stadiumName": "Estádio Barradão",
+      "stadiumCity": "Salvador",
+      "ctName": "CT Manoel Pontes Tanajura",
+      "tv": "Globo / SporTV / Premiere",
+      "startIdols": [
+        "Bebeto",
+        "Petković",
+        "Vampeta",
+        "Ramon Menezes",
+        "Índio",
+        "Dida",
+        "Edílson",
+        "Osvaldo",
+        "Paulo Rodrigues",
+        "Nadson"
+      ],
+      "startSponsors": [
+        {
+          "slot": "master",
+          "company": "7k",
+          "monthly": 220000,
+          "months": 24,
+          "bonus": 30000
+        },
+        {
+          "slot": "secundario",
+          "company": "Plano Brasil Saúde",
+          "monthly": 70000,
+          "months": 12,
+          "bonus": 10000
+        },
+        {
+          "slot": "material",
+          "company": "Volt Sport",
+          "monthly": 120000,
+          "months": 36,
+          "bonus": 15000
+        }
+      ]
+    },
+    "remo": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/remo-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/remo-2.webp",
+      "stadiumName": "Estádio Mangueirão",
+      "stadiumCity": "Belém",
+      "ctName": "CT Rei da Amazônia",
+      "tv": "Globo / SporTV / Premiere",
+      "startIdols": [
+        "Alcino",
+        "Artur",
+        "Mesquita",
+        "Vinícius",
+        "Bira",
+        "Dadinho",
+        "Pedro Paulo",
+        "Rosemiro",
+        "Agnaldo",
+        "Giovanni"
+      ],
+      "startSponsors": [
+        {
+          "slot": "master",
+          "company": "VaideBet",
+          "monthly": 180000,
+          "months": 12,
+          "bonus": 25000
+        },
+        {
+          "slot": "secundario",
+          "company": "Banpará",
+          "monthly": 80000,
+          "months": 24,
+          "bonus": 10000
+        },
+        {
+          "slot": "material",
+          "company": "Volt Sport",
+          "monthly": 110000,
+          "months": 36,
+          "bonus": 15000
+        }
+      ]
+    },
+    "juventude": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/juventude-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/juventude-2.webp",
+      "stadiumName": "Estádio Alfredo Jaconi",
+      "stadiumCity": "Caxias do Sul",
+      "ctName": "CFAC Juventude",
+      "tv": "Disney+ / ESPN / RedeTV! / GOAT",
+      "startIdols": [
+        "Lauro",
+        "Lory Tonietto",
+        "Mário Martini",
+        "Marcelo Costa",
+        "Felipão",
+        "Flávio Campos",
+        "Márcio",
+        "Adaílton"
+      ]
+    },
+    "fortaleza": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/fortaleza-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/fortaleza-2.webp",
+      "stadiumName": "Arena Castelão",
+      "stadiumCity": "Fortaleza",
+      "ctName": "Centro de Excelência Alcides Santos",
+      "tv": "Disney+ / ESPN / RedeTV! / GOAT",
+      "startIdols": [
+        "Clodoaldo",
+        "Tinga",
+        "Sandro Precheca",
+        "Mozart Gomes",
+        "Rinaldo",
+        "Geraldino Saravá",
+        "Yago Pikachu",
+        "Marcelo Boeck"
+      ]
+    },
+    "gremio-novorizontino": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/gremio-novorizontino-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/gremio-novorizontino-2.webp",
+      "stadiumName": "Estádio Jorge Ismael de Biasi",
+      "stadiumCity": "Novo Horizonte",
+      "ctName": "CT Gino de Biasi",
+      "tv": "Disney+ / ESPN / RedeTV! / GOAT"
+    },
+    "sport": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/sport-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/sport-2.webp",
+      "stadiumName": "Ilha do Retiro",
+      "stadiumCity": "Recife",
+      "ctName": "CT José de Andrade Médicis",
+      "tv": "Disney+ / ESPN / RedeTV! / GOAT",
+      "startIdols": [
+        "Magrão",
+        "Leonardo",
+        "Ademir de Menezes",
+        "Vavá",
+        "Durval",
+        "Diego Souza",
+        "Carlinhos Bala",
+        "Manga",
+        "Traçaia",
+        "Dario"
+      ]
+    },
+    "crb": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/crb-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/crb-2.webp",
+      "stadiumName": "Estádio Rei Pelé",
+      "stadiumCity": "Maceió",
+      "ctName": "CT Ninho do Galo",
+      "tv": "Disney+ / ESPN / RedeTV! / GOAT",
+      "startIdols": [
+        "Joãozinho Paulista",
+        "Silva",
+        "Neto Baiano",
+        "Roberval Davino",
+        "Roberto Menezes",
+        "Zé Carlos",
+        "Anselmo Ramon"
+      ]
+    },
+    "criciuma": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/criciuma-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/criciuma-2.webp",
+      "stadiumName": "Estádio Heriberto Hülse",
+      "stadiumCity": "Criciúma",
+      "ctName": "CT Antenor Angeloni",
+      "tv": "Disney+ / ESPN / RedeTV! / GOAT",
+      "startIdols": [
+        "Vanderlei Mior",
+        "Jairo Lenzi",
+        "Roberto Cavalo",
+        "Paulo Baier",
+        "Felipão",
+        "Alexandre",
+        "Grizzo",
+        "Zé Carlos"
+      ]
+    },
+    "ceara": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ceara-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ceara-2.webp",
+      "stadiumName": "Arena Castelão",
+      "stadiumCity": "Fortaleza",
+      "ctName": "CT Luís Campos",
+      "tv": "Disney+ / ESPN / RedeTV! / GOAT",
+      "startIdols": [
+        "Dimas Filgueiras",
+        "Magno Alves",
+        "Ricardinho",
+        "Luiz Otávio",
+        "Mitotônio",
+        "Sérgio Alves",
+        "Mota",
+        "Vina"
+      ]
+    },
+    "vila-nova": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/vila-nova-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/vila-nova-2.webp",
+      "stadiumName": "Estádio Onésio Brasileiro Alvarenga",
+      "stadiumCity": "Goiânia",
+      "ctName": "CT Vila do Tigre",
+      "tv": "Disney+ / ESPN / RedeTV! / GOAT",
+      "startIdols": [
+        "Guilherme",
+        "Túlio Maravilha",
+        "Zé Roberto",
+        "Bé",
+        "Roni",
+        "Fernandão",
+        "Frontini"
+      ]
+    },
+    "atletico-go": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/atletico-go-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/atletico-go-2.webp",
+      "stadiumName": "Estádio Antônio Accioly",
+      "stadiumCity": "Goiânia",
+      "ctName": "CT do Dragão",
+      "tv": "Disney+ / ESPN / RedeTV! / GOAT",
+      "startIdols": [
+        "Márcio",
+        "Epitácio",
+        "Valdeir",
+        "Baltazar",
+        "Robston",
+        "Pituca",
+        "Jorginho"
+      ]
+    },
+    "goias": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/goias-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/goias-2.webp",
+      "stadiumName": "Estádio Hailé Pinheiro",
+      "stadiumCity": "Goiânia",
+      "ctName": "CT Edmo Pinheiro",
+      "tv": "Disney+ / ESPN / RedeTV! / GOAT",
+      "startIdols": [
+        "Harlei",
+        "Araújo",
+        "Fernandão",
+        "Iarley",
+        "Túlio Maravilha",
+        "Paulo Baier",
+        "Alex Dias",
+        "Josué"
+      ]
+    },
+    "operario-pr": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/operario-pr-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/operario-pr-2.webp",
+      "stadiumName": "Estádio Germano Krüger",
+      "stadiumCity": "Ponta Grossa",
+      "ctName": "CT da UEPG",
+      "tv": "Disney+ / ESPN / RedeTV! / GOAT",
+      "startIdols": [
+        "Duílio Dias",
+        "Simão",
+        "Pedrinho",
+        "Ládel",
+        "Djalma"
+      ]
+    },
+    "botafogo-sp": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/botafogo-sp-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/botafogo-sp-2.webp",
+      "stadiumName": "Estádio Santa Cruz",
+      "stadiumCity": "Ribeirão Preto",
+      "ctName": "Botafogo Academy",
+      "tv": "Disney+ / ESPN / RedeTV! / GOAT",
+      "startIdols": [
+        "Sócrates",
+        "Raí",
+        "Zé Mário",
+        "Geraldão",
+        "Antoninho"
+      ],
+      "startNaming": {
+        "name": "Arena Nicnet",
+        "company": "Nicnet",
+        "yearly": 350000,
+        "years": 3
+      }
+    },
+    "athletic-club": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/athletic-club-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/athletic-club-2.webp",
+      "stadiumName": "Estádio Joaquim Portugal",
+      "stadiumCity": "São João del-Rei",
+      "ctName": "CT Magno dos Santos",
+      "tv": "Disney+ / ESPN / RedeTV! / GOAT",
+      "startNaming": {
+        "name": "Arena Sicredi",
+        "company": "Sicredi",
+        "yearly": 400000,
+        "years": 3
+      }
+    },
+    "sao-bernardo": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/sao-bernardo-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/sao-bernardo-2.webp",
+      "stadiumName": "Estádio Primeiro de Maio",
+      "stadiumCity": "São Bernardo do Campo",
+      "tv": "Globo / SporTV / Premiere"
+    },
+    "cuiaba": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/cuiaba-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/cuiaba-2.webp",
+      "stadiumName": "Arena Pantanal",
+      "stadiumCity": "Cuiabá",
+      "ctName": "CT Manoel Dresch",
+      "tv": "Disney+ / ESPN / RedeTV! / GOAT",
+      "startIdols": [
+        "Bogé",
+        "Anderson Conceição",
+        "Elton",
+        "Jenison",
+        "Deyverson"
+      ]
+    },
+    "avai": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/avai-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/avai-2.webp",
+      "stadiumName": "Estádio da Ressacada",
+      "stadiumCity": "Florianópolis",
+      "ctName": "CFA da Ressacada",
+      "tv": "Disney+ / ESPN / RedeTV! / GOAT",
+      "startIdols": [
+        "Marquinhos",
+        "Zenon",
+        "Saulzinho",
+        "Adilson Heleno",
+        "Cléber Santana",
+        "Evando",
+        "Toninho Quintino"
+      ]
+    },
+    "ponte-preta": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ponte-preta-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ponte-preta-2.webp",
+      "stadiumName": "Estádio Moisés Lucarelli",
+      "stadiumCity": "Campinas",
+      "ctName": "CT do Jardim Eulina",
+      "tv": "Disney+ / ESPN / RedeTV! / GOAT",
+      "startIdols": [
+        "Dicá",
+        "Carlos",
+        "Oscar",
+        "Polozzi",
+        "Aranha",
+        "William Pottker",
+        "Luís Fabiano",
+        "Washington"
+      ]
+    },
+    "nautico": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/nautico-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/nautico-2.webp",
+      "stadiumName": "Estádio dos Aflitos",
+      "stadiumCity": "Recife",
+      "ctName": "CT Wilson Campos",
+      "tv": "Globo / SporTV / Premiere",
+      "startIdols": [
+        "Bita",
+        "Kuki",
+        "Jorge Mendonça",
+        "Fernando Carvalheira",
+        "Ivan Brondi",
+        "Nado",
+        "Lúcio Surubim"
+      ]
+    },
+    "londrina": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/londrina-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/londrina-2.webp",
+      "stadiumName": "Estádio do Café",
+      "stadiumCity": "Londrina",
+      "tv": "Disney+ / ESPN / RedeTV! / GOAT",
+      "startIdols": [
+        "Gauchinho",
+        "Carlos Alberto Garcia",
+        "Neneca",
+        "Zé Roberto",
+        "Marinho"
+      ]
+    },
+    "america-mg": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/america-mg-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/america-mg-2.webp",
+      "stadiumName": "Arena Independência",
+      "stadiumCity": "Belo Horizonte",
+      "ctName": "CT Lanna Drumond",
+      "tv": "Disney+ / ESPN / RedeTV! / GOAT",
+      "startIdols": [
+        "Satyro Taboada",
+        "Jair Bala",
+        "Euller",
+        "Milagres",
+        "Fábio Júnior",
+        "Juninho",
+        "Palhinha"
+      ]
+    },
+    "maringa": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/maringa-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/maringa-2.webp",
+      "stadiumName": "Estádio Willie Davids",
+      "stadiumCity": "Maringá",
+      "ctName": "CT do Maringá FC",
+      "tv": "SportyNet / Band / Canal do Benja"
+    },
+    "santa-cruz": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/santa-cruz-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/santa-cruz-2.webp",
+      "stadiumName": "Estádio do Arruda",
+      "stadiumCity": "Recife",
+      "ctName": "CT Ninho das Cobras",
+      "tv": "SportyNet / Band / Canal do Benja",
+      "startIdols": [
+        "Givanildo Oliveira",
+        "Grafite",
+        "Birigüi",
+        "Tiago Cardoso",
+        "Ramon",
+        "Nunes",
+        "Carlinhos Bala"
+      ]
+    },
+    "ferroviaria": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ferroviaria-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ferroviaria-2.webp",
+      "stadiumName": "Arena Fonte Luminosa",
+      "stadiumCity": "Araraquara",
+      "ctName": "CT do Pinheirinho",
+      "tv": "SportyNet / Band / Canal do Benja"
+    },
+    "inter-de-limeira": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/inter-de-limeira-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/inter-de-limeira-2.webp",
+      "stadiumName": "Estádio Major Levy Sobrinho",
+      "stadiumCity": "Limeira",
+      "ctName": "CT do Horto Florestal",
+      "tv": "SportyNet / Band / Canal do Benja"
+    },
+    "brusque": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/brusque-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/brusque-2.webp",
+      "stadiumName": "Estádio Augusto Bauer",
+      "stadiumCity": "Brusque",
+      "ctName": "CT Rolf Erbe",
+      "tv": "SportyNet / Band / Canal do Benja"
+    },
+    "guarani-campinas": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/guarani-campinas-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/guarani-campinas-2.webp",
+      "stadiumName": "Estádio Brinco de Ouro",
+      "stadiumCity": "Campinas",
+      "ctName": "CT do Bugre",
+      "tv": "SportyNet / Band / Canal do Benja",
+      "startIdols": [
+        "Careca",
+        "Jorge Mendonça",
+        "Zenon",
+        "Amoroso",
+        "Fumagalli",
+        "Neto",
+        "Evair"
+      ]
+    },
+    "amazonas-fc": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/amazonas-fc-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/amazonas-fc-2.webp",
+      "stadiumName": "Arena da Amazônia",
+      "stadiumCity": "Manaus",
+      "tv": "SportyNet / Band / Canal do Benja"
+    },
+    "ypiranga": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ypiranga-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ypiranga-2.webp",
+      "stadiumName": "Estádio Colosso da Lagoa",
+      "stadiumCity": "Erechim",
+      "tv": "SportyNet / Band / Canal do Benja"
+    },
+    "paysandu": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/paysandu-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/paysandu-2.webp",
+      "stadiumName": "Estádio da Curuzu",
+      "stadiumCity": "Belém",
+      "ctName": "CT Raul Aguilera",
+      "tv": "SportyNet / Band / Canal do Benja",
+      "startIdols": [
+        "Quarentinha",
+        "Vandick",
+        "Robgol",
+        "Iarley",
+        "Cacaio",
+        "Lecheva"
+      ]
+    },
+    "caxias": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/caxias-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/caxias-2.webp",
+      "stadiumName": "Estádio Centenário",
+      "stadiumCity": "Caxias do Sul",
+      "ctName": "Baixada Rubra",
+      "tv": "SportyNet / Band / Canal do Benja"
+    },
+    "figueirense": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/figueirense-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/figueirense-2.webp",
+      "stadiumName": "Estádio Orlando Scarpelli",
+      "stadiumCity": "Florianópolis",
+      "ctName": "CFT do Cambirela",
+      "tv": "SportyNet / Band / Canal do Benja"
+    },
+    "volta-redonda": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/volta-redonda-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/volta-redonda-2.webp",
+      "stadiumName": "Estádio Raulino de Oliveira",
+      "stadiumCity": "Volta Redonda",
+      "ctName": "CT João Havelange",
+      "tv": "SportyNet / Band / Canal do Benja"
+    },
+    "botafogo-pb": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/botafogo-pb-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/botafogo-pb-2.webp",
+      "stadiumName": "Estádio Almeidão",
+      "stadiumCity": "João Pessoa",
+      "ctName": "CT Maravilha do Contorno",
+      "tv": "SportyNet / Band / Canal do Benja"
+    },
+    "ituano": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ituano-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ituano-2.webp",
+      "stadiumName": "Estádio Novelli Júnior",
+      "stadiumCity": "Itu",
+      "ctName": "CT Novelli Júnior",
+      "tv": "SportyNet / Band / Canal do Benja"
+    },
+    "floresta": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/floresta-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/floresta-2.webp",
+      "stadiumName": "Estádio Presidente Vargas",
+      "stadiumCity": "Fortaleza",
+      "tv": "SportyNet / Band / Canal do Benja"
+    },
+    "anapolis": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/anapolis-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/anapolis-2.webp",
+      "stadiumName": "Estádio Jonas Duarte",
+      "stadiumCity": "Anápolis",
+      "tv": "SportyNet / Band / Canal do Benja"
+    },
+    "confianca": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/confianca-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/confianca-2.webp",
+      "stadiumName": "Arena Batistão",
+      "stadiumCity": "Aracaju",
+      "ctName": "CT Sabino Ribeiro",
+      "tv": "SportyNet / Band / Canal do Benja"
+    },
+    "itabaiana": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/itabaiana-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/itabaiana-2.webp",
+      "stadiumName": "Estádio Etelvino Mendonça",
+      "stadiumCity": "Itabaiana",
+      "tv": "SportyNet / Band / Canal do Benja"
+    },
+    "maranhao": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/maranhao-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/maranhao-2.webp",
+      "stadiumName": "Estádio Castelão",
+      "stadiumCity": "São Luís",
+      "tv": "SportyNet / Band / Canal do Benja"
+    },
+    "barra-fc": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/barra-fc-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/barra-fc-2.webp",
+      "stadiumName": "Arena Barra FC",
+      "stadiumCity": "Itajaí",
+      "ctName": "CT do Pescador",
+      "tv": "SportyNet / Band / Canal do Benja"
+    },
+    "trem": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/trem-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/trem-2.webp",
+      "stadiumName": "Estádio Zerão",
+      "stadiumCity": "Macapá",
+      "tv": "Band / Metrópoles Esportes"
+    },
+    "capital-df": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/capital-df-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/capital-df-2.webp",
+      "stadiumName": "Estádio JK",
+      "stadiumCity": "Paranoá",
+      "tv": "Band / Metrópoles Esportes"
+    },
+    "abc": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/abc-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/abc-2.webp",
+      "stadiumName": "Estádio Frasqueirão",
+      "stadiumCity": "Natal",
+      "ctName": "CT Alberi Ferreira de Melo",
+      "tv": "Band / Metrópoles Esportes"
+    },
+    "uberlandia": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/uberlandia-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/uberlandia-2.webp",
+      "stadiumName": "Estádio Parque do Sabiá",
+      "stadiumCity": "Uberlândia",
+      "ctName": "CT Ninho do Periquito",
+      "tv": "Band / Metrópoles Esportes"
+    },
+    "goiatubago-bra": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/goiatubago-bra-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/goiatubago-bra-2.webp",
+      "stadiumName": "Estádio Divinão",
+      "stadiumCity": "Goiatuba",
+      "tv": "Band / Metrópoles Esportes"
+    },
+    "csa": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/csa-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/csa-2.webp",
+      "stadiumName": "Estádio Rei Pelé",
+      "stadiumCity": "Maceió",
+      "ctName": "CT Gustavo Paiva",
+      "tv": "Band / Metrópoles Esportes"
+    },
+    "iguatu": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/iguatu-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/iguatu-2.webp",
+      "stadiumName": "Estádio Morenão",
+      "stadiumCity": "Iguatu",
+      "tv": "Band / Metrópoles Esportes"
+    },
+    "ferroviario": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ferroviario-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ferroviario-2.webp",
+      "stadiumName": "Estádio Presidente Vargas",
+      "stadiumCity": "Fortaleza",
+      "ctName": "Vila Olímpica Elzir Cabral",
+      "tv": "Band / Metrópoles Esportes"
+    },
+    "brasil-de-pelotas": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/brasil-de-pelotas-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/brasil-de-pelotas-2.webp",
+      "stadiumName": "Estádio Bento Freitas",
+      "stadiumCity": "Pelotas",
+      "tv": "Band / Metrópoles Esportes"
+    },
+    "retro": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/retro-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/retro-2.webp",
+      "stadiumName": "Arena de Pernambuco",
+      "stadiumCity": "São Lourenço da Mata",
+      "ctName": "CT do Retrô FC Brasil",
+      "tv": "Band / Metrópoles Esportes"
+    },
+    "parnahyba-pi": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/parnahyba-pi-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/parnahyba-pi-2.webp",
+      "stadiumName": "Estádio Pedro Alelaf",
+      "stadiumCity": "Parnaíba",
+      "tv": "Band / Metrópoles Esportes"
+    },
+    "operario-ms": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/operario-ms-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/operario-ms-2.webp",
+      "stadiumName": "Estádio Jacques da Luz",
+      "stadiumCity": "Campo Grande",
+      "tv": "Band / Metrópoles Esportes"
+    },
+    "azuriz": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/azuriz-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/azuriz-2.webp",
+      "stadiumName": "Estádio Os Pioneiros",
+      "stadiumCity": "Pato Branco",
+      "ctName": "CT do Azuriz",
+      "tv": "Band / Metrópoles Esportes"
+    },
+    "juazeirense": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/juazeirense-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/juazeirense-2.webp",
+      "stadiumName": "Estádio Adauto Moraes",
+      "stadiumCity": "Juazeiro",
+      "tv": "Band / Metrópoles Esportes"
+    },
+    "cianorte": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/cianorte-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/cianorte-2.webp",
+      "stadiumName": "Estádio Albino Turbay",
+      "stadiumCity": "Cianorte",
+      "tv": "Band / Metrópoles Esportes"
+    },
+    "independencia-ac": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/independencia-ac-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/independencia-ac-2.webp",
+      "stadiumName": "Arena da Floresta",
+      "stadiumCity": "Rio Branco",
+      "tv": "Band / Metrópoles Esportes"
+    },
+    "pouso-alegre": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/pouso-alegre-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/pouso-alegre-2.webp",
+      "stadiumName": "Estádio Manduzão",
+      "stadiumCity": "Pouso Alegre",
+      "tv": "Band / Metrópoles Esportes"
+    },
+    "tombense-mg": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/tombense-mg-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/tombense-mg-2.webp",
+      "stadiumName": "Estádio Almeidão",
+      "stadiumCity": "Tombos",
+      "ctName": "CT do Tombense",
+      "tv": "Band / Metrópoles Esportes"
+    },
+    "manaus": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/manaus-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/manaus-2.webp",
+      "stadiumName": "Arena da Amazônia",
+      "stadiumCity": "Manaus",
+      "tv": "Band / Metrópoles Esportes"
+    },
+    "ceilandia": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ceilandia-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ceilandia-2.webp",
+      "stadiumName": "Estádio Abadião",
+      "stadiumCity": "Ceilândia",
+      "tv": "Band / Metrópoles Esportes"
+    }
+  }
+}
