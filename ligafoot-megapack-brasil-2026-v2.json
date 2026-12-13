@@ -271,70 +271,57 @@
   ],
   "outlets": [
     {
-      "id": "mod:br-o1",
+      "id": "br_ze",
       "name": "ge.globo",
-      "kind": "web",
-      "countries": [
-        "BR"
-      ],
-      "style": "webGreen"
+      "kind": "web"
     },
     {
-      "id": "mod:br-o2",
-      "name": "ESPN Brasil",
-      "kind": "tv",
-      "countries": [
-        "BR"
-      ],
-      "style": "tabRed"
-    },
-    {
-      "id": "mod:br-o3",
-      "name": "TNT Sports Brasil",
-      "kind": "tv",
-      "countries": [
-        "BR"
-      ],
-      "style": "navy"
-    },
-    {
-      "id": "mod:br-o4",
-      "name": "CazéTV",
-      "kind": "tv",
-      "countries": [
-        "BR"
-      ],
-      "style": "tv"
-    },
-    {
-      "id": "mod:br-o5",
-      "name": "SporTV",
-      "kind": "tv",
-      "countries": [
-        "BR"
-      ],
-      "style": "blue"
-    },
-    {
-      "id": "mod:br-o6",
-      "name": "UOL Esporte",
-      "kind": "web",
-      "countries": [
-        "BR"
-      ],
-      "style": "orange"
-    },
-    {
-      "id": "mod:br-o7",
+      "id": "br_chute",
       "name": "Lance!",
-      "kind": "web",
-      "countries": [
-        "BR"
-      ],
-      "style": "tabBox"
+      "kind": "paper"
     },
     {
-      "id": "mod:br-o8",
+      "id": "br_ezpn",
+      "name": "ESPN Brasil",
+      "kind": "tv"
+    },
+    {
+      "id": "br_sportv",
+      "name": "SporTV",
+      "kind": "tv"
+    },
+    {
+      "id": "br_jovempao",
+      "name": "Jovem Pan Esportes",
+      "kind": "radio"
+    },
+    {
+      "id": "br_uau",
+      "name": "UOL Esporte",
+      "kind": "web"
+    },
+    {
+      "id": "br_teniot",
+      "name": "TNT Sports Brasil",
+      "kind": "tv"
+    },
+    {
+      "id": "br_joze",
+      "name": "CazéTV",
+      "kind": "web"
+    },
+    {
+      "id": "br_banda",
+      "name": "Band Esportes",
+      "kind": "tv"
+    },
+    {
+      "id": "br_placa",
+      "name": "Placar",
+      "kind": "paper"
+    },
+    {
+      "id": "mod:br-o1",
       "name": "Rádio Itatiaia",
       "kind": "radio",
       "countries": [
@@ -343,7 +330,7 @@
       "style": "tabRed"
     },
     {
-      "id": "mod:br-o9",
+      "id": "mod:br-o2",
       "name": "Rádio Gaúcha",
       "kind": "radio",
       "countries": [
@@ -352,16 +339,16 @@
       "style": "blue"
     },
     {
-      "id": "mod:br-o10",
+      "id": "mod:br-o3",
       "name": "Rádio Bandeirantes",
       "kind": "radio",
       "countries": [
         "BR"
       ],
-      "style": "classic"
+      "style": "navy"
     },
     {
-      "id": "mod:br-o11",
+      "id": "mod:br-o4",
       "name": "Trivela",
       "kind": "web",
       "countries": [
@@ -370,16 +357,7 @@
       "style": "webGreen"
     },
     {
-      "id": "mod:br-o12",
-      "name": "Placar",
-      "kind": "paper",
-      "countries": [
-        "BR"
-      ],
-      "style": "magazine"
-    },
-    {
-      "id": "mod:br-o13",
+      "id": "mod:br-o5",
       "name": "Estadão Esportes",
       "kind": "paper",
       "countries": [
@@ -388,35 +366,8 @@
       "style": "classic"
     },
     {
-      "id": "mod:br-o14",
+      "id": "mod:br-o6",
       "name": "Folha Esporte",
-      "kind": "paper",
-      "countries": [
-        "BR"
-      ],
-      "style": "tabBox"
-    },
-    {
-      "id": "mod:br-o15",
-      "name": "Diário do Nordeste",
-      "kind": "paper",
-      "countries": [
-        "BR"
-      ],
-      "style": "blue"
-    },
-    {
-      "id": "mod:br-o16",
-      "name": "NE45",
-      "kind": "web",
-      "countries": [
-        "BR"
-      ],
-      "style": "orange"
-    },
-    {
-      "id": "mod:br-o17",
-      "name": "Zero Hora",
       "kind": "paper",
       "countries": [
         "BR"
@@ -424,16 +375,43 @@
       "style": "classic"
     },
     {
-      "id": "mod:br-o18",
+      "id": "mod:br-o7",
+      "name": "Diário do Nordeste",
+      "kind": "web",
+      "countries": [
+        "BR"
+      ],
+      "style": "orange"
+    },
+    {
+      "id": "mod:br-o8",
+      "name": "NE45",
+      "kind": "web",
+      "countries": [
+        "BR"
+      ],
+      "style": "tabBox"
+    },
+    {
+      "id": "mod:br-o9",
+      "name": "Zero Hora",
+      "kind": "paper",
+      "countries": [
+        "BR"
+      ],
+      "style": "blue"
+    },
+    {
+      "id": "mod:br-o10",
       "name": "O Tempo Sports",
       "kind": "web",
       "countries": [
         "BR"
       ],
-      "style": "navy"
+      "style": "orange"
     },
     {
-      "id": "mod:br-o19",
+      "id": "mod:br-o11",
       "name": "Banda B",
       "kind": "radio",
       "countries": [
@@ -442,13 +420,13 @@
       "style": "tabRed"
     },
     {
-      "id": "mod:br-o20",
+      "id": "mod:br-o12",
       "name": "Rádio Jornal PE",
       "kind": "radio",
       "countries": [
         "BR"
       ],
-      "style": "orange"
+      "style": "tabRed"
     }
   ],
   "sponsors": [
