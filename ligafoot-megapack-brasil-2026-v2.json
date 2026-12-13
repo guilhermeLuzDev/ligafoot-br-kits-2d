@@ -4,7 +4,7 @@
   "name": "Megapack Brasil Realista 2026",
   "author": "guilhermeLuzDev",
   "description": "Megapack definitivo do Brasil 2026: 111 clubes (222 uniformes 2D, Séries A a D + Sem Divisão), 30 técnicos e 30 presidentes reais, 80 estádios, 59 CTs, torcidas, 335 ídolos, 89 patrocinadores, 25 árbitros CBF, 20 veículos de imprensa, regras da CBF e 2 copas extras.",
-  "modVersion": "2.0.0",
+  "modVersion": "2.1.0",
   "countryExtras": {
     "brasil": {
       "currency": "Real",
@@ -2480,7 +2480,8 @@
       "fireBoard": 22,
       "rep": 80,
       "level": 16,
-      "cash": 14000000
+      "cash": 14000000,
+      "leagueId": "brSerieB"
     },
     "sao-paulo": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/sao-paulo-1.webp",
@@ -2776,7 +2777,8 @@
       "fireBoard": 22,
       "rep": 80,
       "level": 15,
-      "cash": 9000000
+      "cash": 9000000,
+      "leagueId": "brSerieB"
     },
     "coritiba": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/coritiba-1.webp",
@@ -2945,7 +2947,8 @@
       "fireBoard": 16,
       "rep": 60,
       "level": 13,
-      "cash": 4000000
+      "cash": 4000000,
+      "leagueId": "brSerieB"
     },
     "mirassol": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/mirassol-1.webp",
@@ -3108,7 +3111,8 @@
       "fireBoard": 18,
       "rep": 60,
       "level": 13,
-      "cash": 4200000
+      "cash": 4200000,
+      "leagueId": "brSerieB"
     },
     "juventude": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/juventude-1.webp",
@@ -3139,7 +3143,8 @@
       "fireBoard": 16,
       "rep": 60,
       "level": 13,
-      "cash": 3500000
+      "cash": 3500000,
+      "leagueId": "brSerieA"
     },
     "fortaleza": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/fortaleza-1.webp",
@@ -3170,7 +3175,8 @@
       "fireBoard": 18,
       "rep": 60,
       "level": 14,
-      "cash": 6500000
+      "cash": 6500000,
+      "leagueId": "brSerieA"
     },
     "gremio-novorizontino": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/gremio-novorizontino-1.webp",
@@ -3191,7 +3197,8 @@
       "fireBoard": 15,
       "rep": 40,
       "level": 12,
-      "cash": 3000000
+      "cash": 3000000,
+      "leagueId": "brSerieA"
     },
     "sport": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/sport-1.webp",
@@ -3346,7 +3353,8 @@
       "fireBoard": 20,
       "rep": 40,
       "level": 12,
-      "cash": 2400000
+      "cash": 2400000,
+      "leagueId": "brSerieA"
     },
     "atletico-go": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/atletico-go-1.webp",
@@ -3574,7 +3582,8 @@
       "fireBoard": 18,
       "rep": 60,
       "level": 12,
-      "cash": 2600000
+      "cash": 2600000,
+      "leagueId": "brSerieC"
     },
     "ponte-preta": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ponte-preta-1.webp",
@@ -3605,7 +3614,8 @@
       "fireBoard": 20,
       "rep": 40,
       "level": 11,
-      "cash": 2000000
+      "cash": 2000000,
+      "leagueId": "brSerieC"
     },
     "nautico": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/nautico-1.webp",
@@ -3662,7 +3672,8 @@
       "fireBoard": 16,
       "rep": 40,
       "level": 11,
-      "cash": 1800000
+      "cash": 1800000,
+      "leagueId": "brSerieC"
     },
     "america-mg": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/america-mg-1.webp",
@@ -3692,7 +3703,8 @@
       "fireBoard": 16,
       "rep": 60,
       "level": 12,
-      "cash": 3200000
+      "cash": 3200000,
+      "leagueId": "brSerieC"
     },
     "maringa": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/maringa-1.webp",
@@ -3713,7 +3725,8 @@
       "fireBoard": 14,
       "rep": 40,
       "level": 9,
-      "cash": 1200000
+      "cash": 1200000,
+      "leagueId": "brSerieB"
     },
     "santa-cruz": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/santa-cruz-1.webp",
@@ -3743,7 +3756,8 @@
       "fireBoard": 22,
       "rep": 40,
       "level": 10,
-      "cash": 1500000
+      "cash": 1500000,
+      "leagueId": "brSerieB"
     },
     "ferroviaria": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ferroviaria-1.webp",
@@ -3764,7 +3778,8 @@
       "fireBoard": 15,
       "rep": 40,
       "level": 10,
-      "cash": 1500000
+      "cash": 1500000,
+      "leagueId": "brSerieB"
     },
     "inter-de-limeira": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/inter-de-limeira-1.webp",
@@ -3785,7 +3800,8 @@
       "fireBoard": 14,
       "rep": 40,
       "level": 9,
-      "cash": 1000000
+      "cash": 1000000,
+      "leagueId": "brSerieB"
     },
     "brusque": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/brusque-1.webp",
@@ -4073,7 +4089,8 @@
       "fireBoard": 16,
       "rep": 40,
       "level": 8,
-      "cash": 950000
+      "cash": 950000,
+      "leagueId": "brSerieD"
     },
     "itabaiana": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/itabaiana-1.webp",
@@ -4093,7 +4110,8 @@
       "fireBoard": 14,
       "rep": 20,
       "level": 8,
-      "cash": 800000
+      "cash": 800000,
+      "leagueId": "brSerieD"
     },
     "maranhao": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/maranhao-1.webp",
@@ -4195,7 +4213,8 @@
       "fireBoard": 18,
       "rep": 40,
       "level": 7,
-      "cash": 750000
+      "cash": 750000,
+      "leagueId": "brSerieC"
     },
     "uberlandia": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/uberlandia-1.webp",
@@ -4216,7 +4235,8 @@
       "fireBoard": 14,
       "rep": 20,
       "level": 6,
-      "cash": 550000
+      "cash": 550000,
+      "leagueId": "brSerieC"
     },
     "goiatubago-bra": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/goiatubago-bra-1.webp",
