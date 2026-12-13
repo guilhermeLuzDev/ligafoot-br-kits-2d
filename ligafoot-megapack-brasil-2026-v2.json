@@ -554,6 +554,12 @@
       "tier": 2
     },
     {
+      "id": "sp-br-89",
+      "name": "Centrum",
+      "kind": "company",
+      "tier": 2
+    },
+    {
       "id": "sp-br-34",
       "name": "Superbet",
       "kind": "company",
@@ -1447,7 +1453,7 @@
         },
         {
           "slot": "secundario",
-          "company": "Banco Inter",
+          "company": "Banco BMG",
           "monthly": 160000,
           "months": 24,
           "bonus": 25000
@@ -1497,10 +1503,10 @@
         },
         {
           "slot": "secundario",
-          "company": "Unimed",
-          "monthly": 140000,
+          "company": "BYD",
+          "monthly": 160000,
           "months": 24,
-          "bonus": 20000
+          "bonus": 25000
         },
         {
           "slot": "material",
@@ -1642,17 +1648,17 @@
         },
         {
           "slot": "secundario",
-          "company": "TIM Brasil",
+          "company": "Centrum",
           "monthly": 180000,
           "months": 24,
           "bonus": 25000
         },
         {
           "slot": "material",
-          "company": "Reebok",
-          "monthly": 350000,
+          "company": "Mizuno",
+          "monthly": 400000,
           "months": 36,
-          "bonus": 50000
+          "bonus": 60000
         }
       ]
     },
@@ -1710,7 +1716,7 @@
     "rb-bragantino": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/rb-bragantino-1.webp",
       "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/rb-bragantino-2.webp",
-      "stadiumName": "Estádio Nabi Abi Chedid",
+      "stadiumName": "Estádio Cícero de Souza Marques",
       "stadiumCity": "Bragança Paulista",
       "ctName": "CPD Red Bull Bragantino",
       "tv": "Globo / SporTV / Premiere",
@@ -1769,12 +1775,6 @@
         "Nikão",
         "Weverton"
       ],
-      "startNaming": {
-        "name": "Ligga Arena",
-        "company": "Ligga Telecom",
-        "yearly": 2200000,
-        "years": 5
-      },
       "startSponsors": [
         {
           "slot": "master",
@@ -2549,6 +2549,7 @@
       "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ypiranga-2.webp",
       "stadiumName": "Estádio Colosso da Lagoa",
       "stadiumCity": "Erechim",
+      "ctName": "CT Ninho do Canário",
       "tv": "SportyNet / Band / Canal do Benja"
     },
     "paysandu": {
@@ -2619,6 +2620,7 @@
       "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/anapolis-2.webp",
       "stadiumName": "Estádio Jonas Duarte",
       "stadiumCity": "Anápolis",
+      "ctName": "CT Alto da Boa Vista",
       "tv": "SportyNet / Band / Canal do Benja"
     },
     "confianca": {
@@ -2670,7 +2672,7 @@
       "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/abc-2.webp",
       "stadiumName": "Estádio Frasqueirão",
       "stadiumCity": "Natal",
-      "ctName": "CT Alberi Ferreira de Melo",
+      "ctName": "CT Alberi Ferreira de Matos",
       "tv": "Band / Metrópoles Esportes"
     },
     "uberlandia": {
@@ -2745,7 +2747,7 @@
       "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/azuriz-2.webp",
       "stadiumName": "Estádio Os Pioneiros",
       "stadiumCity": "Pato Branco",
-      "ctName": "CT do Azuriz",
+      "ctName": "CT Gralha Azul",
       "tv": "Band / Metrópoles Esportes"
     },
     "juazeirense": {
