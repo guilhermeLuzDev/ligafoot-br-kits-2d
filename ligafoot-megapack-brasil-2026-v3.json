@@ -1377,7 +1377,7 @@
       "name": "Joaquín Papa",
       "nationality": "UY",
       "age": 40,
-      "formation": "4-3-3",
+      "formation": "4-1-4-1",
       "style": "offensive",
       "rep": 76,
       "team": "flamengo"
@@ -1417,7 +1417,7 @@
       "name": "Eduardo Domínguez",
       "nationality": "AR",
       "age": 48,
-      "formation": "4-4-2",
+      "formation": "4-2-3-1",
       "style": "balanced",
       "rep": 76,
       "team": "atletico-mg"
@@ -1428,7 +1428,7 @@
       "nationality": "BR",
       "age": 63,
       "formation": "4-2-3-1",
-      "style": "offensive",
+      "style": "balanced",
       "rep": 75,
       "team": "santos"
     },
@@ -1447,7 +1447,7 @@
       "name": "Rafael Guanaes",
       "nationality": "BR",
       "age": 45,
-      "formation": "4-3-3",
+      "formation": "4-2-3-1",
       "style": "offensive",
       "rep": 70,
       "team": "sao-paulo"
@@ -1458,7 +1458,7 @@
       "nationality": "BR",
       "age": 60,
       "formation": "4-2-3-1",
-      "style": "balanced",
+      "style": "counter",
       "rep": 68,
       "team": "rb-bragantino"
     },
@@ -1477,8 +1477,8 @@
       "name": "Clarence Seedorf",
       "nationality": "NL",
       "age": 50,
-      "formation": "4-3-3",
-      "style": "offensive",
+      "formation": "4-2-3-1",
+      "style": "balanced",
       "rep": 73,
       "team": "corinthians"
     },
@@ -1517,7 +1517,7 @@
       "name": "Vinícius Bergantin",
       "nationality": "BR",
       "age": 46,
-      "formation": "4-4-2",
+      "formation": "4-2-3-1",
       "style": "balanced",
       "rep": 58,
       "team": "chapecoense"
@@ -1528,7 +1528,7 @@
       "nationality": "BR",
       "age": 47,
       "formation": "4-3-3",
-      "style": "offensive",
+      "style": "balanced",
       "rep": 65,
       "team": "mirassol"
     },
@@ -1547,7 +1547,7 @@
       "name": "Eduardo Baptista",
       "nationality": "BR",
       "age": 54,
-      "formation": "4-3-3",
+      "formation": "3-4-3",
       "style": "balanced",
       "rep": 64,
       "team": "remo"
@@ -1557,7 +1557,7 @@
       "name": "Maurício Barbieri",
       "nationality": "BR",
       "age": 45,
-      "formation": "4-3-3",
+      "formation": "4-2-3-1",
       "style": "offensive",
       "rep": 65,
       "team": "juventude"
@@ -1568,7 +1568,7 @@
       "nationality": "AR",
       "age": 51,
       "formation": "4-2-3-1",
-      "style": "offensive",
+      "style": "counter",
       "rep": 78,
       "team": "fortaleza"
     },
@@ -1577,7 +1577,7 @@
       "name": "Mariano Soso",
       "nationality": "AR",
       "age": 45,
-      "formation": "4-3-3",
+      "formation": "4-2-3-1",
       "style": "offensive",
       "rep": 62,
       "team": "sport"
@@ -1617,7 +1617,7 @@
       "name": "Umberto Louzer",
       "nationality": "BR",
       "age": 46,
-      "formation": "4-4-2",
+      "formation": "4-2-3-1",
       "style": "counter",
       "rep": 61,
       "team": "criciuma"
@@ -1627,7 +1627,7 @@
       "name": "Eduardo Barros",
       "nationality": "BR",
       "age": 41,
-      "formation": "4-3-3",
+      "formation": "3-4-2-1",
       "style": "offensive",
       "rep": 58,
       "team": "cuiaba"
