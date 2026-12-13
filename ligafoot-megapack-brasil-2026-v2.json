@@ -115,7 +115,8 @@
         "br:state:final": 200000,
         "br:state:vice": 80000
       }
-    }
+    },
+    "startYear": 2027
   },
   "competitions": [
     {
