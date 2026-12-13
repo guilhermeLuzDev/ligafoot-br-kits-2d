@@ -3,7 +3,7 @@
   "version": 1,
   "name": "Megapack Brasil Realista 2026",
   "author": "guilhermeLuzDev",
-  "description": "Megapack definitivo do futebol brasileiro 2026 (Séries A a D): 160 uniformes 2D, estádios, CTs, TVs, torcidas, 335 ídolos, 30 técnicos e 30 presidentes reais, 89 patrocinadores, 25 árbitros CBF, 20 veículos de imprensa, regras da CBF e 2 copas extras jogáveis.",
+  "description": "Megapack definitivo do Brasil 2026: 111 clubes (222 uniformes 2D, Séries A a D + Sem Divisão), 30 técnicos e 30 presidentes reais, 80 estádios, 59 CTs, torcidas, 335 ídolos, 89 patrocinadores, 25 árbitros CBF, 20 veículos de imprensa, regras da CBF e 2 copas extras.",
   "modVersion": "3.0.0",
   "countryExtras": {
     "brasil": {
@@ -3917,6 +3917,130 @@
       "startCtStyle": "urbano",
       "startFormation": "4-1-4-1",
       "startPlayStyle": "counter"
+    },
+    "portuguesasp-bra": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/portuguesasp-bra-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/portuguesasp-bra-2.webp"
+    },
+    "madureira-bra": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/madureira-bra-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/madureira-bra-2.webp"
+    },
+    "samapaiocorrea-ma": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/samapaiocorrea-ma-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/samapaiocorrea-ma-2.webp"
+    },
+    "tunaluso-pa": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/tunaluso-pa-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/tunaluso-pa-2.webp"
+    },
+    "guaranyrs-bra": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/guaranyrs-bra-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/guaranyrs-bra-2.webp"
+    },
+    "asaarapiracaal-bra": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/asaarapiracaal-bra-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/asaarapiracaal-bra-2.webp"
+    },
+    "imperatriz-ma": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/imperatriz-ma-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/imperatriz-ma-2.webp"
+    },
+    "trezepb-bra": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/trezepb-bra-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/trezepb-bra-2.webp"
+    },
+    "central-bra": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/central-bra-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/central-bra-2.webp"
+    },
+    "ogol-9638": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ogol-9638-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ogol-9638-2.webp"
+    },
+    "saoluiz-rs": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/saoluiz-rs-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/saoluiz-rs-2.webp"
+    },
+    "gas-rr": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/gas-rr-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/gas-rr-2.webp"
+    },
+    "joinville": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/joinville-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/joinville-2.webp"
+    },
+    "marciliodiassc-bra": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/marciliodiassc-bra-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/marciliodiassc-bra-2.webp"
+    },
+    "sergipe-se": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/sergipe-se-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/sergipe-se-2.webp"
+    },
+    "tocantinopolis-to": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/tocantinopolis-to-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/tocantinopolis-to-2.webp"
+    },
+    "cracgo-bra": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/cracgo-bra-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/cracgo-bra-2.webp"
+    },
+    "aguiapa-bra": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/aguiapa-bra-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/aguiapa-bra-2.webp"
+    },
+    "sousapb-bra": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/sousapb-bra-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/sousapb-bra-2.webp"
+    },
+    "mixto-mt": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/mixto-mt-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/mixto-mt-2.webp"
+    },
+    "novaiguacu-rj": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/novaiguacu-rj-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/novaiguacu-rj-2.webp"
+    },
+    "aparecidense-go": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/aparecidense-go-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/aparecidense-go-2.webp"
+    },
+    "luverdensemt-bra": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/luverdensemt-bra-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/luverdensemt-bra-2.webp"
+    },
+    "maracana-ce": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/maracana-ce-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/maracana-ce-2.webp"
+    },
+    "lagarto-se": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/lagarto-se-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/lagarto-se-2.webp"
+    },
+    "agua-santa": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/agua-santa-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/agua-santa-2.webp"
+    },
+    "altos-pi": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/altos-pi-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/altos-pi-2.webp"
+    },
+    "humaita-ac": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/humaita-ac-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/humaita-ac-2.webp"
+    },
+    "marica-rj": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/marica-rj-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/marica-rj-2.webp"
+    },
+    "portovelho-ro": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/portovelho-ro-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/portovelho-ro-2.webp"
+    },
+    "manauara-am": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/manauara-am-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/manauara-am-2.webp"
     }
   }
 }
