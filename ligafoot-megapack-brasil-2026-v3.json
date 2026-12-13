@@ -16,35 +16,6 @@
   "rules": {
     "leagues": {
       "brasil": {
-        "divisions": [
-          {
-            "size": 20,
-            "relegated": 4,
-            "turns": 2
-          },
-          {
-            "size": 20,
-            "relegated": 4,
-            "turns": 2
-          },
-          {
-            "size": 20,
-            "relegated": 2,
-            "up": 4,
-            "plan": [
-              {
-                "season": 3,
-                "relegated": 6
-              }
-            ]
-          },
-          {
-            "size": 20,
-            "relegated": 4,
-            "up": 4,
-            "turns": 2
-          }
-        ],
         "pts": [
           3,
           1
