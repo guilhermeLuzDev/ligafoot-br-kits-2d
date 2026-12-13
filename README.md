@@ -6,7 +6,7 @@ Transforme a sua carreira no futebol brasileiro dentro do **LigaFoot**. Este meg
 
 Se você gosta de começar uma carreira no Brasil e sentir o peso real de cada clube, estádio, torcida e bastidor, este pacote entrega tudo em um único arquivo pronto para importar:
 
-- **160 uniformes 2D oficiais (80 clubes, Séries A a D):** camisas titular e reserva otimizadas em formato WebP transparente, hospedadas via HTTPS para carregamento instantâneo e tamanho mínimo no jogo.
+- **222 uniformes 2D oficiais (111 clubes, Séries A a D e 31 clubes da Sem Divisão):** camisas titular e reserva otimizadas em formato WebP transparente, hospedadas via HTTPS para carregamento instantâneo e tamanho mínimo no jogo.
 - **30 técnicos reais de 2026:** comandantes atualizados de toda a Série A e dos principais clubes da Série B, com formação tática, estilo de jogo e reputação coerentes.
 - **30 presidentes reais de 2026:** dirigentes reais com perfis de gestão distintos (paciente, equilibrado, exigente ou explosivo) e mandatos configurados.
 - **Identidade completa dos 80 clubes:** tamanho real de torcida para o ranking de vendas de camisas, estádios oficiais, cidades, 59 centros de treinamento reais, estilo visual de estádio e CT, emissoras de TV de 2026 e 335 ídolos históricos.
