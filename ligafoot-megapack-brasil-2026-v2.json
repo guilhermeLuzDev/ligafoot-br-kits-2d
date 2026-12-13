@@ -2016,7 +2016,9 @@
       "startYouthCoach": 3,
       "goalPos": 4,
       "fireBoard": 24,
-      "rep": 80
+      "rep": 80,
+      "level": 16,
+      "cash": 15000000
     },
     "palmeiras": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/palmeiras-1.webp",
@@ -2078,7 +2080,9 @@
       "startYouthCoach": 3,
       "goalPos": 1,
       "fireBoard": 25,
-      "rep": 100
+      "rep": 100,
+      "level": 17,
+      "cash": 20000000
     },
     "flamengo": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/flamengo-1.webp",
@@ -2134,7 +2138,9 @@
       "startYouthCoach": 3,
       "goalPos": 1,
       "fireBoard": 28,
-      "rep": 100
+      "rep": 100,
+      "level": 17,
+      "cash": 22000000
     },
     "fluminense": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/fluminense-1.webp",
@@ -2190,7 +2196,9 @@
       "startYouthCoach": 3,
       "goalPos": 6,
       "fireBoard": 22,
-      "rep": 80
+      "rep": 80,
+      "level": 15,
+      "cash": 9000000
     },
     "vasco-da-gama": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/vasco-da-gama-1.webp",
@@ -2246,7 +2254,9 @@
       "startYouthCoach": 3,
       "goalPos": 10,
       "fireBoard": 22,
-      "rep": 80
+      "rep": 80,
+      "level": 15,
+      "cash": 8000000
     },
     "bahia": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/bahia-1.webp",
@@ -2306,7 +2316,9 @@
       "startYouthCoach": 3,
       "goalPos": 6,
       "fireBoard": 20,
-      "rep": 80
+      "rep": 80,
+      "level": 16,
+      "cash": 13000000
     },
     "atletico-mg": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/atletico-mg-1.webp",
@@ -2368,7 +2380,9 @@
       "startYouthCoach": 3,
       "goalPos": 4,
       "fireBoard": 24,
-      "rep": 80
+      "rep": 80,
+      "level": 16,
+      "cash": 12000000
     },
     "santos": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/santos-1.webp",
@@ -2429,7 +2443,9 @@
       "startYouthCoach": 3,
       "goalPos": 8,
       "fireBoard": 22,
-      "rep": 80
+      "rep": 80,
+      "level": 15,
+      "cash": 8500000
     },
     "botafogo": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/botafogo-1.webp",
@@ -2484,7 +2500,9 @@
       "startYouthCoach": 3,
       "goalPos": 4,
       "fireBoard": 22,
-      "rep": 80
+      "rep": 80,
+      "level": 16,
+      "cash": 14000000
     },
     "sao-paulo": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/sao-paulo-1.webp",
@@ -2546,7 +2564,9 @@
       "startYouthCoach": 3,
       "goalPos": 4,
       "fireBoard": 24,
-      "rep": 80
+      "rep": 80,
+      "level": 16,
+      "cash": 11000000
     },
     "rb-bragantino": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/rb-bragantino-1.webp",
@@ -2600,7 +2620,9 @@
       "startYouthCoach": 3,
       "goalPos": 8,
       "fireBoard": 16,
-      "rep": 60
+      "rep": 60,
+      "level": 15,
+      "cash": 11000000
     },
     "athletico-pr": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/athletico-pr-1.webp",
@@ -2654,7 +2676,9 @@
       "startYouthCoach": 3,
       "goalPos": 8,
       "fireBoard": 22,
-      "rep": 80
+      "rep": 80,
+      "level": 15,
+      "cash": 9500000
     },
     "corinthians": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/corinthians-1.webp",
@@ -2716,7 +2740,9 @@
       "startYouthCoach": 3,
       "goalPos": 6,
       "fireBoard": 25,
-      "rep": 80
+      "rep": 80,
+      "level": 16,
+      "cash": 10000000
     },
     "internacional": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/internacional-1.webp",
@@ -2770,7 +2796,9 @@
       "startYouthCoach": 3,
       "goalPos": 6,
       "fireBoard": 22,
-      "rep": 80
+      "rep": 80,
+      "level": 15,
+      "cash": 9000000
     },
     "coritiba": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/coritiba-1.webp",
@@ -2824,7 +2852,9 @@
       "startYouthCoach": 2,
       "goalPos": 12,
       "fireBoard": 18,
-      "rep": 60
+      "rep": 60,
+      "level": 14,
+      "cash": 5500000
     },
     "gremio": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/gremio-1.webp",
@@ -2879,7 +2909,9 @@
       "startYouthCoach": 3,
       "goalPos": 6,
       "fireBoard": 22,
-      "rep": 80
+      "rep": 80,
+      "level": 15,
+      "cash": 9000000
     },
     "chapecoense": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/chapecoense-1.webp",
@@ -2933,7 +2965,9 @@
       "startYouthCoach": 2,
       "goalPos": 15,
       "fireBoard": 16,
-      "rep": 60
+      "rep": 60,
+      "level": 13,
+      "cash": 4000000
     },
     "mirassol": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/mirassol-1.webp",
@@ -2982,7 +3016,9 @@
       "startYouthCoach": 2,
       "goalPos": 14,
       "fireBoard": 14,
-      "rep": 60
+      "rep": 60,
+      "level": 14,
+      "cash": 5500000
     },
     "vitoria": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/vitoria-1.webp",
@@ -3036,7 +3072,9 @@
       "startYouthCoach": 2,
       "goalPos": 14,
       "fireBoard": 18,
-      "rep": 60
+      "rep": 60,
+      "level": 14,
+      "cash": 5000000
     },
     "remo": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/remo-1.webp",
@@ -3090,7 +3128,9 @@
       "startYouthCoach": 2,
       "goalPos": 16,
       "fireBoard": 18,
-      "rep": 60
+      "rep": 60,
+      "level": 13,
+      "cash": 4200000
     },
     "juventude": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/juventude-1.webp",
@@ -3119,7 +3159,9 @@
       "startYouthCoach": 2,
       "goalPos": 6,
       "fireBoard": 16,
-      "rep": 60
+      "rep": 60,
+      "level": 13,
+      "cash": 3500000
     },
     "fortaleza": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/fortaleza-1.webp",
@@ -3148,7 +3190,9 @@
       "startYouthCoach": 3,
       "goalPos": 2,
       "fireBoard": 18,
-      "rep": 60
+      "rep": 60,
+      "level": 14,
+      "cash": 6500000
     },
     "gremio-novorizontino": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/gremio-novorizontino-1.webp",
@@ -3167,7 +3211,9 @@
       "startYouthCoach": 2,
       "goalPos": 6,
       "fireBoard": 15,
-      "rep": 40
+      "rep": 40,
+      "level": 12,
+      "cash": 3000000
     },
     "sport": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/sport-1.webp",
@@ -3198,7 +3244,9 @@
       "startYouthCoach": 2,
       "goalPos": 4,
       "fireBoard": 22,
-      "rep": 60
+      "rep": 60,
+      "level": 13,
+      "cash": 4000000
     },
     "crb": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/crb-1.webp",
@@ -3226,7 +3274,9 @@
       "startYouthCoach": 2,
       "goalPos": 8,
       "fireBoard": 18,
-      "rep": 40
+      "rep": 40,
+      "level": 12,
+      "cash": 2500000
     },
     "criciuma": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/criciuma-1.webp",
@@ -3255,7 +3305,9 @@
       "startYouthCoach": 2,
       "goalPos": 6,
       "fireBoard": 18,
-      "rep": 60
+      "rep": 60,
+      "level": 12,
+      "cash": 3000000
     },
     "ceara": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ceara-1.webp",
@@ -3284,7 +3336,9 @@
       "startYouthCoach": 2,
       "goalPos": 4,
       "fireBoard": 20,
-      "rep": 60
+      "rep": 60,
+      "level": 13,
+      "cash": 4000000
     },
     "vila-nova": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/vila-nova-1.webp",
@@ -3312,7 +3366,9 @@
       "startYouthCoach": 2,
       "goalPos": 8,
       "fireBoard": 20,
-      "rep": 40
+      "rep": 40,
+      "level": 12,
+      "cash": 2400000
     },
     "atletico-go": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/atletico-go-1.webp",
@@ -3340,7 +3396,9 @@
       "startYouthCoach": 2,
       "goalPos": 4,
       "fireBoard": 20,
-      "rep": 60
+      "rep": 60,
+      "level": 12,
+      "cash": 3000000
     },
     "goias": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/goias-1.webp",
@@ -3369,7 +3427,9 @@
       "startYouthCoach": 2,
       "goalPos": 4,
       "fireBoard": 20,
-      "rep": 60
+      "rep": 60,
+      "level": 12,
+      "cash": 3200000
     },
     "operario-pr": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/operario-pr-1.webp",
@@ -3395,7 +3455,9 @@
       "startYouthCoach": 2,
       "goalPos": 10,
       "fireBoard": 15,
-      "rep": 40
+      "rep": 40,
+      "level": 11,
+      "cash": 2200000
     },
     "botafogo-sp": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/botafogo-sp-1.webp",
@@ -3427,7 +3489,9 @@
       "startYouthCoach": 2,
       "goalPos": 12,
       "fireBoard": 16,
-      "rep": 40
+      "rep": 40,
+      "level": 11,
+      "cash": 2200000
     },
     "athletic-club": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/athletic-club-1.webp",
@@ -3452,7 +3516,9 @@
       "startYouthCoach": 2,
       "goalPos": 14,
       "fireBoard": 14,
-      "rep": 40
+      "rep": 40,
+      "level": 11,
+      "cash": 2000000
     },
     "sao-bernardo": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/sao-bernardo-1.webp",
@@ -3470,7 +3536,9 @@
       "startYouthCoach": 2,
       "goalPos": 12,
       "fireBoard": 14,
-      "rep": 40
+      "rep": 40,
+      "level": 11,
+      "cash": 2200000
     },
     "cuiaba": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/cuiaba-1.webp",
@@ -3496,7 +3564,9 @@
       "startYouthCoach": 2,
       "goalPos": 6,
       "fireBoard": 18,
-      "rep": 60
+      "rep": 60,
+      "level": 12,
+      "cash": 3500000
     },
     "avai": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/avai-1.webp",
@@ -3524,7 +3594,9 @@
       "startYouthCoach": 2,
       "goalPos": 8,
       "fireBoard": 18,
-      "rep": 60
+      "rep": 60,
+      "level": 12,
+      "cash": 2600000
     },
     "ponte-preta": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ponte-preta-1.webp",
@@ -3553,7 +3625,9 @@
       "startYouthCoach": 2,
       "goalPos": 10,
       "fireBoard": 20,
-      "rep": 40
+      "rep": 40,
+      "level": 11,
+      "cash": 2000000
     },
     "nautico": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/nautico-1.webp",
@@ -3581,7 +3655,9 @@
       "startYouthCoach": 2,
       "goalPos": 10,
       "fireBoard": 20,
-      "rep": 40
+      "rep": 40,
+      "level": 11,
+      "cash": 2000000
     },
     "londrina": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/londrina-1.webp",
@@ -3606,7 +3682,9 @@
       "startYouthCoach": 2,
       "goalPos": 12,
       "fireBoard": 16,
-      "rep": 40
+      "rep": 40,
+      "level": 11,
+      "cash": 1800000
     },
     "america-mg": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/america-mg-1.webp",
@@ -3634,7 +3712,9 @@
       "startYouthCoach": 3,
       "goalPos": 6,
       "fireBoard": 16,
-      "rep": 60
+      "rep": 60,
+      "level": 12,
+      "cash": 3200000
     },
     "maringa": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/maringa-1.webp",
@@ -3653,7 +3733,9 @@
       "startYouthCoach": 2,
       "goalPos": 8,
       "fireBoard": 14,
-      "rep": 40
+      "rep": 40,
+      "level": 9,
+      "cash": 1200000
     },
     "santa-cruz": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/santa-cruz-1.webp",
@@ -3681,7 +3763,9 @@
       "startYouthCoach": 2,
       "goalPos": 4,
       "fireBoard": 22,
-      "rep": 40
+      "rep": 40,
+      "level": 10,
+      "cash": 1500000
     },
     "ferroviaria": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ferroviaria-1.webp",
@@ -3700,7 +3784,9 @@
       "startYouthCoach": 2,
       "goalPos": 6,
       "fireBoard": 15,
-      "rep": 40
+      "rep": 40,
+      "level": 10,
+      "cash": 1500000
     },
     "inter-de-limeira": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/inter-de-limeira-1.webp",
@@ -3719,7 +3805,9 @@
       "startYouthCoach": 1,
       "goalPos": 10,
       "fireBoard": 14,
-      "rep": 40
+      "rep": 40,
+      "level": 9,
+      "cash": 1000000
     },
     "brusque": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/brusque-1.webp",
@@ -3738,7 +3826,9 @@
       "startYouthCoach": 2,
       "goalPos": 6,
       "fireBoard": 15,
-      "rep": 40
+      "rep": 40,
+      "level": 9,
+      "cash": 1200000
     },
     "guarani-campinas": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/guarani-campinas-1.webp",
@@ -3766,7 +3856,9 @@
       "startYouthCoach": 2,
       "goalPos": 4,
       "fireBoard": 20,
-      "rep": 40
+      "rep": 40,
+      "level": 10,
+      "cash": 1500000
     },
     "amazonas-fc": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/amazonas-fc-1.webp",
@@ -3784,7 +3876,9 @@
       "startYouthCoach": 2,
       "goalPos": 6,
       "fireBoard": 18,
-      "rep": 40
+      "rep": 40,
+      "level": 9,
+      "cash": 1400000
     },
     "ypiranga": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ypiranga-1.webp",
@@ -3803,7 +3897,9 @@
       "startYouthCoach": 1,
       "goalPos": 10,
       "fireBoard": 14,
-      "rep": 40
+      "rep": 40,
+      "level": 9,
+      "cash": 1000000
     },
     "paysandu": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/paysandu-1.webp",
@@ -3830,7 +3926,9 @@
       "startYouthCoach": 2,
       "goalPos": 4,
       "fireBoard": 20,
-      "rep": 40
+      "rep": 40,
+      "level": 10,
+      "cash": 1600000
     },
     "caxias": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/caxias-1.webp",
@@ -3849,7 +3947,9 @@
       "startYouthCoach": 2,
       "goalPos": 8,
       "fireBoard": 16,
-      "rep": 40
+      "rep": 40,
+      "level": 9,
+      "cash": 1100000
     },
     "figueirense": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/figueirense-1.webp",
@@ -3868,7 +3968,9 @@
       "startYouthCoach": 2,
       "goalPos": 6,
       "fireBoard": 18,
-      "rep": 40
+      "rep": 40,
+      "level": 10,
+      "cash": 1300000
     },
     "volta-redonda": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/volta-redonda-1.webp",
@@ -3887,7 +3989,9 @@
       "startYouthCoach": 2,
       "goalPos": 8,
       "fireBoard": 14,
-      "rep": 40
+      "rep": 40,
+      "level": 9,
+      "cash": 1200000
     },
     "botafogo-pb": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/botafogo-pb-1.webp",
@@ -3906,7 +4010,9 @@
       "startYouthCoach": 2,
       "goalPos": 6,
       "fireBoard": 18,
-      "rep": 40
+      "rep": 40,
+      "level": 9,
+      "cash": 1200000
     },
     "ituano": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ituano-1.webp",
@@ -3925,7 +4031,9 @@
       "startYouthCoach": 2,
       "goalPos": 8,
       "fireBoard": 15,
-      "rep": 40
+      "rep": 40,
+      "level": 9,
+      "cash": 1200000
     },
     "floresta": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/floresta-1.webp",
@@ -3943,7 +4051,9 @@
       "startYouthCoach": 2,
       "goalPos": 12,
       "fireBoard": 14,
-      "rep": 20
+      "rep": 20,
+      "level": 8,
+      "cash": 900000
     },
     "anapolis": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/anapolis-1.webp",
@@ -3962,7 +4072,9 @@
       "startYouthCoach": 1,
       "goalPos": 12,
       "fireBoard": 14,
-      "rep": 20
+      "rep": 20,
+      "level": 8,
+      "cash": 850000
     },
     "confianca": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/confianca-1.webp",
@@ -3981,7 +4093,9 @@
       "startYouthCoach": 1,
       "goalPos": 10,
       "fireBoard": 16,
-      "rep": 40
+      "rep": 40,
+      "level": 8,
+      "cash": 950000
     },
     "itabaiana": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/itabaiana-1.webp",
@@ -3999,7 +4113,9 @@
       "startYouthCoach": 1,
       "goalPos": 14,
       "fireBoard": 14,
-      "rep": 20
+      "rep": 20,
+      "level": 8,
+      "cash": 800000
     },
     "maranhao": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/maranhao-1.webp",
@@ -4017,7 +4133,9 @@
       "startYouthCoach": 1,
       "goalPos": 14,
       "fireBoard": 14,
-      "rep": 20
+      "rep": 20,
+      "level": 8,
+      "cash": 800000
     },
     "barra-fc": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/barra-fc-1.webp",
@@ -4036,7 +4154,9 @@
       "startYouthCoach": 2,
       "goalPos": 10,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "level": 8,
+      "cash": 1000000
     },
     "trem": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/trem-1.webp",
@@ -4054,7 +4174,9 @@
       "startYouthCoach": 1,
       "goalPos": 12,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "level": 5,
+      "cash": 400000
     },
     "capital-df": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/capital-df-1.webp",
@@ -4072,7 +4194,9 @@
       "startYouthCoach": 1,
       "goalPos": 8,
       "fireBoard": 14,
-      "rep": 20
+      "rep": 20,
+      "level": 6,
+      "cash": 550000
     },
     "abc": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/abc-1.webp",
@@ -4091,7 +4215,9 @@
       "startYouthCoach": 2,
       "goalPos": 4,
       "fireBoard": 18,
-      "rep": 40
+      "rep": 40,
+      "level": 7,
+      "cash": 750000
     },
     "uberlandia": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/uberlandia-1.webp",
@@ -4110,7 +4236,9 @@
       "startYouthCoach": 1,
       "goalPos": 8,
       "fireBoard": 14,
-      "rep": 20
+      "rep": 20,
+      "level": 6,
+      "cash": 550000
     },
     "goiatubago-bra": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/goiatubago-bra-1.webp",
@@ -4128,7 +4256,9 @@
       "startYouthCoach": 1,
       "goalPos": 12,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "level": 5,
+      "cash": 400000
     },
     "csa": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/csa-1.webp",
@@ -4147,7 +4277,9 @@
       "startYouthCoach": 2,
       "goalPos": 4,
       "fireBoard": 18,
-      "rep": 40
+      "rep": 40,
+      "level": 7,
+      "cash": 750000
     },
     "iguatu": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/iguatu-1.webp",
@@ -4165,7 +4297,9 @@
       "startYouthCoach": 1,
       "goalPos": 10,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "level": 6,
+      "cash": 450000
     },
     "ferroviario": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ferroviario-1.webp",
@@ -4184,7 +4318,9 @@
       "startYouthCoach": 1,
       "goalPos": 6,
       "fireBoard": 16,
-      "rep": 40
+      "rep": 40,
+      "level": 7,
+      "cash": 650000
     },
     "brasil-de-pelotas": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/brasil-de-pelotas-1.webp",
@@ -4202,7 +4338,9 @@
       "startYouthCoach": 1,
       "goalPos": 6,
       "fireBoard": 16,
-      "rep": 40
+      "rep": 40,
+      "level": 7,
+      "cash": 650000
     },
     "retro": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/retro-1.webp",
@@ -4221,7 +4359,9 @@
       "startYouthCoach": 2,
       "goalPos": 4,
       "fireBoard": 16,
-      "rep": 40
+      "rep": 40,
+      "level": 7,
+      "cash": 900000
     },
     "parnahyba-pi": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/parnahyba-pi-1.webp",
@@ -4239,7 +4379,9 @@
       "startYouthCoach": 1,
       "goalPos": 12,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "level": 5,
+      "cash": 400000
     },
     "operario-ms": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/operario-ms-1.webp",
@@ -4257,7 +4399,9 @@
       "startYouthCoach": 1,
       "goalPos": 10,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "level": 6,
+      "cash": 450000
     },
     "azuriz": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/azuriz-1.webp",
@@ -4276,7 +4420,9 @@
       "startYouthCoach": 2,
       "goalPos": 8,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "level": 6,
+      "cash": 600000
     },
     "juazeirense": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/juazeirense-1.webp",
@@ -4294,7 +4440,9 @@
       "startYouthCoach": 1,
       "goalPos": 10,
       "fireBoard": 14,
-      "rep": 20
+      "rep": 20,
+      "level": 6,
+      "cash": 450000
     },
     "cianorte": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/cianorte-1.webp",
@@ -4312,7 +4460,9 @@
       "startYouthCoach": 1,
       "goalPos": 8,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "level": 6,
+      "cash": 550000
     },
     "independencia-ac": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/independencia-ac-1.webp",
@@ -4330,7 +4480,9 @@
       "startYouthCoach": 1,
       "goalPos": 12,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "level": 5,
+      "cash": 400000
     },
     "pouso-alegre": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/pouso-alegre-1.webp",
@@ -4348,7 +4500,9 @@
       "startYouthCoach": 1,
       "goalPos": 10,
       "fireBoard": 14,
-      "rep": 20
+      "rep": 20,
+      "level": 6,
+      "cash": 500000
     },
     "tombense-mg": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/tombense-mg-1.webp",
@@ -4367,7 +4521,9 @@
       "startYouthCoach": 2,
       "goalPos": 6,
       "fireBoard": 14,
-      "rep": 40
+      "rep": 40,
+      "level": 7,
+      "cash": 700000
     },
     "manaus": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/manaus-1.webp",
@@ -4385,7 +4541,9 @@
       "startYouthCoach": 1,
       "goalPos": 6,
       "fireBoard": 15,
-      "rep": 40
+      "rep": 40,
+      "level": 7,
+      "cash": 650000
     },
     "ceilandia": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ceilandia-1.webp",
@@ -4403,7 +4561,9 @@
       "startYouthCoach": 1,
       "goalPos": 8,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "level": 6,
+      "cash": 500000
     },
     "portuguesasp-bra": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/portuguesasp-bra-1.webp",
@@ -4427,7 +4587,9 @@
         "Ivair",
         "Zé Roberto",
         "Rodrigo Fabri"
-      ]
+      ],
+      "level": 6,
+      "cash": 500000
     },
     "madureira-bra": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/madureira-bra-1.webp",
@@ -4444,7 +4606,9 @@
       "startStadiumStyle": "antigo",
       "startCtStyle": "urbano",
       "startFormation": "4-4-2",
-      "startPlayStyle": "counter"
+      "startPlayStyle": "counter",
+      "level": 5,
+      "cash": 350000
     },
     "samapaiocorrea-ma": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/samapaiocorrea-ma-1.webp",
@@ -4468,7 +4632,9 @@
         "Eloir",
         "Edgar",
         "Arlindo Maracanã"
-      ]
+      ],
+      "level": 6,
+      "cash": 500000
     },
     "tunaluso-pa": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/tunaluso-pa-1.webp",
@@ -4492,7 +4658,9 @@
         "Manoel Maria",
         "Mesquita",
         "Ageu"
-      ]
+      ],
+      "level": 5,
+      "cash": 350000
     },
     "guaranyrs-bra": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/guaranyrs-bra-1.webp",
@@ -4509,7 +4677,9 @@
       "startStadiumStyle": "antigo",
       "startCtStyle": "fazenda",
       "startFormation": "4-4-2",
-      "startPlayStyle": "counter"
+      "startPlayStyle": "counter",
+      "level": 5,
+      "cash": 350000
     },
     "asaarapiracaal-bra": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/asaarapiracaal-bra-1.webp",
@@ -4533,7 +4703,9 @@
         "Júnior Viçosa",
         "Ciel",
         "Nena"
-      ]
+      ],
+      "level": 6,
+      "cash": 500000
     },
     "imperatriz-ma": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/imperatriz-ma-1.webp",
@@ -4550,7 +4722,9 @@
       "startStadiumStyle": "caldeirao",
       "startCtStyle": "tropical",
       "startFormation": "4-4-2",
-      "startPlayStyle": "balanced"
+      "startPlayStyle": "balanced",
+      "level": 5,
+      "cash": 350000
     },
     "trezepb-bra": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/trezepb-bra-1.webp",
@@ -4574,7 +4748,9 @@
         "Cléo",
         "Marcelinho Paraíba",
         "Dinho"
-      ]
+      ],
+      "level": 6,
+      "cash": 500000
     },
     "central-bra": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/central-bra-1.webp",
@@ -4591,7 +4767,9 @@
       "startStadiumStyle": "caldeirao",
       "startCtStyle": "rustico",
       "startFormation": "4-4-2",
-      "startPlayStyle": "counter"
+      "startPlayStyle": "counter",
+      "level": 5,
+      "cash": 350000
     },
     "ogol-9638": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ogol-9638-1.webp",
@@ -4608,7 +4786,9 @@
       "startStadiumStyle": "classico",
       "startCtStyle": "urbano",
       "startFormation": "4-2-3-1",
-      "startPlayStyle": "balanced"
+      "startPlayStyle": "balanced",
+      "level": 5,
+      "cash": 350000
     },
     "saoluiz-rs": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/saoluiz-rs-1.webp",
@@ -4625,7 +4805,9 @@
       "startStadiumStyle": "caldeirao",
       "startCtStyle": "fazenda",
       "startFormation": "4-2-3-1",
-      "startPlayStyle": "counter"
+      "startPlayStyle": "counter",
+      "level": 5,
+      "cash": 350000
     },
     "gas-rr": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/gas-rr-1.webp",
@@ -4642,7 +4824,9 @@
       "startStadiumStyle": "classico",
       "startCtStyle": "tropical",
       "startFormation": "4-4-2",
-      "startPlayStyle": "counter"
+      "startPlayStyle": "counter",
+      "level": 5,
+      "cash": 350000
     },
     "joinville": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/joinville-1.webp",
@@ -4666,7 +4850,9 @@
         "Marcelo Costa",
         "Edigar Junio",
         "Zé Carlos"
-      ]
+      ],
+      "level": 6,
+      "cash": 500000
     },
     "marciliodiassc-bra": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/marciliodiassc-bra-1.webp",
@@ -4683,7 +4869,9 @@
       "startStadiumStyle": "caldeirao",
       "startCtStyle": "praia",
       "startFormation": "4-2-3-1",
-      "startPlayStyle": "balanced"
+      "startPlayStyle": "balanced",
+      "level": 5,
+      "cash": 350000
     },
     "sergipe-se": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/sergipe-se-1.webp",
@@ -4707,7 +4895,9 @@
         "Edmilson",
         "Pedro Costa",
         "Hugo Henrique"
-      ]
+      ],
+      "level": 5,
+      "cash": 350000
     },
     "tocantinopolis-to": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/tocantinopolis-to-1.webp",
@@ -4724,7 +4914,9 @@
       "startStadiumStyle": "caldeirao",
       "startCtStyle": "tropical",
       "startFormation": "4-4-2",
-      "startPlayStyle": "counter"
+      "startPlayStyle": "counter",
+      "level": 5,
+      "cash": 350000
     },
     "cracgo-bra": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/cracgo-bra-1.webp",
@@ -4741,7 +4933,9 @@
       "startStadiumStyle": "caldeirao",
       "startCtStyle": "fazenda",
       "startFormation": "4-4-2",
-      "startPlayStyle": "counter"
+      "startPlayStyle": "counter",
+      "level": 5,
+      "cash": 350000
     },
     "aguiapa-bra": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/aguiapa-bra-1.webp",
@@ -4758,7 +4952,9 @@
       "startStadiumStyle": "caldeirao",
       "startCtStyle": "tropical",
       "startFormation": "4-2-3-1",
-      "startPlayStyle": "counter"
+      "startPlayStyle": "counter",
+      "level": 5,
+      "cash": 350000
     },
     "sousapb-bra": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/sousapb-bra-1.webp",
@@ -4775,7 +4971,9 @@
       "startStadiumStyle": "caldeirao",
       "startCtStyle": "rustico",
       "startFormation": "4-3-3",
-      "startPlayStyle": "offensive"
+      "startPlayStyle": "offensive",
+      "level": 5,
+      "cash": 350000
     },
     "mixto-mt": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/mixto-mt-1.webp",
@@ -4799,7 +4997,9 @@
         "Tuca",
         "Ruiter",
         "Vitor"
-      ]
+      ],
+      "level": 5,
+      "cash": 350000
     },
     "novaiguacu-rj": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/novaiguacu-rj-1.webp",
@@ -4816,7 +5016,9 @@
       "startStadiumStyle": "classico",
       "startCtStyle": "moderno",
       "startFormation": "4-3-3",
-      "startPlayStyle": "offensive"
+      "startPlayStyle": "offensive",
+      "level": 6,
+      "cash": 500000
     },
     "aparecidense-go": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/aparecidense-go-1.webp",
@@ -4833,7 +5035,9 @@
       "startStadiumStyle": "classico",
       "startCtStyle": "fazenda",
       "startFormation": "4-2-3-1",
-      "startPlayStyle": "balanced"
+      "startPlayStyle": "balanced",
+      "level": 5,
+      "cash": 350000
     },
     "luverdensemt-bra": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/luverdensemt-bra-1.webp",
@@ -4850,7 +5054,9 @@
       "startStadiumStyle": "classico",
       "startCtStyle": "fazenda",
       "startFormation": "4-2-3-1",
-      "startPlayStyle": "balanced"
+      "startPlayStyle": "balanced",
+      "level": 5,
+      "cash": 350000
     },
     "maracana-ce": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/maracana-ce-1.webp",
@@ -4867,7 +5073,9 @@
       "startStadiumStyle": "classico",
       "startCtStyle": "tropical",
       "startFormation": "4-3-3",
-      "startPlayStyle": "balanced"
+      "startPlayStyle": "balanced",
+      "level": 5,
+      "cash": 350000
     },
     "lagarto-se": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/lagarto-se-1.webp",
@@ -4884,7 +5092,9 @@
       "startStadiumStyle": "caldeirao",
       "startCtStyle": "rustico",
       "startFormation": "4-2-3-1",
-      "startPlayStyle": "balanced"
+      "startPlayStyle": "balanced",
+      "level": 5,
+      "cash": 350000
     },
     "agua-santa": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/agua-santa-1.webp",
@@ -4901,7 +5111,9 @@
       "startStadiumStyle": "ingles",
       "startCtStyle": "urbano",
       "startFormation": "4-2-3-1",
-      "startPlayStyle": "counter"
+      "startPlayStyle": "counter",
+      "level": 6,
+      "cash": 500000
     },
     "altos-pi": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/altos-pi-1.webp",
@@ -4918,7 +5130,9 @@
       "startStadiumStyle": "classico",
       "startCtStyle": "tropical",
       "startFormation": "4-2-3-1",
-      "startPlayStyle": "counter"
+      "startPlayStyle": "counter",
+      "level": 5,
+      "cash": 350000
     },
     "humaita-ac": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/humaita-ac-1.webp",
@@ -4935,7 +5149,9 @@
       "startStadiumStyle": "tropical",
       "startCtStyle": "tropical",
       "startFormation": "4-4-2",
-      "startPlayStyle": "counter"
+      "startPlayStyle": "counter",
+      "level": 5,
+      "cash": 350000
     },
     "marica-rj": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/marica-rj-1.webp",
@@ -4952,7 +5168,9 @@
       "startStadiumStyle": "classico",
       "startCtStyle": "praia",
       "startFormation": "4-2-3-1",
-      "startPlayStyle": "offensive"
+      "startPlayStyle": "offensive",
+      "level": 5,
+      "cash": 350000
     },
     "portovelho-ro": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/portovelho-ro-1.webp",
@@ -4969,7 +5187,9 @@
       "startStadiumStyle": "classico",
       "startCtStyle": "tropical",
       "startFormation": "4-4-2",
-      "startPlayStyle": "balanced"
+      "startPlayStyle": "balanced",
+      "level": 5,
+      "cash": 350000
     },
     "manauara-am": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/manauara-am-1.webp",
@@ -4986,7 +5206,45 @@
       "startStadiumStyle": "tropical",
       "startCtStyle": "tropical",
       "startFormation": "4-2-3-1",
-      "startPlayStyle": "offensive"
+      "startPlayStyle": "offensive",
+      "level": 5,
+      "cash": 350000
+    },
+    "river-plate": {
+      "level": 16,
+      "cash": 12000000
+    },
+    "boca-juniors": {
+      "level": 16,
+      "cash": 11000000
+    },
+    "racing-club": {
+      "level": 15,
+      "cash": 8000000
+    },
+    "velez-sarsfield": {
+      "level": 15,
+      "cash": 7000000
+    },
+    "talleres": {
+      "level": 15,
+      "cash": 7000000
+    },
+    "independiente": {
+      "level": 15,
+      "cash": 6500000
+    },
+    "san-lorenzo": {
+      "level": 14,
+      "cash": 5500000
+    },
+    "rosario-central": {
+      "level": 14,
+      "cash": 5500000
+    },
+    "lanus": {
+      "level": 14,
+      "cash": 5000000
     }
   }
 }
