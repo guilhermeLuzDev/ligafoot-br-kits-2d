@@ -3,7 +3,7 @@
   "version": 1,
   "name": "Megapack Brasil Realista 2026",
   "author": "guilhermeLuzDev",
-  "description": "Megapack completo do futebol brasileiro 2026 (Séries A-D): 160 uniformes 2D, estádios, CTs, TVs, 335 ídolos, 20 veículos de imprensa, 88 patrocinadores, naming rights, 25 árbitros da CBF/FIFA, regras reais da CBF e 6 torneios históricos.",
+  "description": "Megapack definitivo do Brasil 2026: 111 clubes (222 uniformes 2D, Séries A a D + Sem Divisão), 30 técnicos e 30 presidentes reais, 80 estádios, 59 CTs, torcidas, 335 ídolos, 89 patrocinadores, 25 árbitros CBF, 20 veículos de imprensa, regras da CBF e 2 copas extras.",
   "modVersion": "2.0.0",
   "countryExtras": {
     "brasil": {
@@ -16,35 +16,6 @@
   "rules": {
     "leagues": {
       "brasil": {
-        "divisions": [
-          {
-            "size": 20,
-            "relegated": 4,
-            "turns": 2
-          },
-          {
-            "size": 20,
-            "relegated": 4,
-            "turns": 2
-          },
-          {
-            "size": 20,
-            "relegated": 2,
-            "up": 4,
-            "plan": [
-              {
-                "season": 3,
-                "relegated": 6
-              }
-            ]
-          },
-          {
-            "size": 20,
-            "relegated": 4,
-            "up": 4,
-            "turns": 2
-          }
-        ],
         "pts": [
           3,
           1
@@ -108,8 +79,158 @@
           ]
         }
       }
+    },
+    "prizes": {
+      "cup": [
+        12500000,
+        1600000,
+        750000,
+        580000,
+        280000
+      ],
+      "extra": {
+        "cup:vice": 5200000,
+        "super:final": 1800000,
+        "super:vice": 900000,
+        "cont:lib:prelim": 500000,
+        "cont:lib:entry": 3000000,
+        "cont:lib:R16": 1250000,
+        "cont:lib:QF": 1700000,
+        "cont:lib:SF": 2300000,
+        "cont:lib:F": 23000000,
+        "cont:lib:vice": 7000000,
+        "cont:sula:prelim": 250000,
+        "cont:sula:entry": 900000,
+        "cont:sula:R16": 600000,
+        "cont:sula:QF": 700000,
+        "cont:sula:SF": 800000,
+        "cont:sula:F": 6000000,
+        "cont:sula:vice": 2000000,
+        "cont:recopa:F": 1800000,
+        "cont:recopa:vice": 900000,
+        "br:paulista:final": 850000,
+        "br:paulista:vice": 280000,
+        "br:nordeste:final": 380000,
+        "br:nordeste:vice": 240000,
+        "br:state:final": 200000,
+        "br:state:vice": 80000
+      }
     }
   },
+  "competitions": [
+    {
+      "id": "torneio-rio-sp",
+      "name": "Torneio Rio-São Paulo",
+      "short": "RIO-SP",
+      "color": "#009c3b",
+      "format": "cup",
+      "size": 8,
+      "twoLegs": false,
+      "finalTwoLegs": false,
+      "tiebreak": "pens",
+      "fromMonth": 1,
+      "fromDay": 10,
+      "toMonth": 1,
+      "toDay": 25,
+      "midweek": true,
+      "prizes": [
+        500000,
+        250000,
+        100000,
+        100000
+      ],
+      "slots": [
+        {
+          "src": "team",
+          "team": "flamengo"
+        },
+        {
+          "src": "team",
+          "team": "fluminense"
+        },
+        {
+          "src": "team",
+          "team": "vasco-da-gama"
+        },
+        {
+          "src": "team",
+          "team": "botafogo"
+        },
+        {
+          "src": "team",
+          "team": "palmeiras"
+        },
+        {
+          "src": "team",
+          "team": "corinthians"
+        },
+        {
+          "src": "team",
+          "team": "sao-paulo"
+        },
+        {
+          "src": "team",
+          "team": "santos"
+        }
+      ]
+    },
+    {
+      "id": "copa-sul-minas",
+      "name": "Copa Sul-Minas",
+      "short": "SUL-MG",
+      "color": "#002776",
+      "format": "cup",
+      "size": 8,
+      "twoLegs": false,
+      "finalTwoLegs": false,
+      "tiebreak": "pens",
+      "fromMonth": 1,
+      "fromDay": 10,
+      "toMonth": 1,
+      "toDay": 25,
+      "midweek": true,
+      "prizes": [
+        400000,
+        200000,
+        80000,
+        80000
+      ],
+      "slots": [
+        {
+          "src": "team",
+          "team": "cruzeiro"
+        },
+        {
+          "src": "team",
+          "team": "atletico-mg"
+        },
+        {
+          "src": "team",
+          "team": "america-mg"
+        },
+        {
+          "src": "team",
+          "team": "gremio"
+        },
+        {
+          "src": "team",
+          "team": "internacional"
+        },
+        {
+          "src": "team",
+          "team": "athletico-pr"
+        },
+        {
+          "src": "team",
+          "team": "coritiba"
+        },
+        {
+          "src": "team",
+          "team": "chapecoense"
+        }
+      ]
+    }
+  ],
   "histComps": [
     {
       "id": "hist:rio-sp",
@@ -1237,6 +1358,610 @@
       "age": 35
     }
   },
+  "coaches": [
+    {
+      "id": "coach-br-1",
+      "name": "Artur Jorge",
+      "nationality": "PT",
+      "age": 54,
+      "formation": "4-2-3-1",
+      "style": "offensive",
+      "rep": 82,
+      "team": "cruzeiro"
+    },
+    {
+      "id": "coach-br-2",
+      "name": "Abel Ferreira",
+      "nationality": "PT",
+      "age": 47,
+      "formation": "4-2-3-1",
+      "style": "balanced",
+      "rep": 88,
+      "team": "palmeiras"
+    },
+    {
+      "id": "coach-br-3",
+      "name": "Joaquín Papa",
+      "nationality": "UY",
+      "age": 40,
+      "formation": "4-1-4-1",
+      "style": "offensive",
+      "rep": 76,
+      "team": "flamengo"
+    },
+    {
+      "id": "coach-br-4",
+      "name": "Luis Zubeldía",
+      "nationality": "AR",
+      "age": 45,
+      "formation": "4-2-3-1",
+      "style": "balanced",
+      "rep": 74,
+      "team": "fluminense"
+    },
+    {
+      "id": "coach-br-5",
+      "name": "Pedro Emanuel",
+      "nationality": "PT",
+      "age": 51,
+      "formation": "4-2-3-1",
+      "style": "counter",
+      "rep": 69,
+      "team": "vasco-da-gama"
+    },
+    {
+      "id": "coach-br-6",
+      "name": "Rogério Ceni",
+      "nationality": "BR",
+      "age": 53,
+      "formation": "4-3-3",
+      "style": "offensive",
+      "rep": 75,
+      "team": "bahia"
+    },
+    {
+      "id": "coach-br-7",
+      "name": "Eduardo Domínguez",
+      "nationality": "AR",
+      "age": 48,
+      "formation": "4-2-3-1",
+      "style": "balanced",
+      "rep": 76,
+      "team": "atletico-mg"
+    },
+    {
+      "id": "coach-br-8",
+      "name": "Cuca",
+      "nationality": "BR",
+      "age": 63,
+      "formation": "4-2-3-1",
+      "style": "balanced",
+      "rep": 75,
+      "team": "santos"
+    },
+    {
+      "id": "coach-br-9",
+      "name": "Tite",
+      "nationality": "BR",
+      "age": 65,
+      "formation": "4-1-4-1",
+      "style": "balanced",
+      "rep": 78,
+      "team": "botafogo"
+    },
+    {
+      "id": "coach-br-10",
+      "name": "Rafael Guanaes",
+      "nationality": "BR",
+      "age": 45,
+      "formation": "4-2-3-1",
+      "style": "offensive",
+      "rep": 70,
+      "team": "sao-paulo"
+    },
+    {
+      "id": "coach-br-11",
+      "name": "Vagner Mancini",
+      "nationality": "BR",
+      "age": 60,
+      "formation": "4-2-3-1",
+      "style": "counter",
+      "rep": 68,
+      "team": "rb-bragantino"
+    },
+    {
+      "id": "coach-br-12",
+      "name": "Odair Hellmann",
+      "nationality": "BR",
+      "age": 49,
+      "formation": "4-2-3-1",
+      "style": "counter",
+      "rep": 69,
+      "team": "athletico-pr"
+    },
+    {
+      "id": "coach-br-13",
+      "name": "Clarence Seedorf",
+      "nationality": "NL",
+      "age": 50,
+      "formation": "4-2-3-1",
+      "style": "balanced",
+      "rep": 73,
+      "team": "corinthians"
+    },
+    {
+      "id": "coach-br-14",
+      "name": "Jair Ventura",
+      "nationality": "BR",
+      "age": 47,
+      "formation": "4-2-3-1",
+      "style": "defensive",
+      "rep": 66,
+      "team": "internacional"
+    },
+    {
+      "id": "coach-br-15",
+      "name": "Guila Bossle",
+      "nationality": "BR",
+      "age": 42,
+      "formation": "4-2-3-1",
+      "style": "balanced",
+      "rep": 54,
+      "team": "coritiba"
+    },
+    {
+      "id": "coach-br-16",
+      "name": "Renato Portaluppi",
+      "nationality": "BR",
+      "age": 64,
+      "formation": "4-2-3-1",
+      "style": "offensive",
+      "rep": 79,
+      "team": "gremio"
+    },
+    {
+      "id": "coach-br-17",
+      "name": "Vinícius Bergantin",
+      "nationality": "BR",
+      "age": 46,
+      "formation": "4-2-3-1",
+      "style": "balanced",
+      "rep": 58,
+      "team": "chapecoense"
+    },
+    {
+      "id": "coach-br-18",
+      "name": "Mozart",
+      "nationality": "BR",
+      "age": 47,
+      "formation": "4-3-3",
+      "style": "balanced",
+      "rep": 65,
+      "team": "mirassol"
+    },
+    {
+      "id": "coach-br-19",
+      "name": "Rafael Lacerda",
+      "nationality": "BR",
+      "age": 42,
+      "formation": "4-2-3-1",
+      "style": "balanced",
+      "rep": 63,
+      "team": "vitoria"
+    },
+    {
+      "id": "coach-br-20",
+      "name": "Eduardo Baptista",
+      "nationality": "BR",
+      "age": 54,
+      "formation": "3-4-3",
+      "style": "balanced",
+      "rep": 64,
+      "team": "remo"
+    },
+    {
+      "id": "coach-br-21",
+      "name": "Maurício Barbieri",
+      "nationality": "BR",
+      "age": 45,
+      "formation": "4-2-3-1",
+      "style": "offensive",
+      "rep": 65,
+      "team": "juventude"
+    },
+    {
+      "id": "coach-br-22",
+      "name": "Juan Pablo Vojvoda",
+      "nationality": "AR",
+      "age": 51,
+      "formation": "4-2-3-1",
+      "style": "counter",
+      "rep": 78,
+      "team": "fortaleza"
+    },
+    {
+      "id": "coach-br-23",
+      "name": "Mariano Soso",
+      "nationality": "AR",
+      "age": 45,
+      "formation": "4-2-3-1",
+      "style": "offensive",
+      "rep": 62,
+      "team": "sport"
+    },
+    {
+      "id": "coach-br-24",
+      "name": "Alex de Souza",
+      "nationality": "BR",
+      "age": 49,
+      "formation": "4-2-3-1",
+      "style": "offensive",
+      "rep": 60,
+      "team": "ceara"
+    },
+    {
+      "id": "coach-br-25",
+      "name": "Roger Silva",
+      "nationality": "BR",
+      "age": 41,
+      "formation": "4-2-3-1",
+      "style": "balanced",
+      "rep": 59,
+      "team": "goias"
+    },
+    {
+      "id": "coach-br-26",
+      "name": "Ricardo Catalá",
+      "nationality": "BR",
+      "age": 44,
+      "formation": "4-2-3-1",
+      "style": "balanced",
+      "rep": 58,
+      "team": "atletico-go"
+    },
+    {
+      "id": "coach-br-27",
+      "name": "Umberto Louzer",
+      "nationality": "BR",
+      "age": 46,
+      "formation": "4-2-3-1",
+      "style": "counter",
+      "rep": 61,
+      "team": "criciuma"
+    },
+    {
+      "id": "coach-br-28",
+      "name": "Eduardo Barros",
+      "nationality": "BR",
+      "age": 41,
+      "formation": "3-4-2-1",
+      "style": "offensive",
+      "rep": 58,
+      "team": "cuiaba"
+    },
+    {
+      "id": "coach-br-29",
+      "name": "Bernardo Franco",
+      "nationality": "BR",
+      "age": 40,
+      "formation": "4-2-3-1",
+      "style": "balanced",
+      "rep": 55,
+      "team": "avai"
+    },
+    {
+      "id": "coach-br-30",
+      "name": "Moacir Júnior",
+      "nationality": "BR",
+      "age": 59,
+      "formation": "4-2-3-1",
+      "style": "defensive",
+      "rep": 57,
+      "team": "america-mg"
+    }
+  ],
+  "presidents": [
+    {
+      "id": "pres-br-1",
+      "name": "Pedro Lourenço",
+      "nationality": "BR",
+      "age": 71,
+      "kind": "demanding",
+      "term": 4,
+      "termYear": 3,
+      "team": "cruzeiro"
+    },
+    {
+      "id": "pres-br-2",
+      "name": "Leila Pereira",
+      "nationality": "BR",
+      "age": 62,
+      "kind": "patient",
+      "term": 3,
+      "termYear": 2,
+      "team": "palmeiras"
+    },
+    {
+      "id": "pres-br-3",
+      "name": "Luiz Eduardo Baptista",
+      "nationality": "BR",
+      "age": 66,
+      "kind": "demanding",
+      "term": 3,
+      "termYear": 2,
+      "team": "flamengo"
+    },
+    {
+      "id": "pres-br-4",
+      "name": "Mattheus Montenegro",
+      "nationality": "BR",
+      "age": 40,
+      "kind": "balanced",
+      "term": 3,
+      "termYear": 1,
+      "team": "fluminense"
+    },
+    {
+      "id": "pres-br-5",
+      "name": "Pedrinho",
+      "nationality": "BR",
+      "age": 49,
+      "kind": "demanding",
+      "term": 3,
+      "termYear": 3,
+      "team": "vasco-da-gama"
+    },
+    {
+      "id": "pres-br-6",
+      "name": "Emerson Ferretti",
+      "nationality": "BR",
+      "age": 55,
+      "kind": "patient",
+      "term": 3,
+      "termYear": 3,
+      "team": "bahia"
+    },
+    {
+      "id": "pres-br-7",
+      "name": "Sérgio Coelho",
+      "nationality": "BR",
+      "age": 65,
+      "kind": "demanding",
+      "term": 3,
+      "termYear": 3,
+      "team": "atletico-mg"
+    },
+    {
+      "id": "pres-br-8",
+      "name": "Marcelo Teixeira",
+      "nationality": "BR",
+      "age": 62,
+      "kind": "demanding",
+      "term": 3,
+      "termYear": 3,
+      "team": "santos"
+    },
+    {
+      "id": "pres-br-9",
+      "name": "John Textor",
+      "nationality": "US",
+      "age": 61,
+      "kind": "hothead",
+      "term": 4,
+      "termYear": 3,
+      "team": "botafogo"
+    },
+    {
+      "id": "pres-br-10",
+      "name": "Harry Massis Júnior",
+      "nationality": "BR",
+      "age": 81,
+      "kind": "balanced",
+      "term": 3,
+      "termYear": 3,
+      "team": "sao-paulo"
+    },
+    {
+      "id": "pres-br-11",
+      "name": "André Rocha",
+      "nationality": "BR",
+      "age": 52,
+      "kind": "patient",
+      "term": 4,
+      "termYear": 4,
+      "team": "rb-bragantino"
+    },
+    {
+      "id": "pres-br-12",
+      "name": "Mario Celso Petraglia",
+      "nationality": "BR",
+      "age": 82,
+      "kind": "hothead",
+      "term": 4,
+      "termYear": 3,
+      "team": "athletico-pr"
+    },
+    {
+      "id": "pres-br-13",
+      "name": "Osmar Stabile",
+      "nationality": "BR",
+      "age": 73,
+      "kind": "balanced",
+      "term": 3,
+      "termYear": 3,
+      "team": "corinthians"
+    },
+    {
+      "id": "pres-br-14",
+      "name": "Alessandro Barcellos",
+      "nationality": "BR",
+      "age": 55,
+      "kind": "balanced",
+      "term": 3,
+      "termYear": 3,
+      "team": "internacional"
+    },
+    {
+      "id": "pres-br-15",
+      "name": "Marianna Líbano",
+      "nationality": "BR",
+      "age": 35,
+      "kind": "balanced",
+      "term": 3,
+      "termYear": 2,
+      "team": "coritiba"
+    },
+    {
+      "id": "pres-br-16",
+      "name": "Odorico Roman",
+      "nationality": "BR",
+      "age": 68,
+      "kind": "balanced",
+      "term": 3,
+      "termYear": 1,
+      "team": "gremio"
+    },
+    {
+      "id": "pres-br-17",
+      "name": "Alex Passos",
+      "nationality": "BR",
+      "age": 57,
+      "kind": "patient",
+      "term": 3,
+      "termYear": 3,
+      "team": "chapecoense"
+    },
+    {
+      "id": "pres-br-18",
+      "name": "Edson Ermenegildo",
+      "nationality": "BR",
+      "age": 69,
+      "kind": "patient",
+      "term": 4,
+      "termYear": 2,
+      "team": "mirassol"
+    },
+    {
+      "id": "pres-br-19",
+      "name": "Fábio Mota",
+      "nationality": "BR",
+      "age": 55,
+      "kind": "demanding",
+      "term": 3,
+      "termYear": 1,
+      "team": "vitoria"
+    },
+    {
+      "id": "pres-br-20",
+      "name": "Antônio Carlos Teixeira",
+      "nationality": "BR",
+      "age": 63,
+      "kind": "demanding",
+      "term": 3,
+      "termYear": 3,
+      "team": "remo"
+    },
+    {
+      "id": "pres-br-21",
+      "name": "Fábio Pizzamiglio",
+      "nationality": "BR",
+      "age": 46,
+      "kind": "patient",
+      "term": 3,
+      "termYear": 1,
+      "team": "juventude"
+    },
+    {
+      "id": "pres-br-22",
+      "name": "José Rolim Machado",
+      "nationality": "BR",
+      "age": 68,
+      "kind": "patient",
+      "term": 3,
+      "termYear": 2,
+      "team": "fortaleza"
+    },
+    {
+      "id": "pres-br-23",
+      "name": "Matheus Souto Maior",
+      "nationality": "BR",
+      "age": 45,
+      "kind": "balanced",
+      "term": 3,
+      "termYear": 3,
+      "team": "sport"
+    },
+    {
+      "id": "pres-br-24",
+      "name": "João Paulo Silva",
+      "nationality": "BR",
+      "age": 48,
+      "kind": "demanding",
+      "term": 3,
+      "termYear": 2,
+      "team": "ceara"
+    },
+    {
+      "id": "pres-br-25",
+      "name": "Aroldo Guidão",
+      "nationality": "BR",
+      "age": 58,
+      "kind": "demanding",
+      "term": 3,
+      "termYear": 1,
+      "team": "goias"
+    },
+    {
+      "id": "pres-br-26",
+      "name": "Adson Batista",
+      "nationality": "BR",
+      "age": 56,
+      "kind": "hothead",
+      "term": 4,
+      "termYear": 3,
+      "team": "atletico-go"
+    },
+    {
+      "id": "pres-br-27",
+      "name": "Pedro Paulo Canella",
+      "nationality": "BR",
+      "age": 64,
+      "kind": "balanced",
+      "term": 3,
+      "termYear": 1,
+      "team": "criciuma"
+    },
+    {
+      "id": "pres-br-28",
+      "name": "Cristiano Dresch",
+      "nationality": "BR",
+      "age": 48,
+      "kind": "demanding",
+      "term": 4,
+      "termYear": 3,
+      "team": "cuiaba"
+    },
+    {
+      "id": "pres-br-29",
+      "name": "Bernardo Pessi",
+      "nationality": "BR",
+      "age": 34,
+      "kind": "balanced",
+      "term": 4,
+      "termYear": 1,
+      "team": "avai"
+    },
+    {
+      "id": "pres-br-30",
+      "name": "Márcio Vidal",
+      "nationality": "BR",
+      "age": 65,
+      "kind": "patient",
+      "term": 3,
+      "termYear": 3,
+      "team": "america-mg"
+    }
+  ],
   "teams": {
     "cruzeiro": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/cruzeiro-1.webp",
@@ -1280,7 +2005,18 @@
           "months": 36,
           "bonus": 60000
         }
-      ]
+      ],
+      "shopFans": 9000000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "moderno",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 9,
+      "startStadiumPhase": 9,
+      "startYouthCoach": 3,
+      "goalPos": 4,
+      "fireBoard": 24,
+      "rep": 80
     },
     "palmeiras": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/palmeiras-1.webp",
@@ -1331,7 +2067,18 @@
           "luvas": 1000000,
           "bonus": 100000
         }
-      ]
+      ],
+      "shopFans": 16000000,
+      "startStadiumStyle": "arena",
+      "startCtStyle": "europeu",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "offensive",
+      "startCtLevel": 10,
+      "startStadiumPhase": 10,
+      "startYouthCoach": 3,
+      "goalPos": 1,
+      "fireBoard": 25,
+      "rep": 100
     },
     "flamengo": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/flamengo-1.webp",
@@ -1376,7 +2123,18 @@
           "luvas": 2000000,
           "bonus": 150000
         }
-      ]
+      ],
+      "shopFans": 42000000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "moderno",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "offensive",
+      "startCtLevel": 10,
+      "startStadiumPhase": 10,
+      "startYouthCoach": 3,
+      "goalPos": 1,
+      "fireBoard": 28,
+      "rep": 100
     },
     "fluminense": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/fluminense-1.webp",
@@ -1421,7 +2179,18 @@
           "luvas": 800000,
           "bonus": 70000
         }
-      ]
+      ],
+      "shopFans": 4500000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "moderno",
+      "startFormation": "4-3-3 Tiki",
+      "startPlayStyle": "offensive",
+      "startCtLevel": 8,
+      "startStadiumPhase": 9,
+      "startYouthCoach": 3,
+      "goalPos": 6,
+      "fireBoard": 22,
+      "rep": 80
     },
     "vasco-da-gama": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/vasco-da-gama-1.webp",
@@ -1466,7 +2235,18 @@
           "luvas": 700000,
           "bonus": 60000
         }
-      ]
+      ],
+      "shopFans": 10000000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "urbano",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 7,
+      "startStadiumPhase": 8,
+      "startYouthCoach": 3,
+      "goalPos": 10,
+      "fireBoard": 22,
+      "rep": 80
     },
     "bahia": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/bahia-1.webp",
@@ -1515,7 +2295,18 @@
           "months": 36,
           "bonus": 50000
         }
-      ]
+      ],
+      "shopFans": 4000000,
+      "startStadiumStyle": "arena",
+      "startCtStyle": "tropical",
+      "startFormation": "4-3-3 Tiki",
+      "startPlayStyle": "offensive",
+      "startCtLevel": 9,
+      "startStadiumPhase": 9,
+      "startYouthCoach": 3,
+      "goalPos": 6,
+      "fireBoard": 20,
+      "rep": 80
     },
     "atletico-mg": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/atletico-mg-1.webp",
@@ -1566,7 +2357,18 @@
           "luvas": 1000000,
           "bonus": 80000
         }
-      ]
+      ],
+      "shopFans": 8000000,
+      "startStadiumStyle": "arena",
+      "startCtStyle": "moderno",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "offensive",
+      "startCtLevel": 9,
+      "startStadiumPhase": 10,
+      "startYouthCoach": 3,
+      "goalPos": 4,
+      "fireBoard": 24,
+      "rep": 80
     },
     "santos": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/santos-1.webp",
@@ -1616,7 +2418,18 @@
           "months": 24,
           "bonus": 45000
         }
-      ]
+      ],
+      "shopFans": 6000000,
+      "startStadiumStyle": "ingles",
+      "startCtStyle": "praia",
+      "startFormation": "4-3-3",
+      "startPlayStyle": "offensive",
+      "startCtLevel": 8,
+      "startStadiumPhase": 8,
+      "startYouthCoach": 3,
+      "goalPos": 8,
+      "fireBoard": 22,
+      "rep": 80
     },
     "botafogo": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/botafogo-1.webp",
@@ -1660,7 +2473,18 @@
           "months": 36,
           "bonus": 60000
         }
-      ]
+      ],
+      "shopFans": 4000000,
+      "startStadiumStyle": "olimpico",
+      "startCtStyle": "moderno",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "offensive",
+      "startCtLevel": 8,
+      "startStadiumPhase": 9,
+      "startYouthCoach": 3,
+      "goalPos": 4,
+      "fireBoard": 22,
+      "rep": 80
     },
     "sao-paulo": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/sao-paulo-1.webp",
@@ -1711,7 +2535,18 @@
           "luvas": 800000,
           "bonus": 80000
         }
-      ]
+      ],
+      "shopFans": 18000000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "urbano",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 9,
+      "startStadiumPhase": 9,
+      "startYouthCoach": 3,
+      "goalPos": 4,
+      "fireBoard": 24,
+      "rep": 80
     },
     "rb-bragantino": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/rb-bragantino-1.webp",
@@ -1754,7 +2589,18 @@
           "months": 36,
           "bonus": 40000
         }
-      ]
+      ],
+      "shopFans": 350000,
+      "startStadiumStyle": "ingles",
+      "startCtStyle": "futurista",
+      "startFormation": "4-2-1-3 Gegen",
+      "startPlayStyle": "offensive",
+      "startCtLevel": 10,
+      "startStadiumPhase": 7,
+      "startYouthCoach": 3,
+      "goalPos": 8,
+      "fireBoard": 16,
+      "rep": 60
     },
     "athletico-pr": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/athletico-pr-1.webp",
@@ -1797,7 +2643,18 @@
           "months": 36,
           "bonus": 40000
         }
-      ]
+      ],
+      "shopFans": 2000000,
+      "startStadiumStyle": "arena",
+      "startCtStyle": "europeu",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 10,
+      "startStadiumPhase": 9,
+      "startYouthCoach": 3,
+      "goalPos": 8,
+      "fireBoard": 22,
+      "rep": 80
     },
     "corinthians": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/corinthians-1.webp",
@@ -1848,7 +2705,18 @@
           "luvas": 1500000,
           "bonus": 100000
         }
-      ]
+      ],
+      "shopFans": 30000000,
+      "startStadiumStyle": "arena",
+      "startCtStyle": "moderno",
+      "startFormation": "4-3-3",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 9,
+      "startStadiumPhase": 10,
+      "startYouthCoach": 3,
+      "goalPos": 6,
+      "fireBoard": 25,
+      "rep": 80
     },
     "internacional": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/internacional-1.webp",
@@ -1891,7 +2759,18 @@
           "months": 36,
           "bonus": 60000
         }
-      ]
+      ],
+      "shopFans": 6500000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "moderno",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 9,
+      "startStadiumPhase": 9,
+      "startYouthCoach": 3,
+      "goalPos": 6,
+      "fireBoard": 22,
+      "rep": 80
     },
     "coritiba": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/coritiba-1.webp",
@@ -1934,7 +2813,18 @@
           "months": 24,
           "bonus": 25000
         }
-      ]
+      ],
+      "shopFans": 1500000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "europeu",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 8,
+      "startStadiumPhase": 8,
+      "startYouthCoach": 2,
+      "goalPos": 12,
+      "fireBoard": 18,
+      "rep": 60
     },
     "gremio": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/gremio-1.webp",
@@ -1978,7 +2868,18 @@
           "months": 36,
           "bonus": 50000
         }
-      ]
+      ],
+      "shopFans": 8500000,
+      "startStadiumStyle": "arena",
+      "startCtStyle": "moderno",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 9,
+      "startStadiumPhase": 9,
+      "startYouthCoach": 3,
+      "goalPos": 6,
+      "fireBoard": 22,
+      "rep": 80
     },
     "chapecoense": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/chapecoense-1.webp",
@@ -2021,7 +2922,18 @@
           "months": 24,
           "bonus": 15000
         }
-      ]
+      ],
+      "shopFans": 450000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "fazenda",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "counter",
+      "startCtLevel": 7,
+      "startStadiumPhase": 7,
+      "startYouthCoach": 2,
+      "goalPos": 15,
+      "fireBoard": 16,
+      "rep": 60
     },
     "mirassol": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/mirassol-1.webp",
@@ -2059,7 +2971,18 @@
           "months": 24,
           "bonus": 10000
         }
-      ]
+      ],
+      "shopFans": 180000,
+      "startStadiumStyle": "ingles",
+      "startCtStyle": "moderno",
+      "startFormation": "4-3-3",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 8,
+      "startStadiumPhase": 6,
+      "startYouthCoach": 2,
+      "goalPos": 14,
+      "fireBoard": 14,
+      "rep": 60
     },
     "vitoria": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/vitoria-1.webp",
@@ -2102,7 +3025,18 @@
           "months": 36,
           "bonus": 15000
         }
-      ]
+      ],
+      "shopFans": 2200000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "tropical",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "counter",
+      "startCtLevel": 7,
+      "startStadiumPhase": 7,
+      "startYouthCoach": 2,
+      "goalPos": 14,
+      "fireBoard": 18,
+      "rep": 60
     },
     "remo": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/remo-1.webp",
@@ -2145,7 +3079,18 @@
           "months": 36,
           "bonus": 15000
         }
-      ]
+      ],
+      "shopFans": 1800000,
+      "startStadiumStyle": "olimpico",
+      "startCtStyle": "tropical",
+      "startFormation": "4-3-3",
+      "startPlayStyle": "offensive",
+      "startCtLevel": 6,
+      "startStadiumPhase": 8,
+      "startYouthCoach": 2,
+      "goalPos": 16,
+      "fireBoard": 18,
+      "rep": 60
     },
     "juventude": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/juventude-1.webp",
@@ -2163,7 +3108,18 @@
         "Flávio Campos",
         "Márcio",
         "Adaílton"
-      ]
+      ],
+      "shopFans": 450000,
+      "startStadiumStyle": "ingles",
+      "startCtStyle": "montanha",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "counter",
+      "startCtLevel": 7,
+      "startStadiumPhase": 7,
+      "startYouthCoach": 2,
+      "goalPos": 6,
+      "fireBoard": 16,
+      "rep": 60
     },
     "fortaleza": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/fortaleza-1.webp",
@@ -2181,7 +3137,18 @@
         "Geraldino Saravá",
         "Yago Pikachu",
         "Marcelo Boeck"
-      ]
+      ],
+      "shopFans": 2500000,
+      "startStadiumStyle": "arena",
+      "startCtStyle": "moderno",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 9,
+      "startStadiumPhase": 9,
+      "startYouthCoach": 3,
+      "goalPos": 2,
+      "fireBoard": 18,
+      "rep": 60
     },
     "gremio-novorizontino": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/gremio-novorizontino-1.webp",
@@ -2189,7 +3156,18 @@
       "stadiumName": "Estádio Jorge Ismael de Biasi",
       "stadiumCity": "Novo Horizonte",
       "ctName": "CT Gino de Biasi",
-      "tv": "Disney+ / ESPN / RedeTV! / GOAT"
+      "tv": "Disney+ / ESPN / RedeTV! / GOAT",
+      "shopFans": 150000,
+      "startStadiumStyle": "antigo",
+      "startCtStyle": "fazenda",
+      "startFormation": "3-4-3",
+      "startPlayStyle": "counter",
+      "startCtLevel": 7,
+      "startStadiumPhase": 6,
+      "startYouthCoach": 2,
+      "goalPos": 6,
+      "fireBoard": 15,
+      "rep": 40
     },
     "sport": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/sport-1.webp",
@@ -2209,7 +3187,18 @@
         "Manga",
         "Traçaia",
         "Dario"
-      ]
+      ],
+      "shopFans": 3000000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "tropical",
+      "startFormation": "4-3-3",
+      "startPlayStyle": "offensive",
+      "startCtLevel": 8,
+      "startStadiumPhase": 8,
+      "startYouthCoach": 2,
+      "goalPos": 4,
+      "fireBoard": 22,
+      "rep": 60
     },
     "crb": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/crb-1.webp",
@@ -2226,7 +3215,18 @@
         "Roberto Menezes",
         "Zé Carlos",
         "Anselmo Ramon"
-      ]
+      ],
+      "shopFans": 750000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "praia",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 7,
+      "startStadiumPhase": 7,
+      "startYouthCoach": 2,
+      "goalPos": 8,
+      "fireBoard": 18,
+      "rep": 40
     },
     "criciuma": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/criciuma-1.webp",
@@ -2244,7 +3244,18 @@
         "Alexandre",
         "Grizzo",
         "Zé Carlos"
-      ]
+      ],
+      "shopFans": 500000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "classico",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 7,
+      "startStadiumPhase": 7,
+      "startYouthCoach": 2,
+      "goalPos": 6,
+      "fireBoard": 18,
+      "rep": 60
     },
     "ceara": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ceara-1.webp",
@@ -2262,7 +3273,18 @@
         "Sérgio Alves",
         "Mota",
         "Vina"
-      ]
+      ],
+      "shopFans": 2200000,
+      "startStadiumStyle": "arena",
+      "startCtStyle": "tropical",
+      "startFormation": "4-3-3",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 8,
+      "startStadiumPhase": 9,
+      "startYouthCoach": 2,
+      "goalPos": 4,
+      "fireBoard": 20,
+      "rep": 60
     },
     "vila-nova": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/vila-nova-1.webp",
@@ -2279,7 +3301,18 @@
         "Roni",
         "Fernandão",
         "Frontini"
-      ]
+      ],
+      "shopFans": 700000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "urbano",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "counter",
+      "startCtLevel": 6,
+      "startStadiumPhase": 6,
+      "startYouthCoach": 2,
+      "goalPos": 8,
+      "fireBoard": 20,
+      "rep": 40
     },
     "atletico-go": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/atletico-go-1.webp",
@@ -2296,7 +3329,18 @@
         "Robston",
         "Pituca",
         "Jorginho"
-      ]
+      ],
+      "shopFans": 550000,
+      "startStadiumStyle": "ingles",
+      "startCtStyle": "moderno",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "offensive",
+      "startCtLevel": 8,
+      "startStadiumPhase": 6,
+      "startYouthCoach": 2,
+      "goalPos": 4,
+      "fireBoard": 20,
+      "rep": 60
     },
     "goias": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/goias-1.webp",
@@ -2314,7 +3358,18 @@
         "Paulo Baier",
         "Alex Dias",
         "Josué"
-      ]
+      ],
+      "shopFans": 1300000,
+      "startStadiumStyle": "ingles",
+      "startCtStyle": "moderno",
+      "startFormation": "4-3-3",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 8,
+      "startStadiumPhase": 7,
+      "startYouthCoach": 2,
+      "goalPos": 4,
+      "fireBoard": 20,
+      "rep": 60
     },
     "operario-pr": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/operario-pr-1.webp",
@@ -2329,7 +3384,18 @@
         "Pedrinho",
         "Ládel",
         "Djalma"
-      ]
+      ],
+      "shopFans": 280000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "rustico",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "counter",
+      "startCtLevel": 7,
+      "startStadiumPhase": 6,
+      "startYouthCoach": 2,
+      "goalPos": 10,
+      "fireBoard": 15,
+      "rep": 40
     },
     "botafogo-sp": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/botafogo-sp-1.webp",
@@ -2350,7 +3416,18 @@
         "company": "Nicnet",
         "yearly": 350000,
         "years": 3
-      }
+      },
+      "shopFans": 400000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "urbano",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 7,
+      "startStadiumPhase": 7,
+      "startYouthCoach": 2,
+      "goalPos": 12,
+      "fireBoard": 16,
+      "rep": 40
     },
     "athletic-club": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/athletic-club-1.webp",
@@ -2364,14 +3441,36 @@
         "company": "Sicredi",
         "yearly": 400000,
         "years": 3
-      }
+      },
+      "shopFans": 120000,
+      "startStadiumStyle": "antigo",
+      "startCtStyle": "montanha",
+      "startFormation": "4-3-3",
+      "startPlayStyle": "offensive",
+      "startCtLevel": 6,
+      "startStadiumPhase": 5,
+      "startYouthCoach": 2,
+      "goalPos": 14,
+      "fireBoard": 14,
+      "rep": 40
     },
     "sao-bernardo": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/sao-bernardo-1.webp",
       "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/sao-bernardo-2.webp",
       "stadiumName": "Estádio Primeiro de Maio",
       "stadiumCity": "São Bernardo do Campo",
-      "tv": "Globo / SporTV / Premiere"
+      "tv": "Globo / SporTV / Premiere",
+      "shopFans": 140000,
+      "startStadiumStyle": "olimpico",
+      "startCtStyle": "urbano",
+      "startFormation": "3-5-2",
+      "startPlayStyle": "counter",
+      "startCtLevel": 7,
+      "startStadiumPhase": 6,
+      "startYouthCoach": 2,
+      "goalPos": 12,
+      "fireBoard": 14,
+      "rep": 40
     },
     "cuiaba": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/cuiaba-1.webp",
@@ -2386,7 +3485,18 @@
         "Elton",
         "Jenison",
         "Deyverson"
-      ]
+      ],
+      "shopFans": 320000,
+      "startStadiumStyle": "arena",
+      "startCtStyle": "moderno",
+      "startFormation": "4-3-3",
+      "startPlayStyle": "counter",
+      "startCtLevel": 8,
+      "startStadiumPhase": 8,
+      "startYouthCoach": 2,
+      "goalPos": 6,
+      "fireBoard": 18,
+      "rep": 60
     },
     "avai": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/avai-1.webp",
@@ -2403,7 +3513,18 @@
         "Cléber Santana",
         "Evando",
         "Toninho Quintino"
-      ]
+      ],
+      "shopFans": 650000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "praia",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 7,
+      "startStadiumPhase": 7,
+      "startYouthCoach": 2,
+      "goalPos": 8,
+      "fireBoard": 18,
+      "rep": 60
     },
     "ponte-preta": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ponte-preta-1.webp",
@@ -2421,7 +3542,18 @@
         "William Pottker",
         "Luís Fabiano",
         "Washington"
-      ]
+      ],
+      "shopFans": 900000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "classico",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 6,
+      "startStadiumPhase": 7,
+      "startYouthCoach": 2,
+      "goalPos": 10,
+      "fireBoard": 20,
+      "rep": 40
     },
     "nautico": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/nautico-1.webp",
@@ -2438,7 +3570,18 @@
         "Ivan Brondi",
         "Nado",
         "Lúcio Surubim"
-      ]
+      ],
+      "shopFans": 1100000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "tropical",
+      "startFormation": "4-3-3",
+      "startPlayStyle": "offensive",
+      "startCtLevel": 6,
+      "startStadiumPhase": 7,
+      "startYouthCoach": 2,
+      "goalPos": 10,
+      "fireBoard": 20,
+      "rep": 40
     },
     "londrina": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/londrina-1.webp",
@@ -2452,7 +3595,18 @@
         "Neneca",
         "Zé Roberto",
         "Marinho"
-      ]
+      ],
+      "shopFans": 480000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "fazenda",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 6,
+      "startStadiumPhase": 7,
+      "startYouthCoach": 2,
+      "goalPos": 12,
+      "fireBoard": 16,
+      "rep": 40
     },
     "america-mg": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/america-mg-1.webp",
@@ -2469,7 +3623,18 @@
         "Fábio Júnior",
         "Juninho",
         "Palhinha"
-      ]
+      ],
+      "shopFans": 500000,
+      "startStadiumStyle": "ingles",
+      "startCtStyle": "moderno",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 8,
+      "startStadiumPhase": 7,
+      "startYouthCoach": 3,
+      "goalPos": 6,
+      "fireBoard": 16,
+      "rep": 60
     },
     "maringa": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/maringa-1.webp",
@@ -2477,7 +3642,18 @@
       "stadiumName": "Estádio Willie Davids",
       "stadiumCity": "Maringá",
       "ctName": "CT do Maringá FC",
-      "tv": "SportyNet / Band / Canal do Benja"
+      "tv": "SportyNet / Band / Canal do Benja",
+      "shopFans": 220000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "moderno",
+      "startFormation": "3-5-2",
+      "startPlayStyle": "offensive",
+      "startCtLevel": 6,
+      "startStadiumPhase": 6,
+      "startYouthCoach": 2,
+      "goalPos": 8,
+      "fireBoard": 14,
+      "rep": 40
     },
     "santa-cruz": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/santa-cruz-1.webp",
@@ -2494,7 +3670,18 @@
         "Ramon",
         "Nunes",
         "Carlinhos Bala"
-      ]
+      ],
+      "shopFans": 2000000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "tropical",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 6,
+      "startStadiumPhase": 8,
+      "startYouthCoach": 2,
+      "goalPos": 4,
+      "fireBoard": 22,
+      "rep": 40
     },
     "ferroviaria": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ferroviaria-1.webp",
@@ -2502,7 +3689,18 @@
       "stadiumName": "Arena Fonte Luminosa",
       "stadiumCity": "Araraquara",
       "ctName": "CT do Pinheirinho",
-      "tv": "SportyNet / Band / Canal do Benja"
+      "tv": "SportyNet / Band / Canal do Benja",
+      "shopFans": 240000,
+      "startStadiumStyle": "arena",
+      "startCtStyle": "moderno",
+      "startFormation": "4-3-3",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 7,
+      "startStadiumPhase": 7,
+      "startYouthCoach": 2,
+      "goalPos": 6,
+      "fireBoard": 15,
+      "rep": 40
     },
     "inter-de-limeira": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/inter-de-limeira-1.webp",
@@ -2510,7 +3708,18 @@
       "stadiumName": "Estádio Major Levy Sobrinho",
       "stadiumCity": "Limeira",
       "ctName": "CT do Horto Florestal",
-      "tv": "SportyNet / Band / Canal do Benja"
+      "tv": "SportyNet / Band / Canal do Benja",
+      "shopFans": 160000,
+      "startStadiumStyle": "antigo",
+      "startCtStyle": "rustico",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "counter",
+      "startCtLevel": 5,
+      "startStadiumPhase": 6,
+      "startYouthCoach": 1,
+      "goalPos": 10,
+      "fireBoard": 14,
+      "rep": 40
     },
     "brusque": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/brusque-1.webp",
@@ -2518,7 +3727,18 @@
       "stadiumName": "Estádio Augusto Bauer",
       "stadiumCity": "Brusque",
       "ctName": "CT Rolf Erbe",
-      "tv": "SportyNet / Band / Canal do Benja"
+      "tv": "SportyNet / Band / Canal do Benja",
+      "shopFans": 140000,
+      "startStadiumStyle": "alemao",
+      "startCtStyle": "europeu",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "counter",
+      "startCtLevel": 6,
+      "startStadiumPhase": 5,
+      "startYouthCoach": 2,
+      "goalPos": 6,
+      "fireBoard": 15,
+      "rep": 40
     },
     "guarani-campinas": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/guarani-campinas-1.webp",
@@ -2535,14 +3755,36 @@
         "Fumagalli",
         "Neto",
         "Evair"
-      ]
+      ],
+      "shopFans": 950000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "classico",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 6,
+      "startStadiumPhase": 7,
+      "startYouthCoach": 2,
+      "goalPos": 4,
+      "fireBoard": 20,
+      "rep": 40
     },
     "amazonas-fc": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/amazonas-fc-1.webp",
       "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/amazonas-fc-2.webp",
       "stadiumName": "Arena da Amazônia",
       "stadiumCity": "Manaus",
-      "tv": "SportyNet / Band / Canal do Benja"
+      "tv": "SportyNet / Band / Canal do Benja",
+      "shopFans": 250000,
+      "startStadiumStyle": "tropical",
+      "startCtStyle": "tropical",
+      "startFormation": "4-3-3",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 6,
+      "startStadiumPhase": 8,
+      "startYouthCoach": 2,
+      "goalPos": 6,
+      "fireBoard": 18,
+      "rep": 40
     },
     "ypiranga": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ypiranga-1.webp",
@@ -2550,7 +3792,18 @@
       "stadiumName": "Estádio Colosso da Lagoa",
       "stadiumCity": "Erechim",
       "ctName": "CT Ninho do Canário",
-      "tv": "SportyNet / Band / Canal do Benja"
+      "tv": "SportyNet / Band / Canal do Benja",
+      "shopFans": 120000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "montanha",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "counter",
+      "startCtLevel": 6,
+      "startStadiumPhase": 6,
+      "startYouthCoach": 1,
+      "goalPos": 10,
+      "fireBoard": 14,
+      "rep": 40
     },
     "paysandu": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/paysandu-1.webp",
@@ -2566,7 +3819,18 @@
         "Iarley",
         "Cacaio",
         "Lecheva"
-      ]
+      ],
+      "shopFans": 1800000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "tropical",
+      "startFormation": "4-3-3",
+      "startPlayStyle": "offensive",
+      "startCtLevel": 6,
+      "startStadiumPhase": 7,
+      "startYouthCoach": 2,
+      "goalPos": 4,
+      "fireBoard": 20,
+      "rep": 40
     },
     "caxias": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/caxias-1.webp",
@@ -2574,7 +3838,18 @@
       "stadiumName": "Estádio Centenário",
       "stadiumCity": "Caxias do Sul",
       "ctName": "Baixada Rubra",
-      "tv": "SportyNet / Band / Canal do Benja"
+      "tv": "SportyNet / Band / Canal do Benja",
+      "shopFans": 350000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "montanha",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 6,
+      "startStadiumPhase": 6,
+      "startYouthCoach": 2,
+      "goalPos": 8,
+      "fireBoard": 16,
+      "rep": 40
     },
     "figueirense": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/figueirense-1.webp",
@@ -2582,7 +3857,18 @@
       "stadiumName": "Estádio Orlando Scarpelli",
       "stadiumCity": "Florianópolis",
       "ctName": "CFT do Cambirela",
-      "tv": "SportyNet / Band / Canal do Benja"
+      "tv": "SportyNet / Band / Canal do Benja",
+      "shopFans": 700000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "montanha",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 6,
+      "startStadiumPhase": 7,
+      "startYouthCoach": 2,
+      "goalPos": 6,
+      "fireBoard": 18,
+      "rep": 40
     },
     "volta-redonda": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/volta-redonda-1.webp",
@@ -2590,7 +3876,18 @@
       "stadiumName": "Estádio Raulino de Oliveira",
       "stadiumCity": "Volta Redonda",
       "ctName": "CT João Havelange",
-      "tv": "SportyNet / Band / Canal do Benja"
+      "tv": "SportyNet / Band / Canal do Benja",
+      "shopFans": 180000,
+      "startStadiumStyle": "ingles",
+      "startCtStyle": "urbano",
+      "startFormation": "4-3-3",
+      "startPlayStyle": "offensive",
+      "startCtLevel": 6,
+      "startStadiumPhase": 6,
+      "startYouthCoach": 2,
+      "goalPos": 8,
+      "fireBoard": 14,
+      "rep": 40
     },
     "botafogo-pb": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/botafogo-pb-1.webp",
@@ -2598,7 +3895,18 @@
       "stadiumName": "Estádio Almeidão",
       "stadiumCity": "João Pessoa",
       "ctName": "CT Maravilha do Contorno",
-      "tv": "SportyNet / Band / Canal do Benja"
+      "tv": "SportyNet / Band / Canal do Benja",
+      "shopFans": 450000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "praia",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 6,
+      "startStadiumPhase": 7,
+      "startYouthCoach": 2,
+      "goalPos": 6,
+      "fireBoard": 18,
+      "rep": 40
     },
     "ituano": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ituano-1.webp",
@@ -2606,14 +3914,36 @@
       "stadiumName": "Estádio Novelli Júnior",
       "stadiumCity": "Itu",
       "ctName": "CT Novelli Júnior",
-      "tv": "SportyNet / Band / Canal do Benja"
+      "tv": "SportyNet / Band / Canal do Benja",
+      "shopFans": 150000,
+      "startStadiumStyle": "antigo",
+      "startCtStyle": "fazenda",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "counter",
+      "startCtLevel": 6,
+      "startStadiumPhase": 6,
+      "startYouthCoach": 2,
+      "goalPos": 8,
+      "fireBoard": 15,
+      "rep": 40
     },
     "floresta": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/floresta-1.webp",
       "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/floresta-2.webp",
       "stadiumName": "Estádio Presidente Vargas",
       "stadiumCity": "Fortaleza",
-      "tv": "SportyNet / Band / Canal do Benja"
+      "tv": "SportyNet / Band / Canal do Benja",
+      "shopFans": 75000,
+      "startStadiumStyle": "antigo",
+      "startCtStyle": "tropical",
+      "startFormation": "4-1-4-1",
+      "startPlayStyle": "counter",
+      "startCtLevel": 6,
+      "startStadiumPhase": 5,
+      "startYouthCoach": 2,
+      "goalPos": 12,
+      "fireBoard": 14,
+      "rep": 20
     },
     "anapolis": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/anapolis-1.webp",
@@ -2621,7 +3951,18 @@
       "stadiumName": "Estádio Jonas Duarte",
       "stadiumCity": "Anápolis",
       "ctName": "CT Alto da Boa Vista",
-      "tv": "SportyNet / Band / Canal do Benja"
+      "tv": "SportyNet / Band / Canal do Benja",
+      "shopFans": 110000,
+      "startStadiumStyle": "antigo",
+      "startCtStyle": "rustico",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "counter",
+      "startCtLevel": 5,
+      "startStadiumPhase": 5,
+      "startYouthCoach": 1,
+      "goalPos": 12,
+      "fireBoard": 14,
+      "rep": 20
     },
     "confianca": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/confianca-1.webp",
@@ -2629,21 +3970,54 @@
       "stadiumName": "Arena Batistão",
       "stadiumCity": "Aracaju",
       "ctName": "CT Sabino Ribeiro",
-      "tv": "SportyNet / Band / Canal do Benja"
+      "tv": "SportyNet / Band / Canal do Benja",
+      "shopFans": 350000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "praia",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 5,
+      "startStadiumPhase": 6,
+      "startYouthCoach": 1,
+      "goalPos": 10,
+      "fireBoard": 16,
+      "rep": 40
     },
     "itabaiana": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/itabaiana-1.webp",
       "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/itabaiana-2.webp",
       "stadiumName": "Estádio Etelvino Mendonça",
       "stadiumCity": "Itabaiana",
-      "tv": "SportyNet / Band / Canal do Benja"
+      "tv": "SportyNet / Band / Canal do Benja",
+      "shopFans": 110000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "rustico",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "counter",
+      "startCtLevel": 4,
+      "startStadiumPhase": 5,
+      "startYouthCoach": 1,
+      "goalPos": 14,
+      "fireBoard": 14,
+      "rep": 20
     },
     "maranhao": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/maranhao-1.webp",
       "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/maranhao-2.webp",
       "stadiumName": "Estádio Castelão",
       "stadiumCity": "São Luís",
-      "tv": "SportyNet / Band / Canal do Benja"
+      "tv": "SportyNet / Band / Canal do Benja",
+      "shopFans": 200000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "tropical",
+      "startFormation": "4-3-3",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 4,
+      "startStadiumPhase": 6,
+      "startYouthCoach": 1,
+      "goalPos": 14,
+      "fireBoard": 14,
+      "rep": 20
     },
     "barra-fc": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/barra-fc-1.webp",
@@ -2651,21 +4025,54 @@
       "stadiumName": "Arena Barra FC",
       "stadiumCity": "Itajaí",
       "ctName": "CT do Pescador",
-      "tv": "SportyNet / Band / Canal do Benja"
+      "tv": "SportyNet / Band / Canal do Benja",
+      "shopFans": 65000,
+      "startStadiumStyle": "arena",
+      "startCtStyle": "praia",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 7,
+      "startStadiumPhase": 6,
+      "startYouthCoach": 2,
+      "goalPos": 10,
+      "fireBoard": 12,
+      "rep": 20
     },
     "trem": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/trem-1.webp",
       "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/trem-2.webp",
       "stadiumName": "Estádio Zerão",
       "stadiumCity": "Macapá",
-      "tv": "Band / Metrópoles Esportes"
+      "tv": "Band / Metrópoles Esportes",
+      "shopFans": 55000,
+      "startStadiumStyle": "tropical",
+      "startCtStyle": "tropical",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "counter",
+      "startCtLevel": 4,
+      "startStadiumPhase": 5,
+      "startYouthCoach": 1,
+      "goalPos": 12,
+      "fireBoard": 12,
+      "rep": 20
     },
     "capital-df": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/capital-df-1.webp",
       "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/capital-df-2.webp",
       "stadiumName": "Estádio JK",
       "stadiumCity": "Paranoá",
-      "tv": "Band / Metrópoles Esportes"
+      "tv": "Band / Metrópoles Esportes",
+      "shopFans": 45000,
+      "startStadiumStyle": "antigo",
+      "startCtStyle": "urbano",
+      "startFormation": "4-3-3",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 5,
+      "startStadiumPhase": 5,
+      "startYouthCoach": 1,
+      "goalPos": 8,
+      "fireBoard": 14,
+      "rep": 20
     },
     "abc": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/abc-1.webp",
@@ -2673,7 +4080,18 @@
       "stadiumName": "Estádio Frasqueirão",
       "stadiumCity": "Natal",
       "ctName": "CT Alberi Ferreira de Matos",
-      "tv": "Band / Metrópoles Esportes"
+      "tv": "Band / Metrópoles Esportes",
+      "shopFans": 550000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "praia",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 6,
+      "startStadiumPhase": 7,
+      "startYouthCoach": 2,
+      "goalPos": 4,
+      "fireBoard": 18,
+      "rep": 40
     },
     "uberlandia": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/uberlandia-1.webp",
@@ -2681,14 +4099,36 @@
       "stadiumName": "Estádio Parque do Sabiá",
       "stadiumCity": "Uberlândia",
       "ctName": "CT Ninho do Periquito",
-      "tv": "Band / Metrópoles Esportes"
+      "tv": "Band / Metrópoles Esportes",
+      "shopFans": 180000,
+      "startStadiumStyle": "olimpico",
+      "startCtStyle": "fazenda",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 5,
+      "startStadiumPhase": 7,
+      "startYouthCoach": 1,
+      "goalPos": 8,
+      "fireBoard": 14,
+      "rep": 20
     },
     "goiatubago-bra": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/goiatubago-bra-1.webp",
       "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/goiatubago-bra-2.webp",
       "stadiumName": "Estádio Divinão",
       "stadiumCity": "Goiatuba",
-      "tv": "Band / Metrópoles Esportes"
+      "tv": "Band / Metrópoles Esportes",
+      "shopFans": 35000,
+      "startStadiumStyle": "antigo",
+      "startCtStyle": "fazenda",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "counter",
+      "startCtLevel": 4,
+      "startStadiumPhase": 4,
+      "startYouthCoach": 1,
+      "goalPos": 12,
+      "fireBoard": 12,
+      "rep": 20
     },
     "csa": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/csa-1.webp",
@@ -2696,14 +4136,36 @@
       "stadiumName": "Estádio Rei Pelé",
       "stadiumCity": "Maceió",
       "ctName": "CT Gustavo Paiva",
-      "tv": "Band / Metrópoles Esportes"
+      "tv": "Band / Metrópoles Esportes",
+      "shopFans": 700000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "praia",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 6,
+      "startStadiumPhase": 7,
+      "startYouthCoach": 2,
+      "goalPos": 4,
+      "fireBoard": 18,
+      "rep": 40
     },
     "iguatu": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/iguatu-1.webp",
       "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/iguatu-2.webp",
       "stadiumName": "Estádio Morenão",
       "stadiumCity": "Iguatu",
-      "tv": "Band / Metrópoles Esportes"
+      "tv": "Band / Metrópoles Esportes",
+      "shopFans": 30000,
+      "startStadiumStyle": "antigo",
+      "startCtStyle": "rustico",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "counter",
+      "startCtLevel": 4,
+      "startStadiumPhase": 4,
+      "startYouthCoach": 1,
+      "goalPos": 10,
+      "fireBoard": 12,
+      "rep": 20
     },
     "ferroviario": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ferroviario-1.webp",
@@ -2711,14 +4173,36 @@
       "stadiumName": "Estádio Presidente Vargas",
       "stadiumCity": "Fortaleza",
       "ctName": "Vila Olímpica Elzir Cabral",
-      "tv": "Band / Metrópoles Esportes"
+      "tv": "Band / Metrópoles Esportes",
+      "shopFans": 250000,
+      "startStadiumStyle": "antigo",
+      "startCtStyle": "tropical",
+      "startFormation": "4-3-3",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 5,
+      "startStadiumPhase": 6,
+      "startYouthCoach": 1,
+      "goalPos": 6,
+      "fireBoard": 16,
+      "rep": 40
     },
     "brasil-de-pelotas": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/brasil-de-pelotas-1.webp",
       "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/brasil-de-pelotas-2.webp",
       "stadiumName": "Estádio Bento Freitas",
       "stadiumCity": "Pelotas",
-      "tv": "Band / Metrópoles Esportes"
+      "tv": "Band / Metrópoles Esportes",
+      "shopFans": 320000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "rustico",
+      "startFormation": "4-4-2 def.",
+      "startPlayStyle": "counter",
+      "startCtLevel": 5,
+      "startStadiumPhase": 6,
+      "startYouthCoach": 1,
+      "goalPos": 6,
+      "fireBoard": 16,
+      "rep": 40
     },
     "retro": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/retro-1.webp",
@@ -2726,21 +4210,54 @@
       "stadiumName": "Arena de Pernambuco",
       "stadiumCity": "São Lourenço da Mata",
       "ctName": "CT do Retrô FC Brasil",
-      "tv": "Band / Metrópoles Esportes"
+      "tv": "Band / Metrópoles Esportes",
+      "shopFans": 60000,
+      "startStadiumStyle": "arena",
+      "startCtStyle": "moderno",
+      "startFormation": "4-3-3",
+      "startPlayStyle": "offensive",
+      "startCtLevel": 8,
+      "startStadiumPhase": 7,
+      "startYouthCoach": 2,
+      "goalPos": 4,
+      "fireBoard": 16,
+      "rep": 40
     },
     "parnahyba-pi": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/parnahyba-pi-1.webp",
       "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/parnahyba-pi-2.webp",
       "stadiumName": "Estádio Pedro Alelaf",
       "stadiumCity": "Parnaíba",
-      "tv": "Band / Metrópoles Esportes"
+      "tv": "Band / Metrópoles Esportes",
+      "shopFans": 45000,
+      "startStadiumStyle": "antigo",
+      "startCtStyle": "praia",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "counter",
+      "startCtLevel": 4,
+      "startStadiumPhase": 4,
+      "startYouthCoach": 1,
+      "goalPos": 12,
+      "fireBoard": 12,
+      "rep": 20
     },
     "operario-ms": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/operario-ms-1.webp",
       "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/operario-ms-2.webp",
       "stadiumName": "Estádio Jacques da Luz",
       "stadiumCity": "Campo Grande",
-      "tv": "Band / Metrópoles Esportes"
+      "tv": "Band / Metrópoles Esportes",
+      "shopFans": 140000,
+      "startStadiumStyle": "antigo",
+      "startCtStyle": "fazenda",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 4,
+      "startStadiumPhase": 5,
+      "startYouthCoach": 1,
+      "goalPos": 10,
+      "fireBoard": 12,
+      "rep": 20
     },
     "azuriz": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/azuriz-1.webp",
@@ -2748,35 +4265,90 @@
       "stadiumName": "Estádio Os Pioneiros",
       "stadiumCity": "Pato Branco",
       "ctName": "CT Gralha Azul",
-      "tv": "Band / Metrópoles Esportes"
+      "tv": "Band / Metrópoles Esportes",
+      "shopFans": 25000,
+      "startStadiumStyle": "antigo",
+      "startCtStyle": "moderno",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 6,
+      "startStadiumPhase": 5,
+      "startYouthCoach": 2,
+      "goalPos": 8,
+      "fireBoard": 12,
+      "rep": 20
     },
     "juazeirense": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/juazeirense-1.webp",
       "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/juazeirense-2.webp",
       "stadiumName": "Estádio Adauto Moraes",
       "stadiumCity": "Juazeiro",
-      "tv": "Band / Metrópoles Esportes"
+      "tv": "Band / Metrópoles Esportes",
+      "shopFans": 50000,
+      "startStadiumStyle": "antigo",
+      "startCtStyle": "rustico",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "counter",
+      "startCtLevel": 4,
+      "startStadiumPhase": 5,
+      "startYouthCoach": 1,
+      "goalPos": 10,
+      "fireBoard": 14,
+      "rep": 20
     },
     "cianorte": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/cianorte-1.webp",
       "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/cianorte-2.webp",
       "stadiumName": "Estádio Albino Turbay",
       "stadiumCity": "Cianorte",
-      "tv": "Band / Metrópoles Esportes"
+      "tv": "Band / Metrópoles Esportes",
+      "shopFans": 40000,
+      "startStadiumStyle": "antigo",
+      "startCtStyle": "fazenda",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 5,
+      "startStadiumPhase": 5,
+      "startYouthCoach": 1,
+      "goalPos": 8,
+      "fireBoard": 12,
+      "rep": 20
     },
     "independencia-ac": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/independencia-ac-1.webp",
       "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/independencia-ac-2.webp",
       "stadiumName": "Arena da Floresta",
       "stadiumCity": "Rio Branco",
-      "tv": "Band / Metrópoles Esportes"
+      "tv": "Band / Metrópoles Esportes",
+      "shopFans": 40000,
+      "startStadiumStyle": "tropical",
+      "startCtStyle": "tropical",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "counter",
+      "startCtLevel": 4,
+      "startStadiumPhase": 5,
+      "startYouthCoach": 1,
+      "goalPos": 12,
+      "fireBoard": 12,
+      "rep": 20
     },
     "pouso-alegre": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/pouso-alegre-1.webp",
       "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/pouso-alegre-2.webp",
       "stadiumName": "Estádio Manduzão",
       "stadiumCity": "Pouso Alegre",
-      "tv": "Band / Metrópoles Esportes"
+      "tv": "Band / Metrópoles Esportes",
+      "shopFans": 70000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "montanha",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "counter",
+      "startCtLevel": 5,
+      "startStadiumPhase": 5,
+      "startYouthCoach": 1,
+      "goalPos": 10,
+      "fireBoard": 14,
+      "rep": 20
     },
     "tombense-mg": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/tombense-mg-1.webp",
@@ -2784,21 +4356,637 @@
       "stadiumName": "Estádio Almeidão",
       "stadiumCity": "Tombos",
       "ctName": "CT do Tombense",
-      "tv": "Band / Metrópoles Esportes"
+      "tv": "Band / Metrópoles Esportes",
+      "shopFans": 30000,
+      "startStadiumStyle": "ingles",
+      "startCtStyle": "montanha",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 6,
+      "startStadiumPhase": 5,
+      "startYouthCoach": 2,
+      "goalPos": 6,
+      "fireBoard": 14,
+      "rep": 40
     },
     "manaus": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/manaus-1.webp",
       "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/manaus-2.webp",
       "stadiumName": "Arena da Amazônia",
       "stadiumCity": "Manaus",
-      "tv": "Band / Metrópoles Esportes"
+      "tv": "Band / Metrópoles Esportes",
+      "shopFans": 180000,
+      "startStadiumStyle": "tropical",
+      "startCtStyle": "tropical",
+      "startFormation": "4-3-3",
+      "startPlayStyle": "balanced",
+      "startCtLevel": 5,
+      "startStadiumPhase": 7,
+      "startYouthCoach": 1,
+      "goalPos": 6,
+      "fireBoard": 15,
+      "rep": 40
     },
     "ceilandia": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ceilandia-1.webp",
       "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ceilandia-2.webp",
       "stadiumName": "Estádio Abadião",
       "stadiumCity": "Ceilândia",
-      "tv": "Band / Metrópoles Esportes"
+      "tv": "Band / Metrópoles Esportes",
+      "shopFans": 55000,
+      "startStadiumStyle": "antigo",
+      "startCtStyle": "urbano",
+      "startFormation": "4-1-4-1",
+      "startPlayStyle": "counter",
+      "startCtLevel": 4,
+      "startStadiumPhase": 4,
+      "startYouthCoach": 1,
+      "goalPos": 8,
+      "fireBoard": 12,
+      "rep": 20
+    },
+    "portuguesasp-bra": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/portuguesasp-bra-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/portuguesasp-bra-2.webp",
+      "startCtLevel": 6,
+      "startStadiumPhase": 7,
+      "startYouthCoach": 2,
+      "goalPos": 12,
+      "fireBoard": 16,
+      "rep": 40,
+      "stadiumCity": "São Paulo",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 450000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "urbano",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "offensive",
+      "startIdols": [
+        "Dener",
+        "Enéas",
+        "Ivair",
+        "Zé Roberto",
+        "Rodrigo Fabri"
+      ]
+    },
+    "madureira-bra": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/madureira-bra-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/madureira-bra-2.webp",
+      "startCtLevel": 4,
+      "startStadiumPhase": 4,
+      "startYouthCoach": 1,
+      "goalPos": 16,
+      "fireBoard": 12,
+      "rep": 20,
+      "stadiumCity": "Rio de Janeiro",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 110000,
+      "startStadiumStyle": "antigo",
+      "startCtStyle": "urbano",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "counter"
+    },
+    "samapaiocorrea-ma": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/samapaiocorrea-ma-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/samapaiocorrea-ma-2.webp",
+      "startCtLevel": 5,
+      "startStadiumPhase": 7,
+      "startYouthCoach": 1,
+      "goalPos": 12,
+      "fireBoard": 16,
+      "rep": 40,
+      "stadiumCity": "São Luís",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 600000,
+      "startStadiumStyle": "olimpico",
+      "startCtStyle": "tropical",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startIdols": [
+        "Bimba",
+        "Pimentinha",
+        "Eloir",
+        "Edgar",
+        "Arlindo Maracanã"
+      ]
+    },
+    "tunaluso-pa": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/tunaluso-pa-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/tunaluso-pa-2.webp",
+      "startCtLevel": 4,
+      "startStadiumPhase": 4,
+      "startYouthCoach": 1,
+      "goalPos": 16,
+      "fireBoard": 12,
+      "rep": 20,
+      "stadiumCity": "Belém",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 150000,
+      "startStadiumStyle": "antigo",
+      "startCtStyle": "tropical",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "balanced",
+      "startIdols": [
+        "Giovanni",
+        "Paulo Róbson",
+        "Manoel Maria",
+        "Mesquita",
+        "Ageu"
+      ]
+    },
+    "guaranyrs-bra": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/guaranyrs-bra-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/guaranyrs-bra-2.webp",
+      "startCtLevel": 4,
+      "startStadiumPhase": 4,
+      "startYouthCoach": 1,
+      "goalPos": 16,
+      "fireBoard": 12,
+      "rep": 20,
+      "stadiumCity": "Bagé",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 95000,
+      "startStadiumStyle": "antigo",
+      "startCtStyle": "fazenda",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "counter"
+    },
+    "asaarapiracaal-bra": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/asaarapiracaal-bra-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/asaarapiracaal-bra-2.webp",
+      "startCtLevel": 5,
+      "startStadiumPhase": 6,
+      "startYouthCoach": 1,
+      "goalPos": 14,
+      "fireBoard": 15,
+      "rep": 40,
+      "stadiumCity": "Arapiraca",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 220000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "tropical",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startIdols": [
+        "Lúcio Maranhão",
+        "Didira",
+        "Júnior Viçosa",
+        "Ciel",
+        "Nena"
+      ]
+    },
+    "imperatriz-ma": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/imperatriz-ma-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/imperatriz-ma-2.webp",
+      "startCtLevel": 4,
+      "startStadiumPhase": 4,
+      "startYouthCoach": 1,
+      "goalPos": 16,
+      "fireBoard": 12,
+      "rep": 20,
+      "stadiumCity": "Imperatriz",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 140000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "tropical",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "balanced"
+    },
+    "trezepb-bra": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/trezepb-bra-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/trezepb-bra-2.webp",
+      "startCtLevel": 5,
+      "startStadiumPhase": 6,
+      "startYouthCoach": 1,
+      "goalPos": 14,
+      "fireBoard": 15,
+      "rep": 40,
+      "stadiumCity": "Campina Grande",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 300000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "rustico",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "counter",
+      "startIdols": [
+        "Bibi",
+        "Vavá",
+        "Cléo",
+        "Marcelinho Paraíba",
+        "Dinho"
+      ]
+    },
+    "central-bra": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/central-bra-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/central-bra-2.webp",
+      "startCtLevel": 4,
+      "startStadiumPhase": 4,
+      "startYouthCoach": 1,
+      "goalPos": 16,
+      "fireBoard": 12,
+      "rep": 20,
+      "stadiumCity": "Caruaru",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 160000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "rustico",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "counter"
+    },
+    "ogol-9638": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ogol-9638-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ogol-9638-2.webp",
+      "startCtLevel": 4,
+      "startStadiumPhase": 4,
+      "startYouthCoach": 1,
+      "goalPos": 16,
+      "fireBoard": 12,
+      "rep": 20,
+      "stadiumCity": "São José dos Campos",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 180000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "urbano",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced"
+    },
+    "saoluiz-rs": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/saoluiz-rs-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/saoluiz-rs-2.webp",
+      "startCtLevel": 4,
+      "startStadiumPhase": 4,
+      "startYouthCoach": 1,
+      "goalPos": 16,
+      "fireBoard": 12,
+      "rep": 20,
+      "stadiumCity": "Ijuí",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 90000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "fazenda",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "counter"
+    },
+    "gas-rr": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/gas-rr-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/gas-rr-2.webp",
+      "startCtLevel": 4,
+      "startStadiumPhase": 4,
+      "startYouthCoach": 1,
+      "goalPos": 16,
+      "fireBoard": 12,
+      "rep": 20,
+      "stadiumCity": "Boa Vista",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 45000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "tropical",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "counter"
+    },
+    "joinville": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/joinville-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/joinville-2.webp",
+      "startCtLevel": 6,
+      "startStadiumPhase": 7,
+      "startYouthCoach": 2,
+      "goalPos": 12,
+      "fireBoard": 16,
+      "rep": 40,
+      "stadiumCity": "Joinville",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 350000,
+      "startStadiumStyle": "arena",
+      "startCtStyle": "moderno",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startIdols": [
+        "Nardela",
+        "Lima",
+        "Marcelo Costa",
+        "Edigar Junio",
+        "Zé Carlos"
+      ]
+    },
+    "marciliodiassc-bra": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/marciliodiassc-bra-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/marciliodiassc-bra-2.webp",
+      "startCtLevel": 4,
+      "startStadiumPhase": 4,
+      "startYouthCoach": 1,
+      "goalPos": 16,
+      "fireBoard": 12,
+      "rep": 20,
+      "stadiumCity": "Itajaí",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 120000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "praia",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced"
+    },
+    "sergipe-se": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/sergipe-se-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/sergipe-se-2.webp",
+      "startCtLevel": 4,
+      "startStadiumPhase": 4,
+      "startYouthCoach": 1,
+      "goalPos": 16,
+      "fireBoard": 12,
+      "rep": 20,
+      "stadiumCity": "Aracaju",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 280000,
+      "startStadiumStyle": "arena",
+      "startCtStyle": "praia",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startIdols": [
+        "Lucena",
+        "Osvaldo",
+        "Edmilson",
+        "Pedro Costa",
+        "Hugo Henrique"
+      ]
+    },
+    "tocantinopolis-to": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/tocantinopolis-to-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/tocantinopolis-to-2.webp",
+      "startCtLevel": 4,
+      "startStadiumPhase": 4,
+      "startYouthCoach": 1,
+      "goalPos": 16,
+      "fireBoard": 12,
+      "rep": 20,
+      "stadiumCity": "Tocantinópolis",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 75000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "tropical",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "counter"
+    },
+    "cracgo-bra": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/cracgo-bra-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/cracgo-bra-2.webp",
+      "startCtLevel": 4,
+      "startStadiumPhase": 4,
+      "startYouthCoach": 1,
+      "goalPos": 16,
+      "fireBoard": 12,
+      "rep": 20,
+      "stadiumCity": "Catalão",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 85000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "fazenda",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "counter"
+    },
+    "aguiapa-bra": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/aguiapa-bra-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/aguiapa-bra-2.webp",
+      "startCtLevel": 4,
+      "startStadiumPhase": 4,
+      "startYouthCoach": 1,
+      "goalPos": 16,
+      "fireBoard": 12,
+      "rep": 20,
+      "stadiumCity": "Marabá",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 110000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "tropical",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "counter"
+    },
+    "sousapb-bra": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/sousapb-bra-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/sousapb-bra-2.webp",
+      "startCtLevel": 4,
+      "startStadiumPhase": 4,
+      "startYouthCoach": 1,
+      "goalPos": 16,
+      "fireBoard": 12,
+      "rep": 20,
+      "stadiumCity": "Sousa",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 130000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "rustico",
+      "startFormation": "4-3-3",
+      "startPlayStyle": "offensive"
+    },
+    "mixto-mt": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/mixto-mt-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/mixto-mt-2.webp",
+      "startCtLevel": 4,
+      "startStadiumPhase": 4,
+      "startYouthCoach": 1,
+      "goalPos": 16,
+      "fireBoard": 12,
+      "rep": 20,
+      "stadiumCity": "Cuiabá",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 190000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "tropical",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "balanced",
+      "startIdols": [
+        "Bife",
+        "Pastoril",
+        "Tuca",
+        "Ruiter",
+        "Vitor"
+      ]
+    },
+    "novaiguacu-rj": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/novaiguacu-rj-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/novaiguacu-rj-2.webp",
+      "startCtLevel": 6,
+      "startStadiumPhase": 5,
+      "startYouthCoach": 2,
+      "goalPos": 14,
+      "fireBoard": 12,
+      "rep": 20,
+      "stadiumCity": "Nova Iguaçu",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 85000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "moderno",
+      "startFormation": "4-3-3",
+      "startPlayStyle": "offensive"
+    },
+    "aparecidense-go": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/aparecidense-go-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/aparecidense-go-2.webp",
+      "startCtLevel": 5,
+      "startStadiumPhase": 5,
+      "startYouthCoach": 1,
+      "goalPos": 14,
+      "fireBoard": 14,
+      "rep": 20,
+      "stadiumCity": "Aparecida de Goiânia",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 90000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "fazenda",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced"
+    },
+    "luverdensemt-bra": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/luverdensemt-bra-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/luverdensemt-bra-2.webp",
+      "startCtLevel": 5,
+      "startStadiumPhase": 5,
+      "startYouthCoach": 1,
+      "goalPos": 14,
+      "fireBoard": 14,
+      "rep": 20,
+      "stadiumCity": "Lucas do Rio Verde",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 80000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "fazenda",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced"
+    },
+    "maracana-ce": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/maracana-ce-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/maracana-ce-2.webp",
+      "startCtLevel": 4,
+      "startStadiumPhase": 4,
+      "startYouthCoach": 1,
+      "goalPos": 16,
+      "fireBoard": 12,
+      "rep": 20,
+      "stadiumCity": "Maracanaú",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 65000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "tropical",
+      "startFormation": "4-3-3",
+      "startPlayStyle": "balanced"
+    },
+    "lagarto-se": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/lagarto-se-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/lagarto-se-2.webp",
+      "startCtLevel": 4,
+      "startStadiumPhase": 4,
+      "startYouthCoach": 1,
+      "goalPos": 16,
+      "fireBoard": 12,
+      "rep": 20,
+      "stadiumCity": "Lagarto",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 70000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "rustico",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced"
+    },
+    "agua-santa": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/agua-santa-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/agua-santa-2.webp",
+      "startCtLevel": 6,
+      "startStadiumPhase": 5,
+      "startYouthCoach": 2,
+      "goalPos": 12,
+      "fireBoard": 14,
+      "rep": 20,
+      "stadiumCity": "Diadema",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 95000,
+      "startStadiumStyle": "ingles",
+      "startCtStyle": "urbano",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "counter"
+    },
+    "altos-pi": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/altos-pi-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/altos-pi-2.webp",
+      "startCtLevel": 4,
+      "startStadiumPhase": 4,
+      "startYouthCoach": 1,
+      "goalPos": 16,
+      "fireBoard": 12,
+      "rep": 20,
+      "stadiumCity": "Altos",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 90000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "tropical",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "counter"
+    },
+    "humaita-ac": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/humaita-ac-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/humaita-ac-2.webp",
+      "startCtLevel": 4,
+      "startStadiumPhase": 4,
+      "startYouthCoach": 1,
+      "goalPos": 16,
+      "fireBoard": 12,
+      "rep": 20,
+      "stadiumCity": "Porto Acre",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 50000,
+      "startStadiumStyle": "tropical",
+      "startCtStyle": "tropical",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "counter"
+    },
+    "marica-rj": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/marica-rj-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/marica-rj-2.webp",
+      "startCtLevel": 4,
+      "startStadiumPhase": 4,
+      "startYouthCoach": 1,
+      "goalPos": 16,
+      "fireBoard": 12,
+      "rep": 20,
+      "stadiumCity": "Maricá",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 55000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "praia",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "offensive"
+    },
+    "portovelho-ro": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/portovelho-ro-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/portovelho-ro-2.webp",
+      "startCtLevel": 4,
+      "startStadiumPhase": 4,
+      "startYouthCoach": 1,
+      "goalPos": 16,
+      "fireBoard": 12,
+      "rep": 20,
+      "stadiumCity": "Porto Velho",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 65000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "tropical",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "balanced"
+    },
+    "manauara-am": {
+      "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/manauara-am-1.webp",
+      "kit2": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/manauara-am-2.webp",
+      "startCtLevel": 4,
+      "startStadiumPhase": 4,
+      "startYouthCoach": 1,
+      "goalPos": 16,
+      "fireBoard": 12,
+      "rep": 20,
+      "stadiumCity": "Manaus",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 60000,
+      "startStadiumStyle": "tropical",
+      "startCtStyle": "tropical",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "offensive"
     }
   }
 }

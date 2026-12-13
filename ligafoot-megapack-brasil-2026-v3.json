@@ -4,7 +4,7 @@
   "name": "Megapack Brasil Realista 2026",
   "author": "guilhermeLuzDev",
   "description": "Megapack definitivo do Brasil 2026: 111 clubes (222 uniformes 2D, Séries A a D + Sem Divisão), 30 técnicos e 30 presidentes reais, 80 estádios, 59 CTs, torcidas, 335 ídolos, 89 patrocinadores, 25 árbitros CBF, 20 veículos de imprensa, regras da CBF e 2 copas extras.",
-  "modVersion": "3.0.0",
+  "modVersion": "2.0.0",
   "countryExtras": {
     "brasil": {
       "currency": "Real",
@@ -4413,7 +4413,21 @@
       "startYouthCoach": 2,
       "goalPos": 12,
       "fireBoard": 16,
-      "rep": 40
+      "rep": 40,
+      "stadiumCity": "São Paulo",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 450000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "urbano",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "offensive",
+      "startIdols": [
+        "Dener",
+        "Enéas",
+        "Ivair",
+        "Zé Roberto",
+        "Rodrigo Fabri"
+      ]
     },
     "madureira-bra": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/madureira-bra-1.webp",
@@ -4423,7 +4437,14 @@
       "startYouthCoach": 1,
       "goalPos": 16,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "stadiumCity": "Rio de Janeiro",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 110000,
+      "startStadiumStyle": "antigo",
+      "startCtStyle": "urbano",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "counter"
     },
     "samapaiocorrea-ma": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/samapaiocorrea-ma-1.webp",
@@ -4433,7 +4454,21 @@
       "startYouthCoach": 1,
       "goalPos": 12,
       "fireBoard": 16,
-      "rep": 40
+      "rep": 40,
+      "stadiumCity": "São Luís",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 600000,
+      "startStadiumStyle": "olimpico",
+      "startCtStyle": "tropical",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startIdols": [
+        "Bimba",
+        "Pimentinha",
+        "Eloir",
+        "Edgar",
+        "Arlindo Maracanã"
+      ]
     },
     "tunaluso-pa": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/tunaluso-pa-1.webp",
@@ -4443,7 +4478,21 @@
       "startYouthCoach": 1,
       "goalPos": 16,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "stadiumCity": "Belém",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 150000,
+      "startStadiumStyle": "antigo",
+      "startCtStyle": "tropical",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "balanced",
+      "startIdols": [
+        "Giovanni",
+        "Paulo Róbson",
+        "Manoel Maria",
+        "Mesquita",
+        "Ageu"
+      ]
     },
     "guaranyrs-bra": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/guaranyrs-bra-1.webp",
@@ -4453,7 +4502,14 @@
       "startYouthCoach": 1,
       "goalPos": 16,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "stadiumCity": "Bagé",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 95000,
+      "startStadiumStyle": "antigo",
+      "startCtStyle": "fazenda",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "counter"
     },
     "asaarapiracaal-bra": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/asaarapiracaal-bra-1.webp",
@@ -4463,7 +4519,21 @@
       "startYouthCoach": 1,
       "goalPos": 14,
       "fireBoard": 15,
-      "rep": 40
+      "rep": 40,
+      "stadiumCity": "Arapiraca",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 220000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "tropical",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startIdols": [
+        "Lúcio Maranhão",
+        "Didira",
+        "Júnior Viçosa",
+        "Ciel",
+        "Nena"
+      ]
     },
     "imperatriz-ma": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/imperatriz-ma-1.webp",
@@ -4473,7 +4543,14 @@
       "startYouthCoach": 1,
       "goalPos": 16,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "stadiumCity": "Imperatriz",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 140000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "tropical",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "balanced"
     },
     "trezepb-bra": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/trezepb-bra-1.webp",
@@ -4483,7 +4560,21 @@
       "startYouthCoach": 1,
       "goalPos": 14,
       "fireBoard": 15,
-      "rep": 40
+      "rep": 40,
+      "stadiumCity": "Campina Grande",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 300000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "rustico",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "counter",
+      "startIdols": [
+        "Bibi",
+        "Vavá",
+        "Cléo",
+        "Marcelinho Paraíba",
+        "Dinho"
+      ]
     },
     "central-bra": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/central-bra-1.webp",
@@ -4493,7 +4584,14 @@
       "startYouthCoach": 1,
       "goalPos": 16,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "stadiumCity": "Caruaru",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 160000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "rustico",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "counter"
     },
     "ogol-9638": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/ogol-9638-1.webp",
@@ -4503,7 +4601,14 @@
       "startYouthCoach": 1,
       "goalPos": 16,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "stadiumCity": "São José dos Campos",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 180000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "urbano",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced"
     },
     "saoluiz-rs": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/saoluiz-rs-1.webp",
@@ -4513,7 +4618,14 @@
       "startYouthCoach": 1,
       "goalPos": 16,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "stadiumCity": "Ijuí",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 90000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "fazenda",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "counter"
     },
     "gas-rr": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/gas-rr-1.webp",
@@ -4523,7 +4635,14 @@
       "startYouthCoach": 1,
       "goalPos": 16,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "stadiumCity": "Boa Vista",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 45000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "tropical",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "counter"
     },
     "joinville": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/joinville-1.webp",
@@ -4533,7 +4652,21 @@
       "startYouthCoach": 2,
       "goalPos": 12,
       "fireBoard": 16,
-      "rep": 40
+      "rep": 40,
+      "stadiumCity": "Joinville",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 350000,
+      "startStadiumStyle": "arena",
+      "startCtStyle": "moderno",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startIdols": [
+        "Nardela",
+        "Lima",
+        "Marcelo Costa",
+        "Edigar Junio",
+        "Zé Carlos"
+      ]
     },
     "marciliodiassc-bra": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/marciliodiassc-bra-1.webp",
@@ -4543,7 +4676,14 @@
       "startYouthCoach": 1,
       "goalPos": 16,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "stadiumCity": "Itajaí",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 120000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "praia",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced"
     },
     "sergipe-se": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/sergipe-se-1.webp",
@@ -4553,7 +4693,21 @@
       "startYouthCoach": 1,
       "goalPos": 16,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "stadiumCity": "Aracaju",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 280000,
+      "startStadiumStyle": "arena",
+      "startCtStyle": "praia",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced",
+      "startIdols": [
+        "Lucena",
+        "Osvaldo",
+        "Edmilson",
+        "Pedro Costa",
+        "Hugo Henrique"
+      ]
     },
     "tocantinopolis-to": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/tocantinopolis-to-1.webp",
@@ -4563,7 +4717,14 @@
       "startYouthCoach": 1,
       "goalPos": 16,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "stadiumCity": "Tocantinópolis",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 75000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "tropical",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "counter"
     },
     "cracgo-bra": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/cracgo-bra-1.webp",
@@ -4573,7 +4734,14 @@
       "startYouthCoach": 1,
       "goalPos": 16,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "stadiumCity": "Catalão",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 85000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "fazenda",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "counter"
     },
     "aguiapa-bra": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/aguiapa-bra-1.webp",
@@ -4583,7 +4751,14 @@
       "startYouthCoach": 1,
       "goalPos": 16,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "stadiumCity": "Marabá",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 110000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "tropical",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "counter"
     },
     "sousapb-bra": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/sousapb-bra-1.webp",
@@ -4593,7 +4768,14 @@
       "startYouthCoach": 1,
       "goalPos": 16,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "stadiumCity": "Sousa",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 130000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "rustico",
+      "startFormation": "4-3-3",
+      "startPlayStyle": "offensive"
     },
     "mixto-mt": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/mixto-mt-1.webp",
@@ -4603,7 +4785,21 @@
       "startYouthCoach": 1,
       "goalPos": 16,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "stadiumCity": "Cuiabá",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 190000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "tropical",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "balanced",
+      "startIdols": [
+        "Bife",
+        "Pastoril",
+        "Tuca",
+        "Ruiter",
+        "Vitor"
+      ]
     },
     "novaiguacu-rj": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/novaiguacu-rj-1.webp",
@@ -4613,7 +4809,14 @@
       "startYouthCoach": 2,
       "goalPos": 14,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "stadiumCity": "Nova Iguaçu",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 85000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "moderno",
+      "startFormation": "4-3-3",
+      "startPlayStyle": "offensive"
     },
     "aparecidense-go": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/aparecidense-go-1.webp",
@@ -4623,7 +4826,14 @@
       "startYouthCoach": 1,
       "goalPos": 14,
       "fireBoard": 14,
-      "rep": 20
+      "rep": 20,
+      "stadiumCity": "Aparecida de Goiânia",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 90000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "fazenda",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced"
     },
     "luverdensemt-bra": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/luverdensemt-bra-1.webp",
@@ -4633,7 +4843,14 @@
       "startYouthCoach": 1,
       "goalPos": 14,
       "fireBoard": 14,
-      "rep": 20
+      "rep": 20,
+      "stadiumCity": "Lucas do Rio Verde",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 80000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "fazenda",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced"
     },
     "maracana-ce": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/maracana-ce-1.webp",
@@ -4643,7 +4860,14 @@
       "startYouthCoach": 1,
       "goalPos": 16,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "stadiumCity": "Maracanaú",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 65000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "tropical",
+      "startFormation": "4-3-3",
+      "startPlayStyle": "balanced"
     },
     "lagarto-se": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/lagarto-se-1.webp",
@@ -4653,7 +4877,14 @@
       "startYouthCoach": 1,
       "goalPos": 16,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "stadiumCity": "Lagarto",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 70000,
+      "startStadiumStyle": "caldeirao",
+      "startCtStyle": "rustico",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "balanced"
     },
     "agua-santa": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/agua-santa-1.webp",
@@ -4663,7 +4894,14 @@
       "startYouthCoach": 2,
       "goalPos": 12,
       "fireBoard": 14,
-      "rep": 20
+      "rep": 20,
+      "stadiumCity": "Diadema",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 95000,
+      "startStadiumStyle": "ingles",
+      "startCtStyle": "urbano",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "counter"
     },
     "altos-pi": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/altos-pi-1.webp",
@@ -4673,7 +4911,14 @@
       "startYouthCoach": 1,
       "goalPos": 16,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "stadiumCity": "Altos",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 90000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "tropical",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "counter"
     },
     "humaita-ac": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/humaita-ac-1.webp",
@@ -4683,7 +4928,14 @@
       "startYouthCoach": 1,
       "goalPos": 16,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "stadiumCity": "Porto Acre",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 50000,
+      "startStadiumStyle": "tropical",
+      "startCtStyle": "tropical",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "counter"
     },
     "marica-rj": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/marica-rj-1.webp",
@@ -4693,7 +4945,14 @@
       "startYouthCoach": 1,
       "goalPos": 16,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "stadiumCity": "Maricá",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 55000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "praia",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "offensive"
     },
     "portovelho-ro": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/portovelho-ro-1.webp",
@@ -4703,7 +4962,14 @@
       "startYouthCoach": 1,
       "goalPos": 16,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "stadiumCity": "Porto Velho",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 65000,
+      "startStadiumStyle": "classico",
+      "startCtStyle": "tropical",
+      "startFormation": "4-4-2",
+      "startPlayStyle": "balanced"
     },
     "manauara-am": {
       "kit1": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/kits/manauara-am-1.webp",
@@ -4713,7 +4979,14 @@
       "startYouthCoach": 1,
       "goalPos": 16,
       "fireBoard": 12,
-      "rep": 20
+      "rep": 20,
+      "stadiumCity": "Manaus",
+      "tv": "TV Brasil / Canal GOAT",
+      "shopFans": 60000,
+      "startStadiumStyle": "tropical",
+      "startCtStyle": "tropical",
+      "startFormation": "4-2-3-1",
+      "startPlayStyle": "offensive"
     }
   }
 }
