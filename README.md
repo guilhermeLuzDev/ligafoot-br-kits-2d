@@ -1,15 +1,36 @@
-# LigaFoot — Megapack Brasil Realista 2026 (v2.0)
+# Megapack Brasil Realista 2026 para LigaFoot (v3.0)
 
-Megapack completo do futebol brasileiro para o **LigaFoot**, cobrindo todos os **80 clubes das Séries A, B, C e D**:
+Transforme a sua carreira no futebol brasileiro dentro do **LigaFoot**. Este megapack foi construído para entregar a experiência mais autêntica, leve e completa das Séries A, B, C e D na temporada 2026, sem pesar no seu dispositivo nem comprometer ligas online.
 
-- **Visual (160 kits 2D):** uniformes titular e reserva em `.webp` otimizado (4,88 MB total).
-- **Infraestrutura & Ídolos:** estádios, cidades, 59 CTs reais, direitos de TV 2026 e 335 ídolos históricos.
-- **Imprensa Brasileira:** 20 veículos reais (`ge.globo`, `CazéTV`, `ESPN Brasil`, `TNT Sports`, `Rádio Itatiaia`, etc.).
-- **Mercado & Bastidores:** 88 patrocinadores/fornecedoras reais, 60 contratos iniciais na Série A, 9 naming rights reais e 25 árbitros da CBF/FIFA.
-- **Regras Realistas da CBF:** pirâmide com plano de expansão da Série C, desempate por vitórias, Copa do Brasil ida/volta + pênaltis, premiações por divisão, moeda `R$` / CBF e 6 torneios históricos.
+## Por que jogar com este MOD
 
-## Arquivos
-- `ligafoot-megapack-brasil-2026-v2.json` — Megapack completo v2.0
-- `ligafoot-mod-br-kits.json` — Versão leve apenas com os 160 uniformes 2D (v1.0)
+Se você gosta de começar uma carreira no Brasil e sentir o peso real de cada clube, estádio, torcida e bastidor, este pacote entrega tudo em um único arquivo pronto para importar:
 
-*Créditos dos uniformes 2D base: comunidade Sortitoutsi (Brasil 26/27 - Serie ABCD).*
+- **160 uniformes 2D oficiais (80 clubes, Séries A a D):** camisas titular e reserva otimizadas em formato WebP transparente, hospedadas via HTTPS para carregamento instantâneo e tamanho mínimo no jogo.
+- **30 técnicos reais de 2026:** comandantes atualizados de toda a Série A e dos principais clubes da Série B, com formação tática, estilo de jogo e reputação coerentes.
+- **30 presidentes reais de 2026:** dirigentes reais com perfis de gestão distintos (paciente, equilibrado, exigente ou explosivo) e mandatos configurados.
+- **Identidade completa dos 80 clubes:** tamanho real de torcida para o ranking de vendas de camisas, estádios oficiais, cidades, 59 centros de treinamento reais, estilo visual de estádio e CT, emissoras de TV de 2026 e 335 ídolos históricos.
+- **Mercado e bastidores brasileiros:** 89 patrocinadores e fornecedoras esportivas reais, 60 contratos iniciais na Série A, 8 acordos de naming rights e 25 árbitros reais do quadro CBF/FIFA.
+- **Imprensa esportiva nacional:** 20 veículos reais cobrindo as notícias do seu save (ge.globo, CazéTV, ESPN Brasil, TNT Sports, SporTV, UOL Esporte, Lance!, Rádio Itatiaia, Rádio Gaúcha, Trivela, Placar e mais).
+- **Regras realistas da CBF e torneios extras:** pirâmide brasileira com o plano de expansão da Série C, critério de desempate por vitórias, Copa do Brasil com jogos de ida e volta e decisão direta nos pênaltis, premiações por divisão, 6 torneios históricos e 2 competições clássicas jogáveis na pré-temporada (**Torneio Rio-São Paulo** e **Copa Sul-Minas**).
+
+## Compatibilidade e desempenho
+
+- **Peso do arquivo do MOD:** cerca de 100 KB (muito abaixo do limite de 8 MB para ligas online).
+- **Elencos oficiais preservados:** o MOD não sobrescreve jogadores nem nomes originais da base oficial do LigaFoot, mantendo suas atualizações de elenco intactas.
+
+## Arquivos disponíveis neste repositório
+
+- `ligafoot-megapack-brasil-2026-v3.json`: versão completa v3.0 (recomendada).
+- `ligafoot-megapack-brasil-2026-v2.json`: versão anterior v2.1.
+- `ligafoot-mod-br-kits.json`: versão enxuta contendo apenas os 160 uniformes 2D (v1.0).
+
+## Como instalar
+
+1. Baixe o arquivo `ligafoot-megapack-brasil-2026-v3.json` (ou o pacote `.ligafootmod` da versão v3.0).
+2. No **LigaFoot**, acesse **MEU MOD** e clique em **Importar** (ou cole o JSON na aba de importação do editor).
+3. Inicie uma nova carreira com o MOD ativo e aproveite o futebol brasileiro completo.
+
+## Créditos
+
+Base de uniformes 2D cedida pela comunidade Sortitoutsi (Brasil 26/27 Serie ABCD). Projeto gratuito feito de fã para fã da comunidade LigaFoot.
