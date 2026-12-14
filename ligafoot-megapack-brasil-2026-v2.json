@@ -5246,5 +5246,8 @@
       "cash": 5000000
     }
   },
-  "sponsorsOnly": true
+  "sponsorsOnly": {
+    "company": true,
+    "kit": true
+  }
 }
