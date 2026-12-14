@@ -4,7 +4,7 @@
   "name": "Megapack Brasil Realista 2026",
   "author": "guilhermeLuzDev",
   "description": "Megapack definitivo do Brasil 2026: 111 clubes (222 uniformes 2D, Séries A a D + Sem Divisão), 30 técnicos e 30 presidentes reais, 80 estádios, 59 CTs, torcidas, 335 ídolos, 89 patrocinadores, 25 árbitros CBF, 20 veículos de imprensa, regras da CBF e 2 copas extras.",
-  "modVersion": "2.2.0",
+  "modVersion": "2.2.1",
   "countryExtras": {
     "brasil": {
       "currency": "Real",
