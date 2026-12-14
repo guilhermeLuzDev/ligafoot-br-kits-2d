@@ -5245,5 +5245,6 @@
       "level": 14,
       "cash": 5000000
     }
-  }
+  },
+  "sponsorsOnly": true
 }
