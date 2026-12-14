@@ -596,7 +596,8 @@
       "scope": "nation",
       "countries": [
         "BR"
-      ]
+      ],
+      "logo": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/logos/sp-br-18.webp"
     },
     {
       "id": "sp-br-19",
@@ -606,7 +607,8 @@
       "scope": "nation",
       "countries": [
         "BR"
-      ]
+      ],
+      "logo": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/logos/sp-br-19.webp"
     },
     {
       "id": "sp-br-20",
@@ -668,7 +670,8 @@
       "id": "sp-br-28",
       "name": "Jeep",
       "kind": "company",
-      "tier": 3
+      "tier": 3,
+      "logo": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/logos/sp-br-28.webp"
     },
     {
       "id": "sp-br-29",
@@ -709,7 +712,8 @@
       "id": "sp-br-89",
       "name": "Centrum",
       "kind": "company",
-      "tier": 2
+      "tier": 2,
+      "logo": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/logos/sp-br-89.webp"
     },
     {
       "id": "sp-br-34",
@@ -730,7 +734,8 @@
       "scope": "nation",
       "countries": [
         "BR"
-      ]
+      ],
+      "logo": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/logos/sp-br-35.webp"
     },
     {
       "id": "sp-br-36",
@@ -740,7 +745,8 @@
       "scope": "nation",
       "countries": [
         "BR"
-      ]
+      ],
+      "logo": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/logos/sp-br-36.webp"
     },
     {
       "id": "sp-br-37",
@@ -750,7 +756,8 @@
       "scope": "nation",
       "countries": [
         "BR"
-      ]
+      ],
+      "logo": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/logos/sp-br-37.webp"
     },
     {
       "id": "sp-br-38",
@@ -771,7 +778,8 @@
       "scope": "nation",
       "countries": [
         "BR"
-      ]
+      ],
+      "logo": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/logos/sp-br-39.webp"
     },
     {
       "id": "sp-br-40",
@@ -781,7 +789,8 @@
       "scope": "nation",
       "countries": [
         "BR"
-      ]
+      ],
+      "logo": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/logos/sp-br-40.webp"
     },
     {
       "id": "sp-br-41",
@@ -824,7 +833,8 @@
       "scope": "nation",
       "countries": [
         "BR"
-      ]
+      ],
+      "logo": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/logos/sp-br-44.webp"
     },
     {
       "id": "sp-br-45",
@@ -834,7 +844,8 @@
       "scope": "nation",
       "countries": [
         "BR"
-      ]
+      ],
+      "logo": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/logos/sp-br-45.webp"
     },
     {
       "id": "sp-br-46",
@@ -855,7 +866,8 @@
       "scope": "nation",
       "countries": [
         "BR"
-      ]
+      ],
+      "logo": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/logos/sp-br-47.webp"
     },
     {
       "id": "sp-br-48",
@@ -953,7 +965,8 @@
       "scope": "nation",
       "countries": [
         "BR"
-      ]
+      ],
+      "logo": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/logos/sp-br-56.webp"
     },
     {
       "id": "sp-br-57",
@@ -963,7 +976,8 @@
       "scope": "nation",
       "countries": [
         "BR"
-      ]
+      ],
+      "logo": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/logos/sp-br-57.webp"
     },
     {
       "id": "sp-br-58",
@@ -973,7 +987,8 @@
       "scope": "nation",
       "countries": [
         "BR"
-      ]
+      ],
+      "logo": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/logos/sp-br-58.webp"
     },
     {
       "id": "sp-br-59",
@@ -1038,7 +1053,8 @@
       "scope": "nation",
       "countries": [
         "BR"
-      ]
+      ],
+      "logo": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/logos/sp-br-64.webp"
     },
     {
       "id": "sp-br-65",
@@ -1081,7 +1097,8 @@
       "scope": "nation",
       "countries": [
         "BR"
-      ]
+      ],
+      "logo": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/logos/sp-br-68.webp"
     },
     {
       "id": "sp-br-69",
@@ -1157,7 +1174,8 @@
       "scope": "nation",
       "countries": [
         "BR"
-      ]
+      ],
+      "logo": "https://raw.githubusercontent.com/guilhermeLuzDev/ligafoot-br-kits-2d/main/logos/sp-br-75.webp"
     },
     {
       "id": "sp-br-76",
