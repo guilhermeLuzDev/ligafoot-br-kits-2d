@@ -22,15 +22,18 @@ Se você gosta de começar uma carreira no Brasil e sentir o peso real de cada c
 
 ## Arquivos disponíveis neste repositório
 
-- `ligafoot-megapack-brasil-2026-v2.json`: versão completa v2.0 (recomendada).
+- `Megapack-Brasil-Realista-2026-v2.ligafootmod`: pacote completo v2.2.2 pronto para importar em **MEU MOD > Importar** (1,91 MB, com 390 patrocinadores e 379 veículos de imprensa com logos embutidos).
+- `ligafoot-megapack-brasil-2026-v2.json`: versão em JSON para importação em **JSON e IA**.
 - `ligafoot-mod-br-kits.json`: versão enxuta contendo apenas os uniformes 2D (v1.0).
 
 ## Como instalar
 
-1. Baixe o arquivo `ligafoot-megapack-brasil-2026-v2.json` (ou o pacote `.ligafootmod` da v2.0).
+1. Baixe o arquivo `Megapack-Brasil-Realista-2026-v2.ligafootmod` (ou `ligafoot-megapack-brasil-2026-v2.json`).
 2. No **LigaFoot**, acesse **MEU MOD** e clique em **Importar** (ou cole o JSON em **JSON e IA**).
 3. Inicie uma nova carreira com o MOD ativo e aproveite o futebol brasileiro completo.
 
 ## Créditos
 
-Base de uniformes 2D cedida pela comunidade Sortitoutsi (Brasil 26/27 Serie ABCD). Projeto gratuito feito de fã para fã da comunidade LigaFoot.
+- **Uniformes 2D base:** comunidade Sortitoutsi (Brasil 26/27 Serie ABCD).
+- **Patrocinadores e veículos de imprensa (versão `.ligafootmod`):** **Camisa 10 Mods** (*Patrocinadores Reais do Mundo* e *Imprensa Real do Mundo*).
+- Projeto gratuito feito de fã para fã da comunidade LigaFoot.
